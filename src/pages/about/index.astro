@@ -5,7 +5,8 @@
 import Base from '../../layouts/Base.astro';
 import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
 import Button from '@estate/chassis/components/Button.astro';
-import { PLAYLISTS, KOREANISCHKURS } from '../../site';
+import { KOREANISCHKURS } from '../../site';
+import { FIRST_LESSON, lessonPath } from '../../data/course';
 ---
 
 <Base
@@ -23,7 +24,7 @@ import { PLAYLISTS, KOREANISCHKURS } from '../../site';
         </p>
         <p>
           I teach the way I would like to learn: the foundations first, one step at a time. You start
-          with Hangeul, the Korean alphabet. Once you can read it, every lesson after it makes more
+          with Hangul, the Korean alphabet. Once you can read it, every lesson after it makes more
           sense. I explain each part in plain English, so you understand not only what to say but
           why Korean works that way.
         </p>
@@ -37,7 +38,7 @@ import { PLAYLISTS, KOREANISCHKURS } from '../../site';
         </p>
       </div>
       <div class="l-cluster">
-        <Button href={PLAYLISTS[0].href}>Start with the alphabet</Button>
+        <Button href={lessonPath(FIRST_LESSON.slug)}>Start with the alphabet</Button>
         <Button href="/#lessons" variant="ghost">All lessons</Button>
       </div>
     </div>

@@ -1,13 +1,14 @@
 ---
-/* Privacy policy for hyunokjang.com as it is at launch: a static site with
- * no form, no cookie, no analytics, no embed and self-hosted fonts.
+/* Privacy policy for hyunokjang.com: a static site with no cookie and no
+ * analytics, self-hosted fonts, video facades and one signup form (Brevo,
+ * with Cloudflare Turnstile loaded on first contact with the form). The
+ * signup and Turnstile wording mirrors koreanischkurs.com/en/privacy/
+ * ("Signing up for the Lernpfad"), because it is the same pattern.
  *
  * Change this page in the same commit as any of these:
- * - the signup form arrives (Portal and Brevo, see the Koreanischkurs
- *   privacy policy's "Signing up for the Lernpfad" for the wording to adapt);
+ * - the signup form's provider, list or purpose changes;
  * - Cloudflare Web Analytics is switched on for this hostname;
- * - the hosting moves away from Hetzner, xCloud or Cloudflare.
- * The hosting and mailbox facts mirror koreanischkurs.com/en/privacy/. */
+ * - the hosting moves away from Hetzner, xCloud or Cloudflare. */
 import Legal from '../../layouts/Legal.astro';
 import { EMAIL, CONTACT_URL } from '../../site';
 ---
@@ -33,9 +34,11 @@ import { EMAIL, CONTACT_URL } from '../../site';
 
   <h2>In short</h2>
   <p>
-    This website sets no cookies, stores nothing on your device, has no form, measures no visits
-    and loads nothing from other companies. The fonts come from our own server. The videos are
-    plain links to YouTube, not embedded players.
+    This website sets no cookies and measures no visits. The fonts come from our own server.
+    Reading a page loads nothing from other companies. Two things only happen when you choose
+    them: a lesson video loads from YouTube when you press play, and the signup form loads
+    Cloudflare's spam check when you start filling it in. If you sign up, your details go to
+    Brevo, which sends our emails.
   </p>
 
   <h2>Visiting this website</h2>
@@ -66,6 +69,91 @@ import { EMAIL, CONTACT_URL } from '../../site';
     (Article 6(1)(f) GDPR).
   </p>
 
+  <h2 id="signup">Signing up for the worksheets</h2>
+  <p>
+    On the course pages you can sign up to receive the worksheets and the lesson path by email.
+    The form sends your details directly to Brevo, our email service provider. This website itself
+    does not store them.
+  </p>
+  <p>The following information is transmitted:</p>
+  <ul>
+    <li>your first name (optional)</li>
+    <li>your email address</li>
+    <li>your consent (the checkbox)</li>
+    <li>the language of the form (English)</li>
+    <li>
+      as soon as you click a form field or start typing, the result of the Cloudflare Turnstile
+      spam check; see below
+    </li>
+  </ul>
+  <p>
+    Signup uses double opt-in: you first receive an email with a confirmation link. Only after you
+    click it can we be sure the address belongs to you. Brevo records when you signed up and when
+    you confirmed; this is the record of your consent. We then send you the worksheets, the lesson
+    path and further emails about new lessons, learning material and the English course.
+  </p>
+  <p>
+    Like most email services, Brevo records whether an email was delivered and opened and whether a
+    link in it was clicked. It does this through a small invisible image and links that briefly
+    pass through Brevo. We use these figures to see which content reaches people, not to build a
+    profile of you. If your email application does not load images, opening the email is not
+    recorded.
+  </p>
+  <p>
+    The legal basis is your consent (Article 6(1)(a) GDPR). You can withdraw it at any time without
+    giving a reason: every email has an unsubscribe link at the bottom, and one click is enough.
+    Withdrawal takes effect immediately and does not affect the lawfulness of processing carried
+    out before it.
+  </p>
+  <p>
+    Brevo processes your data on our behalf as a processor. The provider is Sendinblue SAS (Brevo),
+    9-17 rue Salneuve, 75017 Paris, France. Brevo stores the data in the EU. Where Brevo uses
+    US-based service providers for particular tasks, such as Cloudflare or Google Cloud, it relies
+    on the EU-US Data Privacy Framework and the European Commission's Standard Contractual Clauses.
+  </p>
+  <p>
+    Your details remain with Brevo for as long as you are subscribed. When you unsubscribe, your
+    address moves to a suppression list and stays there, so that no further email from us reaches
+    you, even if your address turns up again later. The suppression list is not used for any other
+    purpose.
+  </p>
+
+  <h3>Spam protection for the signup form (Cloudflare Turnstile)</h3>
+  <p>
+    The signup form uses Cloudflare Turnstile to keep out automated signups. Turnstile examines
+    your IP address, your browser's TLS fingerprint and identifier (User-Agent), and this website's
+    key together with the address the request comes from, to decide whether a person is filling in
+    the form. You do not have to solve a puzzle; at most, Turnstile asks you to tick a box.
+  </p>
+  <p>
+    Turnstile loads only when you click a form field or start typing. If you only read the page,
+    no request goes to challenges.cloudflare.com. In our own test on koreanischkurs.com, which uses
+    the same form, loading Turnstile set no cookie and stored nothing in your browser.
+  </p>
+  <p>
+    The legal basis is our legitimate interest in protecting the form and our mailing list against
+    abuse (Article 6(1)(f) GDPR). Turnstile is part of Brevo's form: the key belongs to Brevo, and
+    Cloudflare acts as Brevo's subprocessor. If Cloudflare also uses these signals to improve its
+    bot detection, it does so as a controller in its own right.
+  </p>
+
+  <h2 id="youtube">Lesson videos from YouTube</h2>
+  <p>
+    The lesson pages show a preview image from our own server and a play button. Until you press
+    play, no request goes to YouTube. When you press it, your browser loads the YouTube player in
+    privacy-enhanced mode (youtube-nocookie.com), for that one video only. YouTube is provided by
+    Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Google receives
+    connection data such as your IP address and the address of the page. Once the video plays,
+    YouTube may store or read information on your device. Google may also transfer data to Google
+    LLC in the USA, which is certified under the EU-US Data Privacy Framework.
+  </p>
+  <p>
+    The short notice under each preview says this before you press play, and your choice is not
+    saved: every video asks again. The legal basis is your consent (Article 6(1)(a) GDPR).
+    "Close video" removes the player. This does not delete data already sent to Google; Google's
+    privacy policy explains what happens at YouTube after that.
+  </p>
+
   <h2>Links to YouTube and other websites</h2>
   <p>
     When you follow a link to YouTube or to koreanischkurs.com, you leave this website. From then
@@ -85,10 +173,13 @@ import { EMAIL, CONTACT_URL } from '../../site';
 
   <h2>The former Classroom</h2>
   <p>
-    Until December 2026 this website ran a free member area called the Classroom, on WordPress.
-    It has closed. We use the email address and first name of each account once, to tell its
-    owner that the Classroom closed and where the lessons are now. We do not add these addresses
-    to any mailing list, and we delete that list of addresses as soon as the email is sent. The old
+    Until December 2026 this website ran a free member area called the Classroom, on WordPress,
+    with a login and progress tracking. The login has closed; the free lessons are on this
+    website, open to everyone. We use the email address and first name of each account once, to
+    tell its owner that the Classroom closed and where the lessons are now. We do not add these
+    addresses to our mailing list, because opening a Classroom account was not consent to email:
+    anyone who wants the worksheets by email signs up with the form above. We delete that list of
+    addresses as soon as the email is sent. The old
     installation is switched off and kept, with a backup, until we delete it. The legal basis is
     our legitimate interest in telling account holders that a service they signed up for has
     ended (Article 6(1)(f) GDPR). If you had an account and want your data deleted now, write to

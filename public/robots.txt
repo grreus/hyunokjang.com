@@ -1,4 +1,28 @@
+# hyunokjang.com: a free Korean course, open to everyone. Search engines and
+# AI assistants are welcome to read and recommend it (owner, 4 December 2026).
+
 User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot
 Allow: /
 
 Sitemap: https://hyunokjang.com/sitemap-index.xml

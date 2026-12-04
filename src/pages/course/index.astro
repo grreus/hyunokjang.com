@@ -1,0 +1,119 @@
+---
+/* The free course: every lesson in its order, grouped in four parts, each
+ * linking to its own lesson page. Open to everyone, no login (owner plan of
+ * 4 December 2026). The JSON-LD marks it as a free Course, which is what
+ * search engines and AI assistants read when they recommend a free Korean
+ * course. */
+import Base from '../../layouts/Base.astro';
+import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
+import Button from '@estate/chassis/components/Button.astro';
+import CourseSignup from '../../components/CourseSignup.astro';
+import { COURSE, LESSONS, FIRST_LESSON, VIDEO_LESSONS, lessonPath } from '../../data/course';
+import { SIGNUP_LIVE } from '../../site';
+import { BASE, ORG, PERSON, COURSE_NODE } from '../../data/schema';
+
+const description = `A free Korean course in English by Hyunok Jang: ${VIDEO_LESSONS.length} video lessons from the Korean alphabet to your first sentences, pronunciation rules and irregular verbs. No login, no fee.`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    ORG,
+    PERSON,
+    {
+      ...COURSE_NODE,
+      hasPart: LESSONS.map((l) => ({ '@type': 'LearningResource', name: l.title, url: encodeURI(`${BASE}${lessonPath(l.slug)}`) })),
+    },
+  ],
+};
+---
+
+<Base title="Free Korean course in English" description={description} canonical="/course/" jsonLd={jsonLd}>
+  <section class="l-section">
+    <div class="l-shell l-stack l-stack--loose">
+      <SectionHeader
+        as="h1"
+        eyebrow="Free Korean course"
+        title="Learn Korean with me, from the first letter"
+        deck="Take the lessons in this order. Each one is a short video with a summary, and each one builds on the one before. You need no account and you pay nothing."
+      />
+      <div class="l-cluster">
+        <Button href={lessonPath(FIRST_LESSON.slug)}>Start with lesson 1</Button>
+      </div>
+    </div>
+  </section>
+
+  {COURSE.map((part, p) => (
+    <section id={part.id} class={`l-section ${p % 2 === 0 ? 'l-section--light' : ''}`}>
+      <div class="l-shell l-stack l-stack--loose">
+        <SectionHeader eyebrow={`Part ${p + 1}`} title={part.title} deck={part.intro} />
+        {part.lessons.filter((l) => l.intro).map((lesson) => (
+          <p class="intro-link"><a href={lessonPath(lesson.slug)}>{lesson.title}</a> (introduction, no video)</p>
+        ))}
+        <ol class="lessons">
+          {part.lessons.filter((l) => !l.intro).map((lesson) => (
+            <li class="lessons__item">
+              <a href={lessonPath(lesson.slug)}>{lesson.title}</a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  ))}
+
+  {SIGNUP_LIVE && (
+  <section class="l-section l-section--paper">
+    <div class="l-shell l-stack l-stack--loose signup-wrap">
+      <SectionHeader
+        eyebrow="Practice on paper"
+        title="The worksheets, by email"
+        deck="Leave your email and I will send you my worksheets and the lesson path, one step after the other."
+      />
+      <CourseSignup />
+    </div>
+  </section>
+  )}
+</Base>
+
+<style>
+  .lessons {
+    display: grid;
+    gap: var(--space-2xs);
+    max-width: var(--width-prose);
+    padding-left: var(--space-l);
+  }
+
+  .lessons__item {
+    font-size: var(--text-m);
+    line-height: var(--leading-normal);
+  }
+
+  .lessons__item::marker {
+    color: var(--ink-muted);
+    font-weight: var(--weight-strong);
+  }
+
+  .lessons__item a {
+    color: var(--link);
+    font-weight: var(--weight-medium);
+    text-decoration: none;
+  }
+
+  .lessons__item a:hover {
+    color: var(--link-hover);
+    text-decoration: underline;
+  }
+
+  .intro-link {
+    max-width: var(--width-prose);
+    color: var(--ink-muted);
+  }
+
+  .intro-link a {
+    color: var(--link);
+    font-weight: var(--weight-medium);
+  }
+
+  .signup-wrap {
+    max-width: var(--width-prose);
+  }
+</style>

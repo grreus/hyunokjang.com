@@ -1,0 +1,37 @@
+---
+/* One lesson video: a self-hosted thumbnail and an ordinary YouTube link,
+ * never an iframe at page load. Base.astro holds the one click handler that
+ * swaps in a youtube-nocookie player for this video only, and the global
+ * styles (the same contract as koreanischkurs.com's VideoFacade). A reader
+ * who does not press play makes no request to Google.
+ *
+ * The thumbnail must exist in public/images/video/{id}.webp
+ * (scripts/fetch-thumbnails.mjs). */
+interface Props {
+  /** YouTube video id. */
+  id: string;
+  title: string;
+  loading?: 'lazy' | 'eager';
+}
+const { id, title, loading = 'eager' } = Astro.props;
+---
+
+<figure class="video-facade" data-video={id}>
+  <a href={`https://www.youtube.com/watch?v=${id}`} class="video-facade__trigger" aria-label={`Play YouTube video: ${title}`}>
+    <img
+      src={`/images/video/${id}.webp`}
+      alt=""
+      width="720"
+      height="405"
+      loading={loading}
+      fetchpriority={loading === 'eager' ? 'high' : undefined}
+      decoding="async"
+    />
+    <span class="video-facade__play" aria-hidden="true"></span>
+    <span class="video-facade__label" aria-hidden="true">Play YouTube video</span>
+  </a>
+  <figcaption class="video-facade__note">
+    Playing shares your IP address with YouTube, which may store or read data on your device.{' '}
+    <a href="/privacy/#youtube">Privacy details</a>
+  </figcaption>
+</figure>

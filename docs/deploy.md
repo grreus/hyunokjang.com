@@ -20,7 +20,7 @@ xCloud, the k-jang team's server, **+ New Site, Deploy via Git, GitHub,**
 | Auto-deploy on push | on, with "add the webhook automatically" |
 | Node.js Version | 22.12.0 or newer (Astro 7 needs it) |
 | Database | No Database |
-| Environment file | empty |
+| Environment file | empty on the staging name; `INDEXNOW=on` once the site has the real domain (see below) |
 | Deployment Script | two lines: `$XCLOUD_NPM ci --no-audit --no-fund` and `$XCLOUD_NPM run build:deploy` |
 | Git Pull Script | leave empty |
 
@@ -49,22 +49,19 @@ location = /index.html {
 }
 ```
 
-### `old-addresses`: the WordPress addresses
+### `old-addresses`: every WordPress address keeps answering
 
-The old site's addresses (lessons, the Classroom, sign-up and log-in pages)
-are linked from YouTube descriptions. They go permanently to the home page,
-which lists the same lessons; the old contact page goes to the contact page on
-koreanischkurs.com. `/about/` keeps its address and needs no rule.
+Paste the whole of `deploy/nginx/old-addresses.conf` as one entry. Lessons
+keep their address (`/lesson/{slug}/` is a built page), so they need no rule.
+Every other old address gets a 301: a video page to its lesson, the
+Classroom's course pages to their part of `/course/`, the login, community
+and portal pages to `/course/`, the old contact page to koreanischkurs.com.
 
-```
-location ~ ^/(lesson|classroom|media|community-post|community-content|community-forum|portal|portal-group|join|login|team-dashboard|team-registration|wp-login\.php|wp-admin)(/|$) {
-    return 301 /;
-}
-
-location ~ ^/contact/?$ {
-    return 301 https://koreanischkurs.com/en/contact/;
-}
-```
+The rules live in `scripts/old-addresses.mjs`, which also generates that
+file (`npm run gen:nginx`). `npm run check` resolves every address in
+`docs/old-urls.txt` (the old sitemap, 172 addresses) with the same rules and
+fails if one lands on nothing, or if the committed config differs from the
+rules.
 
 ## The switch, in order
 
@@ -76,12 +73,43 @@ location ~ ^/contact/?$ {
    Basic Authentication: parked, not deleted.
 4. The new site takes the domain `hyunokjang.com` (and `www`), SSL issued,
    Basic Authentication off.
-5. Check from outside: every page 200, an old lesson address 301 to `/`, an
-   unknown address 404, no cookie, no third-party request.
+5. Check from outside: every address in `docs/old-urls.txt` answers 200 or
+   301 to a 200 (the ChatGPT landing paths first), an unknown address 404, no
+   cookie, no third-party request on a page nobody touches.
+
+## Search engines and AI assistants (after the switch)
+
+ChatGPT search leans on Bing, so Bing matters most (owner, 4 December 2026).
+`robots.txt` allows every crawler, the AI ones named, and points at the
+sitemap; `/llms.txt` summarises the course.
+
+**IndexNow, automatic.** The key file is `public/32e5f3cfa30a034adbf462433dce3c88.txt`.
+When the xCloud environment has `INDEXNOW=on`, every successful deploy sends
+all sitemap addresses to IndexNow (Bing, Yandex, Seznam, Naver), through
+`scripts/indexnow.mjs`. It never fails a deploy. Never set it on the staging
+name: IndexNow rejects addresses of another host.
+
+**Owner click list, once hyunokjang.com serves the new site:**
+
+1. xCloud, the hyunokjang.com site, **Environment**: add the line
+   `INDEXNOW=on`, save. Then deploy once (push or the Deploy button) and
+   tell Claude, who checks the log for `indexnow: ... answer 200` or `202`.
+2. **Bing Webmaster Tools** (bing.com/webmasters), sign in with the
+   Microsoft account you want to own it.
+3. **Add a site**, choose **Import from Google Search Console** if
+   hyunokjang.com is verified there; otherwise enter
+   `https://hyunokjang.com/` and verify with the **DNS** option (a TXT or
+   CNAME record in Cloudflare; Claude checks it from outside).
+4. **Sitemaps, Submit sitemap**: `https://hyunokjang.com/sitemap-index.xml`.
+5. **URL Inspection**: check `https://hyunokjang.com/` and
+   `https://hyunokjang.com/join/`; if either shows the old page, press
+   **Request indexing**.
+6. Optional, the same in **Google Search Console**: submit the sitemap and
+   inspect `/` and `/join/`.
 
 ## Later
 
-- The signup form, when Portal's English newsletter door works (owner,
-  2 December 2026). Change `src/pages/privacy/index.astro` in the same commit.
+- The signup form appears once the Brevo form exists and its two values are
+  in `src/site.ts` (`docs/brevo-signup.md`). Then one real signup end to end.
 - If Cloudflare Web Analytics is ever switched on for this hostname, the
   privacy page must say so first; today it promises no measurement.

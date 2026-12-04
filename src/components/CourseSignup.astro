@@ -1,0 +1,306 @@
+---
+/* The worksheet signup: first name (optional), email, one explicit consent
+ * checkbox. It posts to a Brevo form on the Koreanischkurs English list, the
+ * same way koreanischkurs.com posts its Lernpfad form
+ * (koreanischkurs.com/src/components/LernpfadSignup.astro holds the full
+ * reasoning; this is its English copy). Use it at most once per page: the
+ * scripts find the form by id.
+ *
+ * NO Brevo JavaScript and no Brevo stylesheet: a plain form, sent in the
+ * background. Cloudflare Turnstile is the one third-party script, fetched on
+ * first contact with the form, never at page load, so a page nobody touches
+ * makes no request to another host.
+ *
+ * Renders nothing while BREVO_FORM_ACTION is empty (src/site.ts): a form
+ * that cannot deliver would drop signups without anyone noticing. */
+import { BREVO_FORM_ACTION, TURNSTILE_SITEKEY, EMAIL, SIGNUP_LIVE } from '../site';
+
+interface Props {
+  /** Anchor id of the wrapper, for in-page links such as #signup. */
+  id?: string;
+  submitLabel?: string;
+}
+const { id = 'signup', submitLabel = 'Send me the worksheets' } = Astro.props;
+const live = SIGNUP_LIVE;
+---
+
+{live && (
+  <div class="signup" id={id}>
+    <form
+      class="signup__form"
+      id="course-signup"
+      method="POST"
+      action={BREVO_FORM_ACTION}
+      data-type="subscription"
+      data-help-mail={EMAIL}
+    >
+      <div class="field">
+        <label class="field__label" for="FIRSTNAME">First name</label>
+        <input class="field__input" type="text" id="FIRSTNAME" name="FIRSTNAME" maxlength="200" autocomplete="given-name" />
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="EMAIL">
+          Email <span class="field__req" aria-hidden="true">*</span>
+        </label>
+        <input class="field__input" type="email" id="EMAIL" name="EMAIL" required autocomplete="email" />
+      </div>
+
+      {/* The link stays outside the label, so opening the policy and ticking
+          the box are separate actions. The sentence names everything that is
+          sent: the worksheets and the lesson path first, then more email about
+          lessons and the English course. A policy informs; it is not
+          "accepted" here. */}
+      <div class="consent">
+        <input type="checkbox" id="OPT_IN" name="OPT_IN" value="1" required />
+        <div class="consent__copy">
+          <label for="OPT_IN">
+            Yes, send me the worksheets and the lesson path, and after that more emails about new
+            lessons, learning material and my English course. I can unsubscribe at any time.
+          </label>{' '}
+          <a class="consent__link" href="/privacy/#signup">Privacy policy</a>
+        </div>
+      </div>
+
+      {/* Brevo's own trap field: not rendered, so autofill skips it, and
+          emptied again by the script below. A filled trap makes Brevo drop the
+          signup while answering "success". The name must stay. */}
+      <div class="hp" aria-hidden="true" hidden>
+        <label for="email_address_check">Leave this empty</label>
+        <input type="text" id="email_address_check" name="email_address_check" tabindex="-1" autocomplete="off" />
+      </div>
+
+      <input type="hidden" name="locale" value="en" />
+
+      <div class="turnstile" id="turnstile-slot" data-sitekey={TURNSTILE_SITEKEY} hidden></div>
+
+      <button class="signup__submit" type="submit">{submitLabel}</button>
+      <p class="signup__status" id="course-signup-status" role="status" aria-live="polite"></p>
+    </form>
+    <noscript>
+      <style is:inline>#course-signup { display: none; }</style>
+      <p class="signup__noscript">
+        The signup needs JavaScript, because it includes a security check. Please switch it on for
+        this page, or write to{' '}
+        <a href={`mailto:${EMAIL}`}>{EMAIL}</a> and we will add you by hand.
+      </p>
+    </noscript>
+  </div>
+)}
+
+{live && (
+  <script is:inline>
+    (function () {
+      var form = document.getElementById('course-signup');
+      var status = document.getElementById('course-signup-status');
+      if (!form || !status || !window.fetch || !window.FormData) return;
+      var THANKS = '/thank-you/';
+      var HELP = form.dataset.helpMail ? ' If it still does not work, write to ' + form.dataset.helpMail + '.' : '';
+      var sending = false;
+
+      var freshCheck = function () {
+        try {
+          if (window.turnstile && window.hjTurnstileWidget !== undefined) window.turnstile.reset(window.hjTurnstileWidget);
+        } catch (error) { /* the next attempt waits and reports */ }
+      };
+
+      window.addEventListener('pageshow', function (event) {
+        if (!event.persisted) return;
+        sending = false;
+        var restored = form.querySelector('[type="submit"]');
+        if (restored) restored.disabled = false;
+        status.textContent = '';
+        freshCheck();
+      });
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        if (sending) return;
+        sending = true;
+        status.textContent = 'Sending...';
+        var button = form.querySelector('[type="submit"]');
+        if (button) button.disabled = true;
+
+        var stop = function (message) {
+          sending = false;
+          if (button) button.disabled = false;
+          status.textContent = message;
+          freshCheck();
+        };
+        var token = function () {
+          var field = form.querySelector('[name="cf-turnstile-response"]');
+          return field && field.value ? field.value : '';
+        };
+        /* Brevo drops a signup that arrives without the check's answer while
+           saying "success", so wait for it, up to twenty seconds. */
+        var waitForCheck = function () {
+          return new Promise(function (resolve) {
+            if (token()) { resolve(true); return; }
+            form.dispatchEvent(new Event('focusin', { bubbles: true }));
+            var waited = 0;
+            var timer = setInterval(function () {
+              waited += 250;
+              if (token()) { clearInterval(timer); resolve(true); }
+              else if (form.dataset.checkFailed === '1' || waited >= 20000) { clearInterval(timer); resolve(false); }
+            }, 250);
+          });
+        };
+
+        waitForCheck()
+          .then(function (checked) {
+            if (!checked) {
+              stop('The security check did not answer. Please reload the page and try again.' + HELP);
+              return null;
+            }
+            var trap = form.querySelector('[name="email_address_check"]');
+            if (trap) trap.value = '';
+            return fetch(form.action + '?isAjax=1', { method: 'POST', body: new FormData(form) })
+              .then(function (response) { return response.json(); });
+          })
+          .then(function (answer) {
+            if (answer === null) return;
+            if (answer && answer.success === true) {
+              window.location.assign(THANKS);
+              return;
+            }
+            stop('That did not work. Please check your email address and try again.');
+          })
+          .catch(function () {
+            /* No second plain POST: if this request reached Brevo, the check
+               answer is used up and a resend would be dropped silently. */
+            stop('Sending did not work just now. Please try again in a minute.' + HELP);
+          });
+      });
+    })();
+  </script>
+)}
+
+{live && (
+  <script is:inline>
+    (function () {
+      var form = document.getElementById('course-signup');
+      var slot = document.getElementById('turnstile-slot');
+      if (!form || !slot) return;
+
+      window.hjTurnstileReady = function () {
+        if (!window.turnstile) return;
+        slot.hidden = false;
+        window.hjTurnstileWidget = window.turnstile.render(slot, {
+          sitekey: slot.dataset.sitekey,
+          language: 'en',
+          size: 'compact',
+        });
+      };
+
+      var requested = false;
+      function requestTurnstile() {
+        if (requested) return;
+        requested = true;
+        form.removeEventListener('focusin', requestTurnstile);
+        form.removeEventListener('input', requestTurnstile);
+        var script = document.createElement('script');
+        script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=hjTurnstileReady';
+        script.async = true;
+        script.onerror = function () { form.dataset.checkFailed = '1'; };
+        document.head.appendChild(script);
+      }
+      form.addEventListener('focusin', requestTurnstile);
+      form.addEventListener('input', requestTurnstile);
+    })();
+  </script>
+)}
+
+<style>
+  .signup {
+    padding: var(--space-l);
+    border: var(--border-subtle);
+    border-radius: var(--radius-l);
+    background: var(--surface-raised);
+  }
+
+  .signup__form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-s);
+  }
+
+  .field__label {
+    display: block;
+    margin-bottom: var(--space-3xs);
+    font-size: var(--text-s);
+    font-weight: var(--weight-strong);
+  }
+
+  .field__req {
+    color: var(--accent);
+  }
+
+  .field__input {
+    width: 100%;
+    padding: 0.7em 0.9em;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-s);
+    background: var(--surface-raised);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: var(--text-m);
+  }
+
+  .field__input:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 1px;
+  }
+
+  .consent {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2xs);
+    font-size: var(--text-s);
+    line-height: var(--leading-normal);
+  }
+
+  .consent__link {
+    color: var(--link);
+  }
+
+  .hp,
+  .turnstile[hidden] {
+    display: none;
+  }
+
+  .signup__status {
+    color: var(--ink-muted);
+    font-size: var(--text-s);
+  }
+
+  .signup__status:empty {
+    display: none;
+  }
+
+  .signup__noscript {
+    line-height: var(--leading-normal);
+  }
+
+  .signup__submit {
+    padding: 0.8em 1.5em;
+    border: 0;
+    border-radius: var(--radius-s);
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-family: inherit;
+    font-size: var(--text-m);
+    font-weight: var(--weight-strong);
+    cursor: pointer;
+    transition: background var(--motion-fast) var(--easing-standard);
+  }
+
+  .signup__submit:hover {
+    background: var(--accent-deep);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .signup__submit {
+      transition: none;
+    }
+  }
+</style>

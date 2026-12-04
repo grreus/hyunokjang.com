@@ -12,34 +12,14 @@ export const YOUTUBE = 'https://www.youtube.com/@hyunokjang';
 export const WORKSHEETS = 'https://koreanischkurs.com/en/downloads/';
 export const KOREANISCHKURS = 'https://koreanischkurs.com/en/';
 
-/* Her English playlists in the order a beginner takes them (read from the
- * channel on 4 December 2026; counts are the playlist sizes that day and are
- * not shown on the page, so they cannot go stale there). */
-const PL = (id: string) => `https://www.youtube.com/playlist?list=${id}`;
-export const PLAYLISTS = [
-  {
-    title: 'The Korean alphabet in 8 steps',
-    text: 'Start here. Eight short lessons take you through every letter of Hangeul, and after them you can read Korean.',
-    href: PL('PLN9K6U8skCgsYM6RpYdhoQKhYzMcROhAY'),
-  },
-  {
-    title: 'Hangeul pronunciation drills',
-    text: 'Repeat after me. Extra practice for the alphabet, so the sounds sit right from the first day.',
-    href: PL('PLN9K6U8skCguldJJrYWdDFnfP2jkTa0ys'),
-  },
-  {
-    title: 'Korean for beginners',
-    text: 'Thirty lessons in order: greetings, introducing yourself, particles, verbs, numbers and your first real sentences.',
-    href: PL('PLN9K6U8skCgskauMocQyr1FlwnCVi7imK'),
-  },
-  {
-    title: 'Pronunciation rules',
-    text: 'Why Korean is not always read the way it is written, one rule at a time.',
-    href: PL('PLN9K6U8skCgutI-bzpvN3OBt-LkiRswhI'),
-  },
-  {
-    title: 'Irregular verbs and adjectives',
-    text: 'The verbs that change shape when you conjugate them, and the pattern behind each group.',
-    href: PL('PLN9K6U8skCgvJhUfKym-SSkPswgUyV0tZ'),
-  },
-] as const;
+
+/* The worksheet signup (owner plan of 4 December 2026): a Brevo form on the
+ * Koreanischkurs English list, posted the way koreanischkurs.com posts its
+ * Lernpfad form (src/components/CourseSignup.astro). Both values come from
+ * the form the owner creates in Brevo (docs/brevo-signup.md): the action is
+ * the form's "serve" address, the site key is the Turnstile key in Brevo's
+ * own embed code. While the action is empty the site shows no form at all,
+ * because a form that cannot deliver would drop signups silently. */
+export const BREVO_FORM_ACTION = '';
+export const TURNSTILE_SITEKEY = '';
+export const SIGNUP_LIVE = BREVO_FORM_ACTION !== '' && TURNSTILE_SITEKEY !== '';

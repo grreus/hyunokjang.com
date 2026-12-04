@@ -1,46 +1,101 @@
 ---
-/* Home: recognition and the path. A visitor who knows Hyunok from YouTube
- * sees the same teacher, the lessons in the order to take them, and the
- * free worksheets. Hyunok speaks in the first person (owner ruling of
- * 18 November 2026). Every video link is a plain link: no embed, no cookie.
+/* Home: what ChatGPT and Perplexity send people to (42 landings in the
+ * owner's log check of 4 December 2026). It keeps the old site's title,
+ * description and phrases word for word wherever they are still true
+ * (docs/geo-baseline.md records them and what was dropped). One plain
+ * sentence near the top answers the question an assistant gets; the FAQ
+ * and the Course and FAQPage data say the same in machine-readable form.
  *
- * The signup form arrives when Portal's English newsletter door works
- * (owner, 2 December 2026); until then the page asks for nothing. */
+ * Hyunok speaks in the first person where she teaches; the brand line
+ * "Taught by Hyunok" stays as the old page had it. */
 import Base from '../layouts/Base.astro';
 import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
 import Button from '@estate/chassis/components/Button.astro';
-import { SITE_NAME, YOUTUBE, WORKSHEETS, KOREANISCHKURS, PLAYLISTS } from '../site';
+import VideoFacade from '../components/VideoFacade.astro';
+import CourseSignup from '../components/CourseSignup.astro';
+import { YOUTUBE, WORKSHEETS, SIGNUP_LIVE } from '../site';
+import { ANSWER, ORG, PERSON, COURSE_NODE } from '../data/schema';
+import { COURSE, FIRST_LESSON, VIDEO_LESSONS, lessonPath } from '../data/course';
 
-const description =
-  'Learn Korean in English with Hyunok Jang: the Korean alphabet in eight steps, thirty beginner lessons and free worksheets, in the order to take them.';
+const part = (id: string) => COURSE.find((p) => p.id === id)!;
+const pronunciation = part('pronunciation').lessons.length;
+const irregular = part('irregular').lessons.length;
+const first = FIRST_LESSON;
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Person',
-  name: SITE_NAME,
-  url: 'https://hyunokjang.com/',
-  image: 'https://hyunokjang.com/images/hyunok-jang-1080.jpg',
-  jobTitle: 'Korean teacher',
-  worksFor: { '@type': 'Organization', name: 'Koreanischkurs', url: KOREANISCHKURS },
-  sameAs: [YOUTUBE],
+const answer = ANSWER;
+
+const faq = [
+  {
+    q: 'Is it really free?',
+    a: `Yes. All ${VIDEO_LESSONS.length} lessons, from Hangul to the beginner lessons, cost nothing. No card, no trial, no catch.`,
+  },
+  {
+    q: 'Do I need an account?',
+    a: 'No. Every lesson is an open page. Press play and start; nothing asks you to sign in.',
+  },
+  {
+    q: 'What do I get by email?',
+    a: SIGNUP_LIVE
+      ? 'If you sign up, my worksheets and the lesson path, one step after the other, and after that news about new lessons and my English course. Signing up is optional, and you can unsubscribe at any time.'
+      : 'Nothing unless you ask for it. The worksheets for Hangul and the first lessons are free to download, and a signup for them by email is coming.',
+  },
+  {
+    q: 'Do I need to know any Korean already?',
+    a: 'No. You start at the very beginning, with the alphabet. If you have never seen a Korean letter, you are exactly who this is for.',
+  },
+  {
+    q: 'How long until I can read Korean?',
+    a: 'Most people can read Hangul in about two weeks, with a little practice each day. Meaning comes later. Reading comes first.',
+  },
+  {
+    q: 'Do I need any apps or materials?',
+    a: 'No. Everything is here: short videos, repeat-after drills, and native-speaker audio, with a written summary for every lesson. Just press play and follow along.',
+  },
+  {
+    q: 'Who teaches the lessons?',
+    a: 'Hyunok Jang, who has taught Korean for more than twenty years. You may already know her from YouTube.',
+  },
+  {
+    q: 'Is this the same as the YouTube videos?',
+    a: 'The same trusted lessons, organized into one clear path with a summary for each, so you always know what comes next.',
+  },
+];
+
+const reading = [
+  ['가', 'ga'], ['나', 'na'], ['다', 'da'], ['라', 'ra'], ['마', 'ma'],
+  ['바', 'ba'], ['사', 'sa'], ['자', 'ja'], ['한', 'han'], ['글', 'geul'],
+];
+
+const faqPage = {
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 };
+const jsonLd = { '@context': 'https://schema.org', '@graph': [ORG, PERSON, COURSE_NODE, faqPage] };
 ---
 
-<Base title="Learn Korean in English" description={description} canonical="/" jsonLd={jsonLd}>
+<Base
+  title="Learn Korean Free with Hyunok | Start with Hangul"
+  exactTitle={true}
+  description="Free Korean lessons for English speakers, taught by Hyunok Jang. Start with Hangul and follow one clear path from your first letters. Join free."
+  canonical="/"
+  jsonLd={jsonLd}
+>
   <section class="l-section">
     <div class="l-shell">
       <div class="hero">
         <div class="l-stack l-stack--loose">
           <SectionHeader
             as="h1"
-            eyebrow="Learn Korean in English"
-            title="Hi, I'm Hyunok. Let's learn Korean, one step at a time."
-            deck="I have taught Korean for more than twenty years. Here are my lessons in English, in the order I would teach them to you: first the alphabet, then your first sentences."
+            eyebrow="Free Korean lessons · @hyunokjang"
+            title="Learn Korean the right way."
+            deck="It begins where Korean actually begins: with Hangul. The same lessons you have seen on YouTube, brought into one guided path that always shows you what comes next. Taught by Hyunok, and free to join."
           />
+          <p class="answer">{answer}</p>
           <div class="l-cluster">
-            <Button href={PLAYLISTS[0].href}>Start with the alphabet</Button>
-            <Button href={YOUTUBE} variant="ghost">My YouTube channel</Button>
+            <Button href={lessonPath(first.slug)}>Start with Hangul</Button>
+            <Button href="/join/" variant="ghost">Join free</Button>
           </div>
+          <p class="small">No account. No card. Start with Hangul today.</p>
         </div>
         <figure class="hero__photo">
           <img
@@ -52,58 +107,129 @@ const jsonLd = {
             alt="Hyunok Jang, Korean teacher, smiling and holding a pointer"
             fetchpriority="high"
           />
+          <figcaption class="small">Hyunok Jang · 20+ years teaching</figcaption>
         </figure>
       </div>
     </div>
   </section>
 
-  <section id="lessons" class="l-section l-section--light">
+  <section class="l-section l-section--light">
     <div class="l-shell l-stack l-stack--loose">
-      <SectionHeader
-        eyebrow="The lessons"
-        title="Five playlists, in this order"
-        deck="Every lesson is a short video on YouTube. Take them from the top and you always know what comes next."
-      />
-      <ol class="path">
-        {PLAYLISTS.map((p, i) => (
-          <li class="path__step">
-            <span class="path__num" aria-hidden="true">{i + 1}</span>
-            <div class="path__body">
-              <h3 class="path__title"><a href={p.href}>{p.title}</a></h3>
-              <p class="path__text">{p.text}</p>
-            </div>
-          </li>
-        ))}
-      </ol>
-      <p class="note">
-        Did you learn in the Classroom on this website? It has closed. The lessons were these
-        videos, so you can carry on right where you stopped.
+      <SectionHeader eyebrow="The free course" title="What you get, free" />
+      <ul class="cards">
+        <li class="card">
+          <h3 class="card__title"><a href="/course/#hangul">Begin with Hangul</a></h3>
+          <p>The Korean alphabet in eight clear steps. A little each day and you can read in about two weeks. It is the foundation everything else is built on.</p>
+        </li>
+        <li class="card">
+          <h3 class="card__title">Lessons that actually teach</h3>
+          <p>Every lesson pairs a short video with a written summary, and the alphabet lessons add a repeat-after drill and native-speaker audio, so the sounds are right from day one.</p>
+        </li>
+        <li class="card">
+          <h3 class="card__title"><a href="/course/#beginners">One clear path</a></h3>
+          <p>Thirty beginner lessons, in order. Never wonder what comes next.</p>
+        </li>
+        <li class="card">
+          <h3 class="card__title"><a href="/course/#pronunciation">Pronunciation and irregular verbs</a></h3>
+          <p>{`${pronunciation} lessons on why Korean is not always read the way it is written, and ${irregular} on the verbs that change shape.`}</p>
+        </li>
+      </ul>
+      <p class="plain">
+        Learning a language takes real time and steady effort. We tell you that plainly. No hype, no
+        shortcuts that fall apart later, just a clear path and a calm teacher.
       </p>
+      <p class="plain">Taught by Hyunok Jang, who has guided learners for more than twenty years.</p>
     </div>
   </section>
 
   <section class="l-section">
     <div class="l-shell l-stack l-stack--loose">
+      <SectionHeader eyebrow="How it works" title="Three steps, no sign-in" />
+      <ol class="steps">
+        <li>
+          <h3 class="card__title">Join free</h3>
+          <p>There is nothing to create: no account, no card, no catch. The whole course is open.</p>
+        </li>
+        <li>
+          <h3 class="card__title">Start with Hangul</h3>
+          <p>You land on Step 1 of the alphabet. Press play and learn your first Korean letters today.</p>
+        </li>
+        <li>
+          <h3 class="card__title">Keep going, in order</h3>
+          <p>Follow the path lesson by lesson, at your own pace.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="l-section l-section--paper">
+    <div class="l-shell l-shell--prose l-stack l-stack--loose">
+      <SectionHeader
+        eyebrow="See how Hyunok teaches"
+        title="Lesson 1: the ten basic vowels"
+        deck="The same teaching from the channel, now in one clear path."
+      />
+      <VideoFacade id={first.video!} title={first.title} loading="lazy" />
+      <div><Button href={lessonPath(first.slug)}>Open lesson 1</Button></div>
+    </div>
+  </section>
+
+  <section class="l-section">
+    <div class="l-shell l-shell--prose l-stack l-stack--loose">
+      <SectionHeader eyebrow="Questions" title="Everything you might wonder before you start" />
+      <div class="faq">
+        {faq.map((f) => (
+          <details class="faq__item">
+            <summary class="faq__q">{f.q}</summary>
+            <p class="faq__a">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="l-section l-section--light">
+    <div class="l-shell l-stack l-stack--loose">
+      <SectionHeader
+        eyebrow="Can you read these?"
+        title="Tap each card to check your reading"
+        deck="No score, no pressure. If you can read a few of these, you are already further than you think."
+      />
+      <ul class="reading">
+        {reading.map(([hangul, sound]) => (
+          <li>
+            <details class="reading__card">
+              <summary lang="ko">{hangul}</summary>
+              <span>{sound}</span>
+            </details>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="l-section">
+    <div class="l-shell l-shell--prose l-stack l-stack--loose">
       <SectionHeader
         eyebrow="Practice on paper"
         title="Free worksheets"
-        deck="Writing helps you remember. My worksheets for Hangeul and the first lessons are free to download and print."
+        deck={SIGNUP_LIVE
+          ? 'Writing helps you remember. Leave your email and I will send you my worksheets and the lesson path, one step after the other.'
+          : 'Writing helps you remember. My worksheets for Hangul and the first lessons are free to download and print.'}
       />
-      <div class="l-cluster">
-        <Button href={WORKSHEETS} variant="ghost">Get the worksheets</Button>
-      </div>
+      {SIGNUP_LIVE ? <CourseSignup /> : <div><Button href={WORKSHEETS} variant="ghost">Get the worksheets</Button></div>}
     </div>
   </section>
 
   <section class="l-section l-section--paper">
     <div class="l-shell l-stack l-stack--loose">
       <SectionHeader
-        eyebrow="What comes next"
-        title="I am building a course in English"
-        deck="Until it opens, every new lesson appears on my YouTube channel first. Subscribe there and you will see it."
+        title="Ready to read your first Korean?"
+        deck="Begin with Hangul today. It is free to join, and the first step is waiting for you."
       />
       <div class="l-cluster">
-        <Button href={YOUTUBE}>Subscribe on YouTube</Button>
+        <Button href={lessonPath(first.slug)}>Start with Hangul</Button>
+        <Button href={YOUTUBE} variant="ghost">My YouTube channel</Button>
       </div>
     </div>
   </section>
@@ -138,62 +264,134 @@ const jsonLd = {
     background: var(--media-placeholder);
   }
 
-  .path {
-    display: grid;
-    gap: var(--space-m);
+  .hero__photo figcaption {
+    margin-top: var(--space-2xs);
+    text-align: center;
+  }
+
+  .answer {
     max-width: var(--width-prose);
+    padding: var(--space-s) var(--space-m);
+    border-left: 3px solid var(--highlight);
+    background: var(--highlight-soft);
+    color: var(--ink);
+    font-size: var(--text-m);
+    line-height: var(--leading-relaxed);
+  }
+
+  .small {
+    color: var(--ink-muted);
+    font-size: var(--text-s);
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-m);
     padding: 0;
     list-style: none;
   }
 
-  .path__step {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    gap: var(--space-m);
-    align-items: start;
+  @media (min-width: 768px) {
+    .cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .card {
     padding: var(--space-m);
     background: var(--surface-raised);
     border: var(--border-subtle);
     border-radius: var(--radius-m);
+    line-height: var(--leading-relaxed);
   }
 
-  .path__num {
-    display: grid;
-    place-items: center;
-    width: var(--control-hit-size);
-    height: var(--control-hit-size);
-    background: var(--highlight-soft);
-    color: var(--highlight-ink);
-    border-radius: var(--radius-pill);
-    font-family: var(--font-display);
-    font-weight: var(--weight-display);
-  }
-
-  .path__title {
+  .card__title {
+    margin-bottom: var(--space-2xs);
     font-size: var(--text-l);
     font-weight: var(--weight-display);
   }
 
-  .path__title a {
+  .card__title a {
     color: var(--link);
     text-decoration: none;
   }
 
-  .path__title a:hover {
-    color: var(--link-hover);
+  .card__title a:hover {
     text-decoration: underline;
   }
 
-  .path__text {
+  .plain {
+    max-width: var(--width-prose);
+    color: var(--ink-muted);
+    line-height: var(--leading-relaxed);
+  }
+
+  .steps {
+    display: grid;
+    gap: var(--space-m);
+    max-width: var(--width-prose);
+    padding-left: var(--space-l);
+    line-height: var(--leading-relaxed);
+  }
+
+  .steps li::marker {
+    color: var(--ink-muted);
+    font-weight: var(--weight-strong);
+  }
+
+  .faq {
+    display: grid;
+    gap: var(--space-2xs);
+  }
+
+  .faq__item {
+    padding: var(--space-s) var(--space-m);
+    border: var(--border-subtle);
+    border-radius: var(--radius-m);
+    background: var(--surface-raised);
+  }
+
+  .faq__q {
+    font-weight: var(--weight-strong);
+    cursor: pointer;
+  }
+
+  .faq__a {
     margin-top: var(--space-2xs);
     color: var(--ink-muted);
     line-height: var(--leading-relaxed);
   }
 
-  .note {
+  .reading {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(5rem, 1fr));
+    gap: var(--space-s);
     max-width: var(--width-prose);
+    padding: 0;
+    list-style: none;
+  }
+
+  .reading__card {
+    padding: var(--space-s);
+    border: var(--border-subtle);
+    border-radius: var(--radius-m);
+    background: var(--surface-raised);
+    text-align: center;
+  }
+
+  .reading__card summary {
+    font-size: var(--h-3);
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .reading__card summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .reading__card span {
     color: var(--ink-muted);
     font-size: var(--text-s);
-    line-height: var(--leading-relaxed);
   }
 </style>

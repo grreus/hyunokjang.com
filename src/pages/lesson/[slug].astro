@@ -1,0 +1,225 @@
+---
+/* One lesson page per lesson of the free course, on the address the lesson
+ * had in the former Classroom (/lesson/{slug}/). The video is a facade: no
+ * request to YouTube until the reader presses play. Previous and next keep
+ * the course order; the signup sits under the lesson. */
+import Base from '../../layouts/Base.astro';
+import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
+import VideoFacade from '../../components/VideoFacade.astro';
+import CourseSignup from '../../components/CourseSignup.astro';
+import { LESSONS, lessonPath } from '../../data/course';
+import { LISTEN } from '../../data/audio';
+import { SITE_NAME, SIGNUP_LIVE } from '../../site';
+
+export function getStaticPaths() {
+  return LESSONS.map((lesson, i) => ({
+    params: { slug: lesson.slug },
+    props: { index: i },
+  }));
+}
+
+const { index } = Astro.props as { index: number };
+const lesson = LESSONS[index];
+const prev = LESSONS[index - 1];
+const next = LESSONS[index + 1];
+const numberInPart = lesson.part.lessons.filter((l) => !l.intro).findIndex((l) => l.slug === lesson.slug) + 1;
+const eyebrow = lesson.intro ? `${lesson.part.title}, introduction` : `${lesson.part.title}, lesson ${numberInPart}`;
+const path = lessonPath(lesson.slug);
+const listen = LISTEN[lesson.slug] ?? [];
+
+const description =
+  lesson.summary?.split(/(?<=\.)\s/)[0] ??
+  `${lesson.title}: ${eyebrow.toLowerCase()} in Hyunok Jang's free Korean course in English.`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'LearningResource',
+  name: lesson.title,
+  description,
+  url: encodeURI(`https://hyunokjang.com${path}`),
+  inLanguage: 'en',
+  isAccessibleForFree: true,
+  learningResourceType: lesson.video ? 'Video lesson' : 'Introduction',
+  author: { '@type': 'Person', name: SITE_NAME },
+  isPartOf: { '@type': 'Course', name: 'Free Korean Course in English', url: 'https://hyunokjang.com/course/' },
+  ...(lesson.video && {
+    video: {
+      '@type': 'VideoObject',
+      name: lesson.title,
+      description,
+      embedUrl: `https://www.youtube-nocookie.com/embed/${lesson.video}`,
+      contentUrl: `https://www.youtube.com/watch?v=${lesson.video}`,
+      thumbnailUrl: `https://hyunokjang.com/images/video/${lesson.video}.webp`,
+    },
+  }),
+};
+---
+
+<Base title={`${lesson.title}: free Korean lesson`} description={description} canonical={path} jsonLd={jsonLd}>
+  <article class="l-section">
+    <div class="l-shell l-shell--prose l-stack l-stack--loose">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/course/">Free course</a> / <a href={`/course/#${lesson.part.id}`}>{lesson.part.title}</a>
+      </nav>
+      <SectionHeader as="h1" eyebrow={eyebrow} title={lesson.title} />
+
+      {lesson.video && <VideoFacade id={lesson.video} title={lesson.title} />}
+
+      {lesson.summary && (
+        <div class="summary">
+          {lesson.summary.split(/\n\n+/).map((para) => <p>{para}</p>)}
+        </div>
+      )}
+
+      {listen.length > 0 && (
+        <div class="l-stack">
+          <h2 class="sub">Listen and repeat</h2>
+          <p class="summary">Press play, listen, and say each one out loud after me.</p>
+          <ul class="listen">
+            {listen.map((clip) => (
+              <li class="listen__item">
+                <span class="listen__word" lang="ko">{clip.label}</span>
+                <audio controls preload="none" src={clip.src}></audio>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {lesson.drill && (
+        <div class="l-stack">
+          <h2 class="sub">Practice: say it with me</h2>
+          <p class="summary">Watch the lesson first, then repeat after me in this short drill.</p>
+          <VideoFacade id={lesson.drill} title={`Pronunciation drill: ${lesson.title}`} loading="lazy" />
+        </div>
+      )}
+
+      {lesson.worksheets && lesson.worksheets.length > 0 && (
+        <div class="l-stack">
+          <h2 class="sub">Worksheets</h2>
+          <ul class="sheets">
+            {lesson.worksheets.map((w) => (
+              <li><a href={`/worksheets/${w.file}`}>{w.title}</a> (PDF)</li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      <nav class="pager" aria-label="Lessons">
+        {prev ? (
+          <a class="pager__link" href={lessonPath(prev.slug)} rel="prev">
+            <span class="pager__dir">Previous</span>
+            <span>{prev.title}</span>
+          </a>
+        ) : <span></span>}
+        {next ? (
+          <a class="pager__link pager__link--next" href={lessonPath(next.slug)} rel="next">
+            <span class="pager__dir">Next</span>
+            <span>{next.title}</span>
+          </a>
+        ) : <span></span>}
+      </nav>
+
+      {SIGNUP_LIVE && (
+        <div class="l-stack">
+          <h2 class="sub">The worksheets, by email</h2>
+          <CourseSignup />
+        </div>
+      )}
+    </div>
+  </article>
+</Base>
+
+<style>
+  .crumbs {
+    color: var(--ink-muted);
+    font-size: var(--text-s);
+  }
+
+  .crumbs a {
+    color: var(--link);
+  }
+
+  .summary {
+    color: var(--ink);
+    font-size: var(--text-m);
+    line-height: var(--leading-relaxed);
+  }
+
+  .summary p + p {
+    margin-top: var(--space-s);
+  }
+
+  .sub {
+    font-size: var(--h-4);
+  }
+
+  .listen {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: var(--space-xs);
+    padding: 0;
+    list-style: none;
+  }
+
+  .listen__item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3xs);
+    padding: var(--space-xs) var(--space-s);
+    border: var(--border-subtle);
+    border-radius: var(--radius-m);
+    background: var(--surface-raised);
+  }
+
+  .listen__word {
+    font-size: var(--text-l);
+    font-weight: var(--weight-strong);
+  }
+
+  .listen__item audio {
+    width: 100%;
+  }
+
+  .sheets {
+    padding-left: var(--space-l);
+    line-height: var(--leading-relaxed);
+  }
+
+  .sheets a {
+    color: var(--link);
+  }
+
+  .pager {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-s);
+    padding-top: var(--space-m);
+    border-top: var(--border-subtle);
+  }
+
+  .pager__link {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3xs);
+    color: var(--link);
+    font-weight: var(--weight-medium);
+    text-decoration: none;
+  }
+
+  .pager__link:hover {
+    text-decoration: underline;
+  }
+
+  .pager__link--next {
+    text-align: right;
+  }
+
+  .pager__dir {
+    color: var(--ink-muted);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-strong);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+  }
+</style>

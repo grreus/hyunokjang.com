@@ -1,0 +1,78 @@
+---
+/* /join/: the old Classroom signup address, and the second most common page
+ * ChatGPT sends people to (22 of 67 landings in the owner's log check of
+ * 4 December 2026). It keeps its address and answers 200 as the signup page
+ * of the free course: no account any more, the first lesson one click away,
+ * and the worksheet signup once the Brevo form exists. Until then the page
+ * still does its job: it starts the course. */
+import Base from '../../layouts/Base.astro';
+import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
+import Button from '@estate/chassis/components/Button.astro';
+import CourseSignup from '../../components/CourseSignup.astro';
+import { FIRST_LESSON, VIDEO_LESSONS, lessonPath } from '../../data/course';
+import { SIGNUP_LIVE, WORKSHEETS } from '../../site';
+
+const description = SIGNUP_LIVE
+  ? 'Join my free Korean course in English: no account needed. Leave your email for the worksheets and the lesson path, or start with lesson 1 right away.'
+  : 'Join my free Korean course in English: no account needed. Start with lesson 1 right away.';
+---
+
+<Base title="Join the free Korean course" description={description} canonical="/join/">
+  <section class="l-section">
+    <div class="l-shell l-shell--prose l-stack l-stack--loose">
+      <SectionHeader
+        as="h1"
+        eyebrow="Free Korean course"
+        title="Join my free Korean course"
+        deck={`You do not need an account. All ${VIDEO_LESSONS.length} lessons are open to everyone, so you can start right now with the Korean alphabet.`}
+      />
+      <div class="l-cluster">
+        <Button href={lessonPath(FIRST_LESSON.slug)}>Start with lesson 1</Button>
+        <Button href="/course/" variant="ghost">See all lessons</Button>
+      </div>
+
+      {SIGNUP_LIVE ? (
+        <div class="l-stack">
+          <h2 class="sub">The worksheets and the lesson path, by email</h2>
+          <p class="lead">
+            Writing helps you remember. Leave your email and I will send you my worksheets and the
+            lesson path, one step after the other.
+          </p>
+          <CourseSignup id="join" />
+        </div>
+      ) : (
+        <div class="l-stack">
+          <h2 class="sub">Worksheets</h2>
+          <p class="lead">
+            Writing helps you remember. My worksheets for Hangul and the first lessons are free to
+            download and print.
+          </p>
+          <div><Button href={WORKSHEETS} variant="ghost">Get the worksheets</Button></div>
+        </div>
+      )}
+
+      <p class="note">
+        Did you have an account in the Classroom? The login has closed, but the lessons are the same
+        and so are their addresses, so you can carry on right where you stopped.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .sub {
+    font-size: var(--h-4);
+  }
+
+  .lead {
+    color: var(--ink-muted);
+    font-size: var(--text-m);
+    line-height: var(--leading-relaxed);
+  }
+
+  .note {
+    color: var(--ink-muted);
+    font-size: var(--text-s);
+    line-height: var(--leading-relaxed);
+  }
+</style>

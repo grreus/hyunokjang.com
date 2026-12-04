@@ -1,0 +1,50 @@
+---
+/* Where a visitor lands after the worksheet signup: the form's script sends
+ * them here, and the Brevo form's double opt-in redirect points here too
+ * (docs/brevo-signup.md). One page for two moments, so it never says an
+ * email has already arrived or that the subscription is active. noindex and
+ * kept out of the sitemap (astro.config.mjs): a step in a flow, not a page to
+ * arrive at from a search. */
+import Base from '../../layouts/Base.astro';
+import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
+import Button from '@estate/chassis/components/Button.astro';
+---
+
+<Base
+  title="Thank you for signing up"
+  description="Your signup for the worksheets has reached us. Here is what happens next."
+  canonical="/thank-you/"
+  noindex={true}
+>
+  <section class="l-section">
+    <div class="l-shell l-shell--prose l-stack">
+      <SectionHeader as="h1" title="Thank you for signing up" />
+      <h2 class="step">Did you just send the form?</h2>
+      <p class="lead">
+        Then please check your inbox. I am sending you an email with a confirmation link. Only after
+        you click it do the worksheets and the lesson path come. If you cannot find the email, look
+        in your spam folder too.
+      </p>
+      <h2 class="step">Have you already confirmed your address?</h2>
+      <p class="lead">
+        Then everything is done. The first email with the worksheets follows shortly.
+      </p>
+      <p class="lead">Until then, you can start with the first lesson right away.</p>
+      <div>
+        <Button href="/course/">Go to the free course</Button>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .step {
+    font-size: var(--h-4);
+  }
+
+  .lead {
+    color: var(--ink-muted);
+    font-size: var(--text-m);
+    line-height: var(--leading-relaxed);
+  }
+</style>

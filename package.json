@@ -12,7 +12,9 @@
     "lint:css": "stylelint \"src/styles/*.css\"",
     "check:content": "node node_modules/@estate/chassis/ci/check-content.mjs dist",
     "check:site": "node scripts/check-site.mjs",
-    "check": "npm run check:tokens && npm run lint:css && npm run check:content && npm run check:site"
+    "check": "npm run check:tokens && npm run lint:css && npm run check:content && npm run check:site && npm run check:old-urls",
+    "gen:nginx": "node scripts/old-addresses.mjs > deploy/nginx/old-addresses.conf",
+    "check:old-urls": "node scripts/check-old-urls.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.7.3",

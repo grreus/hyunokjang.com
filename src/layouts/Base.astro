@@ -2,8 +2,10 @@
 /* Base page shell: global styles in contract order (chassis tokens ->
  * brand.css -> chassis base), chassis Head, site chrome.
  *
- * English only. No cookies, no third-party script, no embed: every YouTube
- * link is a plain link. Imprint and Privacy are linked in every footer. */
+ * English only. No cookies and nothing loaded from another host at page
+ * load. Lesson videos are facades (components/VideoFacade.astro): the
+ * handler below loads one youtube-nocookie player only when its play link is
+ * pressed. Imprint and Privacy are linked in every footer. */
 import '@estate/chassis/tokens/base.css';
 import '../styles/brand.css';
 import '@estate/chassis/styles/base.css';
@@ -17,8 +19,11 @@ interface Props {
   ogImage?: string;
   jsonLd?: Record<string, unknown>;
   noindex?: boolean;
+  /** Use the title exactly, without " | Hyunok Jang" (the home page keeps the
+   * old site's title word for word, docs/geo-baseline.md). */
+  exactTitle?: boolean;
 }
-const { title, description, canonical, ogImage, jsonLd, noindex = false } = Astro.props;
+const { title, description, canonical, ogImage, jsonLd, noindex = false, exactTitle = false } = Astro.props;
 
 const BASE_URL = (import.meta.env.SITE ?? 'https://hyunokjang.com').replace(/\/$/, '');
 const alternates = [
@@ -33,7 +38,7 @@ const alternates = [
       title={title}
       description={description}
       canonical={canonical}
-      siteName={SITE_NAME}
+      siteName={exactTitle ? title : SITE_NAME}
       baseUrl={BASE_URL}
       ogImage={ogImage ?? '/images/og-default.jpg'}
       jsonLd={jsonLd}
@@ -51,7 +56,8 @@ const alternates = [
       <div class="l-shell l-between">
         <a class="chrome__brand" href="/">{SITE_NAME}</a>
         <nav class="chrome__nav" aria-label="Main">
-          <a href="/#lessons">Lessons</a>
+          <a href="/course/">Free course</a>
+          <a href="/join/">Join</a>
           <a href="/about/">About</a>
         </nav>
       </div>
@@ -80,6 +86,48 @@ const alternates = [
         <p>© {new Date().getFullYear()} k-jang OG, Salzburg</p>
       </div>
     </footer>
+    {/* Video facades: one deliberate press loads only that video, in
+        youtube-nocookie. Without this script the thumbnail stays an
+        ordinary YouTube link. Copied from koreanischkurs.com's Base. */}
+    <script>
+      document.addEventListener('click', (event) => {
+        if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        const target = event.target;
+        if (!(target instanceof Element)) return;
+        const trigger = target.closest<HTMLAnchorElement>('.video-facade__trigger');
+        if (!trigger) return;
+        const figure = trigger.closest('.video-facade') as HTMLElement | null;
+        const id = figure?.dataset.video;
+        if (!figure || !id || !/^[\w-]{11}$/.test(id) || figure.querySelector('iframe')) return;
+        event.preventDefault();
+        const hadFocus = document.activeElement === trigger;
+
+        const frame = document.createElement('iframe');
+        frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+        frame.title = trigger.getAttribute('aria-label') ?? '';
+        frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        frame.allowFullscreen = true;
+        frame.className = 'video-facade__frame';
+        frame.tabIndex = 0;
+
+        const controls = document.createElement('div');
+        controls.className = 'video-facade__controls';
+        const close = document.createElement('button');
+        close.type = 'button';
+        close.className = 'video-facade__close';
+        close.textContent = 'Close video';
+        close.addEventListener('click', () => {
+          frame.remove();
+          controls.remove();
+          trigger.hidden = false;
+          trigger.focus({ preventScroll: true });
+        });
+        controls.append(close);
+        trigger.hidden = true;
+        trigger.after(frame, controls);
+        if (hadFocus) frame.focus({ preventScroll: true });
+      });
+    </script>
   </body>
 </html>
 
@@ -186,6 +234,134 @@ const alternates = [
     .chrome__nav a,
     .footer__nav a {
       transition: none;
+    }
+  }
+</style>
+
+{/* Global because the facade markup lives in VideoFacade.astro, not in this
+    template: a scoped block here would style nothing. */}
+<style is:global>
+  .video-facade {
+    margin: 0;
+  }
+
+  .video-facade__trigger {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-m);
+    background: var(--surface-dark);
+    cursor: pointer;
+    overflow: hidden;
+  }
+
+  .video-facade__trigger img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: transform var(--motion-normal) var(--easing-standard);
+  }
+
+  .video-facade__trigger[hidden] {
+    display: none;
+  }
+
+  .video-facade__trigger:hover img {
+    transform: scale(1.03);
+  }
+
+  .video-facade__trigger:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  .video-facade__play {
+    position: absolute;
+    inset: 50% auto auto 50%;
+    translate: -50% -50%;
+    width: var(--space-2xl);
+    height: var(--space-2xl);
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: var(--shadow-l);
+  }
+
+  .video-facade__play::after {
+    content: '';
+    position: absolute;
+    inset: 50% auto auto 54%;
+    translate: -50% -50%;
+    border-style: solid;
+    border-width: 0.6rem 0 0.6rem 1rem;
+    border-color: transparent transparent transparent var(--accent-ink);
+  }
+
+  .video-facade__label {
+    position: absolute;
+    inset: auto var(--space-xs) var(--space-xs);
+    width: fit-content;
+    margin-inline: auto;
+    padding: var(--space-2xs) var(--space-xs);
+    border-radius: var(--radius-s);
+    background: var(--surface-dark);
+    color: var(--ink-on-dark);
+    font-size: var(--text-s);
+    font-weight: var(--weight-strong);
+    line-height: var(--leading-normal);
+  }
+
+  .video-facade__note {
+    margin-top: var(--space-2xs);
+    color: var(--ink-muted);
+    font-size: var(--text-xs);
+    line-height: var(--leading-normal);
+  }
+
+  .video-facade__note a {
+    color: var(--link);
+  }
+
+  .video-facade__frame {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: var(--radius-m);
+  }
+
+  .video-facade__controls {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: var(--space-2xs);
+  }
+
+  .video-facade__close {
+    padding: var(--space-2xs) var(--space-xs);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-s);
+    background: var(--surface);
+    color: var(--link);
+    font: inherit;
+    font-size: var(--text-xs);
+    cursor: pointer;
+  }
+
+  .video-facade__close:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .video-facade__trigger img {
+      transition: none;
+    }
+
+    .video-facade__trigger:hover img {
+      transform: none;
     }
   }
 </style>

@@ -138,6 +138,9 @@ try {
 
 if (ok) {
   console.log(`deploy-build: build and ${checkScript} passed.`);
+  // Bing and the other IndexNow engines, on the real domain only
+  // (scripts/indexnow.mjs; the owner sets INDEXNOW=on in xCloud at the switch).
+  if (process.env.INDEXNOW === 'on') spawnSync(process.execPath, ['scripts/indexnow.mjs'], { stdio: 'inherit' });
   process.exit(0);
 }
 console.error(`deploy-build: build or ${checkScript} failed. The live dist/ was not touched; the site keeps serving the last build that passed.`);

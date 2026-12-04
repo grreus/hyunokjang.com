@@ -43,6 +43,9 @@ for (const file of pages) {
   if (!html.includes('href="/imprint/"')) problems.push(`${rel}: no link to /imprint/`);
   if (!html.includes('href="/privacy/"')) problems.push(`${rel}: no link to /privacy/`);
   if (DASHES.test(html)) problems.push(`${rel}: contains an em-dash or en-dash`);
+  // Every lesson page needs a written summary, not only a video: open text
+  // is what search engines and AI assistants read (owner, 4 December 2026).
+  if (/^lesson[\\/]/.test(rel) && !html.includes('class="summary')) problems.push(`${rel}: lesson without a summary`);
   // Astro drops the line break before a link that starts a source line, so
   // "email to\n<a ...>" renders as "email to<a>". Write {' '} before it.
   for (const m of html.matchAll(/[A-Za-z,;:]<a\s[^>]*>/g)) {
