@@ -46,7 +46,9 @@ not.
   4 December 2026: the only file besides chassis `tokens/` with raw values.
   Fonts are self-hosted in `public/fonts/`.
 - `src/site.ts` holds every outbound link and the two Brevo form values.
-- No cookies, no analytics, and no third-party request on a page nobody
+- No cookies, and no third-party request in the built pages a reader has not
+  asked for (Cloudflare adds its cookie-free Web Analytics beacon at the edge,
+  described on the privacy page). Nothing else loads on a page nobody
   touches: videos are facades (one youtube-nocookie player on press), and
   Turnstile loads only when someone starts the signup form.
   `scripts/check-site.mjs` enforces that on every build, together with the

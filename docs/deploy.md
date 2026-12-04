@@ -115,5 +115,7 @@ name: IndexNow rejects addresses of another host.
 
 - The signup form appears once the Brevo form exists and its two values are
   in `src/site.ts` (`docs/brevo-signup.md`). Then one real signup end to end.
-- If Cloudflare Web Analytics is ever switched on for this hostname, the
-  privacy page must say so first; today it promises no measurement.
+- Cloudflare Web Analytics is on for this hostname (seen at the switch on
+  5 December 2026: Cloudflare injects its cookie-free beacon at the edge) and
+  the privacy page describes it. If it is ever switched off, take that
+  section out of the privacy page.

@@ -7,7 +7,8 @@
  *
  * Change this page in the same commit as any of these:
  * - the signup form's provider, list or purpose changes;
- * - Cloudflare Web Analytics is switched on for this hostname;
+ * - Cloudflare Web Analytics is switched off for this hostname (it is on since the
+ *   switch of 5 December 2026: Cloudflare injects its beacon at the edge);
  * - the hosting moves away from Hetzner, xCloud or Cloudflare. */
 import Legal from '../../layouts/Legal.astro';
 import { EMAIL, CONTACT_URL } from '../../site';
@@ -34,9 +35,9 @@ import { EMAIL, CONTACT_URL } from '../../site';
 
   <h2>In short</h2>
   <p>
-    This website sets no cookies and measures no visits. The fonts come from our own server.
-    Reading a page loads nothing from other companies. Two things only happen when you choose
-    them: a lesson video loads from YouTube when you press play, and the signup form loads
+    This website sets no cookies. The fonts come from our own server. Apart from Cloudflare's
+    cookie-free visit count (below), reading a page loads nothing from other companies. Two
+    things only happen when you choose them: a lesson video loads from YouTube when you press play, and the signup form loads
     Cloudflare's spam check when you start filling it in. If you sign up, your details go to
     Brevo, which sends our emails.
   </p>
@@ -67,6 +68,24 @@ import { EMAIL, CONTACT_URL } from '../../site';
   <p>
     The legal basis is our legitimate interest in delivering this website securely
     (Article 6(1)(f) GDPR).
+  </p>
+
+  <h2 id="analytics">Audience measurement with Cloudflare Web Analytics</h2>
+  <p>
+    We want to know which pages people read. For this, we use Cloudflare Web Analytics and nothing
+    else. It uses no cookies, stores nothing on your device and does not recognise you on later
+    visits. It does not follow you across other websites or over time, and it builds no profile of
+    you.
+  </p>
+  <p>
+    Cloudflare adds a small analytics script to the page when it delivers it; the script is not in
+    our own source code. It reports to Cloudflare which page was visited, which page you came from
+    and how quickly the page loaded. We only see totals, such as how often a page was visited and
+    from which countries.
+  </p>
+  <p>
+    The legal basis is our legitimate interest in understanding which lessons are needed
+    (Article 6(1)(f) GDPR). Because nothing is stored on your device, there is no cookie banner.
   </p>
 
   <h2 id="signup">Signing up for the worksheets</h2>
