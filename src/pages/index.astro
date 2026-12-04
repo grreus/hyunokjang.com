@@ -1,0 +1,199 @@
+---
+/* Home: recognition and the path. A visitor who knows Hyunok from YouTube
+ * sees the same teacher, the lessons in the order to take them, and the
+ * free worksheets. Hyunok speaks in the first person (owner ruling of
+ * 18 November 2026). Every video link is a plain link: no embed, no cookie.
+ *
+ * The signup form arrives when Portal's English newsletter door works
+ * (owner, 2 December 2026); until then the page asks for nothing. */
+import Base from '../layouts/Base.astro';
+import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
+import Button from '@estate/chassis/components/Button.astro';
+import { SITE_NAME, YOUTUBE, WORKSHEETS, KOREANISCHKURS, PLAYLISTS } from '../site';
+
+const description =
+  'Learn Korean in English with Hyunok Jang: the Korean alphabet in eight steps, thirty beginner lessons and free worksheets, in the order to take them.';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: SITE_NAME,
+  url: 'https://hyunokjang.com/',
+  image: 'https://hyunokjang.com/images/hyunok-jang-1080.jpg',
+  jobTitle: 'Korean teacher',
+  worksFor: { '@type': 'Organization', name: 'Koreanischkurs', url: KOREANISCHKURS },
+  sameAs: [YOUTUBE],
+};
+---
+
+<Base title="Learn Korean in English" description={description} canonical="/" jsonLd={jsonLd}>
+  <section class="l-section">
+    <div class="l-shell">
+      <div class="hero">
+        <div class="l-stack l-stack--loose">
+          <SectionHeader
+            as="h1"
+            eyebrow="Learn Korean in English"
+            title="Hi, I'm Hyunok. Let's learn Korean, one step at a time."
+            deck="I have taught Korean for more than twenty years. Here are my lessons in English, in the order I would teach them to you: first the alphabet, then your first sentences."
+          />
+          <div class="l-cluster">
+            <Button href={PLAYLISTS[0].href}>Start with the alphabet</Button>
+            <Button href={YOUTUBE} variant="ghost">My YouTube channel</Button>
+          </div>
+        </div>
+        <figure class="hero__photo">
+          <img
+            src="/images/hyunok-jang-1080.jpg"
+            srcset="/images/hyunok-jang-640.jpg 640w, /images/hyunok-jang-1080.jpg 1080w"
+            sizes="(min-width: 768px) 26rem, 100vw"
+            width="1080"
+            height="1350"
+            alt="Hyunok Jang, Korean teacher, smiling and holding a pointer"
+            fetchpriority="high"
+          />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="lessons" class="l-section l-section--light">
+    <div class="l-shell l-stack l-stack--loose">
+      <SectionHeader
+        eyebrow="The lessons"
+        title="Five playlists, in this order"
+        deck="Every lesson is a short video on YouTube. Take them from the top and you always know what comes next."
+      />
+      <ol class="path">
+        {PLAYLISTS.map((p, i) => (
+          <li class="path__step">
+            <span class="path__num" aria-hidden="true">{i + 1}</span>
+            <div class="path__body">
+              <h3 class="path__title"><a href={p.href}>{p.title}</a></h3>
+              <p class="path__text">{p.text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <p class="note">
+        Did you learn in the Classroom on this website? It has closed. The lessons were these
+        videos, so you can carry on right where you stopped.
+      </p>
+    </div>
+  </section>
+
+  <section class="l-section">
+    <div class="l-shell l-stack l-stack--loose">
+      <SectionHeader
+        eyebrow="Practice on paper"
+        title="Free worksheets"
+        deck="Writing helps you remember. My worksheets for Hangeul and the first lessons are free to download and print."
+      />
+      <div class="l-cluster">
+        <Button href={WORKSHEETS} variant="ghost">Get the worksheets</Button>
+      </div>
+    </div>
+  </section>
+
+  <section class="l-section l-section--paper">
+    <div class="l-shell l-stack l-stack--loose">
+      <SectionHeader
+        eyebrow="What comes next"
+        title="I am building a course in English"
+        deck="Until it opens, every new lesson appears on my YouTube channel first. Subscribe there and you will see it."
+      />
+      <div class="l-cluster">
+        <Button href={YOUTUBE}>Subscribe on YouTube</Button>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-xl);
+    align-items: center;
+  }
+
+  @media (min-width: 768px) {
+    .hero {
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    }
+  }
+
+  .hero__photo {
+    justify-self: center;
+    width: 100%;
+    max-width: 26rem;
+  }
+
+  .hero__photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-l);
+    box-shadow: var(--shadow-l);
+    background: var(--media-placeholder);
+  }
+
+  .path {
+    display: grid;
+    gap: var(--space-m);
+    max-width: var(--width-prose);
+    padding: 0;
+    list-style: none;
+  }
+
+  .path__step {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: var(--space-m);
+    align-items: start;
+    padding: var(--space-m);
+    background: var(--surface-raised);
+    border: var(--border-subtle);
+    border-radius: var(--radius-m);
+  }
+
+  .path__num {
+    display: grid;
+    place-items: center;
+    width: var(--control-hit-size);
+    height: var(--control-hit-size);
+    background: var(--highlight-soft);
+    color: var(--highlight-ink);
+    border-radius: var(--radius-pill);
+    font-family: var(--font-display);
+    font-weight: var(--weight-display);
+  }
+
+  .path__title {
+    font-size: var(--text-l);
+    font-weight: var(--weight-display);
+  }
+
+  .path__title a {
+    color: var(--link);
+    text-decoration: none;
+  }
+
+  .path__title a:hover {
+    color: var(--link-hover);
+    text-decoration: underline;
+  }
+
+  .path__text {
+    margin-top: var(--space-2xs);
+    color: var(--ink-muted);
+    line-height: var(--leading-relaxed);
+  }
+
+  .note {
+    max-width: var(--width-prose);
+    color: var(--ink-muted);
+    font-size: var(--text-s);
+    line-height: var(--leading-relaxed);
+  }
+</style>

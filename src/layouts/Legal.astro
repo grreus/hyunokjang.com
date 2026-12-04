@@ -1,0 +1,70 @@
+---
+/* Legal page shell: English, one prose column. */
+import Base from './Base.astro';
+import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+}
+const { title, description, canonical } = Astro.props;
+---
+
+<Base title={title} description={description} canonical={canonical}>
+  <section class="l-section">
+    <div class="l-shell l-shell--prose l-stack l-stack--loose">
+      <SectionHeader as="h1" title={title} />
+      <div class="legal-body">
+        <slot />
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .legal-body {
+    line-height: var(--leading-relaxed);
+  }
+
+  .legal-body :global(h2) {
+    margin-block: var(--space-l) var(--space-s);
+    font-size: var(--h-4);
+    font-weight: var(--weight-display);
+  }
+
+  .legal-body :global(p),
+  .legal-body :global(address),
+  .legal-body :global(dl) {
+    margin-block-end: var(--space-s);
+    color: var(--ink-muted);
+    font-style: normal;
+  }
+
+  .legal-body :global(dt) {
+    color: var(--ink);
+    font-weight: var(--weight-strong);
+  }
+
+  .legal-body :global(dd) {
+    margin-block-end: var(--space-xs);
+  }
+
+  .legal-body :global(ul) {
+    margin-block-end: var(--space-s);
+    padding-inline-start: var(--space-l);
+    color: var(--ink-muted);
+  }
+
+  .legal-body :global(li) {
+    margin-block-end: var(--space-2xs);
+  }
+
+  .legal-body :global(a) {
+    color: var(--link);
+  }
+
+  .legal-body :global(a:hover) {
+    color: var(--link-hover);
+  }
+</style>

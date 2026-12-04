@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from '@estate/chassis/components/Button.astro';
+---
+
+<Base
+  title="Page not found"
+  description="This page does not exist. Everything is on the home page."
+  canonical="/404/"
+  noindex
+>
+  <section class="l-section">
+    <div class="l-shell">
+      <div class="nf">
+        <p class="nf-code" aria-hidden="true">404</p>
+        <h1 class="nf-title">This page does not exist</h1>
+        <p class="nf-text">
+          The address may have changed when this website moved. Every lesson is listed on the home
+          page.
+        </p>
+        <div class="l-cluster">
+          <Button href="/">To the home page</Button>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .nf {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-m);
+    max-width: var(--width-prose);
+  }
+
+  .nf-code {
+    color: var(--ink-muted);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-strong);
+    letter-spacing: var(--tracking-wide);
+  }
+
+  .nf-title {
+    font-size: var(--h-2);
+    font-weight: var(--weight-display);
+    line-height: var(--leading-tight);
+  }
+
+  .nf-text {
+    color: var(--ink-muted);
+    line-height: var(--leading-relaxed);
+  }
+</style>

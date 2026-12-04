@@ -1,0 +1,26 @@
+{
+  "name": "hyunokjang.com",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "build:deploy": "node scripts/deploy-build.mjs",
+    "preview": "astro preview",
+    "check:tokens": "node node_modules/@estate/chassis/ci/check-tokens.mjs .",
+    "lint:css": "stylelint \"src/styles/*.css\"",
+    "check:content": "node node_modules/@estate/chassis/ci/check-content.mjs dist",
+    "check:site": "node scripts/check-site.mjs",
+    "check": "npm run check:tokens && npm run lint:css && npm run check:content && npm run check:site"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "3.7.3",
+    "@estate/chassis": "file:vendor/estate-chassis-2.42.0.tgz",
+    "astro": "7.3.3"
+  },
+  "devDependencies": {
+    "stylelint": "17.14.1",
+    "stylelint-config-standard": "40.0.0"
+  }
+}

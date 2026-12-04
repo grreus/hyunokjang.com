@@ -1,0 +1,191 @@
+---
+/* Base page shell: global styles in contract order (chassis tokens ->
+ * brand.css -> chassis base), chassis Head, site chrome.
+ *
+ * English only. No cookies, no third-party script, no embed: every YouTube
+ * link is a plain link. Imprint and Privacy are linked in every footer. */
+import '@estate/chassis/tokens/base.css';
+import '../styles/brand.css';
+import '@estate/chassis/styles/base.css';
+import Head from '@estate/chassis/components/Head.astro';
+import { SITE_NAME, TAGLINE, YOUTUBE, CONTACT_URL } from '../site';
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  ogImage?: string;
+  jsonLd?: Record<string, unknown>;
+  noindex?: boolean;
+}
+const { title, description, canonical, ogImage, jsonLd, noindex = false } = Astro.props;
+
+const BASE_URL = (import.meta.env.SITE ?? 'https://hyunokjang.com').replace(/\/$/, '');
+const alternates = [
+  { hreflang: 'en', href: canonical },
+  { hreflang: 'x-default', href: canonical },
+];
+---
+
+<html lang="en">
+  <head>
+    <Head
+      title={title}
+      description={description}
+      canonical={canonical}
+      siteName={SITE_NAME}
+      baseUrl={BASE_URL}
+      ogImage={ogImage ?? '/images/og-default.jpg'}
+      jsonLd={jsonLd}
+      alternates={alternates}
+      noindex={noindex}
+    />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon-512.png" type="image/png" sizes="512x512" />
+    <link rel="apple-touch-icon" href="/apple-touch-180.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+  </head>
+  <body>
+    <a class="visually-hidden" href="#main">Skip to content</a>
+    <header class="chrome">
+      <div class="l-shell l-between">
+        <a class="chrome__brand" href="/">{SITE_NAME}</a>
+        <nav class="chrome__nav" aria-label="Main">
+          <a href="/#lessons">Lessons</a>
+          <a href="/about/">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="footer">
+      <div class="l-shell footer__grid">
+        <div>
+          <p class="footer__name">{SITE_NAME}</p>
+          <p class="footer__tagline">{TAGLINE}</p>
+        </div>
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/about/">About</a>
+          <a href={YOUTUBE}>YouTube</a>
+          <a href={CONTACT_URL}>Contact</a>
+          <a href="/imprint/">Imprint</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+      </div>
+      <div class="l-shell footer__legal">
+        <p>© {new Date().getFullYear()} k-jang OG, Salzburg</p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+  }
+
+  main {
+    flex: 1;
+  }
+
+  .chrome {
+    padding-block: var(--space-s);
+    background: var(--surface);
+    border-bottom: var(--border-subtle);
+  }
+
+  .chrome__brand {
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: var(--text-l);
+    font-weight: var(--weight-display);
+    letter-spacing: var(--tracking-tight);
+    text-decoration: none;
+  }
+
+  .chrome__nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-m);
+  }
+
+  .chrome__nav a {
+    color: var(--ink-muted);
+    font-size: var(--text-s);
+    font-weight: var(--weight-strong);
+    text-decoration: none;
+    transition: color var(--motion-fast) var(--easing-standard);
+  }
+
+  .chrome__nav a:hover {
+    color: var(--ink);
+  }
+
+  .footer {
+    padding-block: var(--space-2xl);
+    background: var(--field-cobalt-deep);
+    color: var(--ink-on-dark);
+  }
+
+  .footer__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-l);
+  }
+
+  @media (min-width: 768px) {
+    .footer__grid {
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    }
+  }
+
+  .footer__name {
+    font-family: var(--font-display);
+    font-size: var(--text-l);
+    font-weight: var(--weight-display);
+  }
+
+  .footer__tagline {
+    margin-top: var(--space-2xs);
+    color: var(--ink-on-dark-muted);
+    font-size: var(--text-s);
+  }
+
+  .footer__nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: var(--space-s) var(--space-m);
+  }
+
+  .footer__nav a {
+    color: var(--ink-on-dark-muted);
+    font-size: var(--text-s);
+    text-decoration: none;
+    transition: color var(--motion-fast) var(--easing-standard);
+  }
+
+  .footer__nav a:hover {
+    color: var(--ink-on-dark);
+  }
+
+  .footer__legal {
+    margin-top: var(--space-l);
+    color: var(--ink-on-dark-muted);
+    font-size: var(--text-xs);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .chrome__nav a,
+    .footer__nav a {
+      transition: none;
+    }
+  }
+</style>

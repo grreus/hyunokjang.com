@@ -1,0 +1,61 @@
+---
+/* About: Hyunok in the first person. Facts kept to what the estate states
+ * elsewhere (Koreanischkurs Impressum: teaching Korean for more than twenty
+ * years; based in Salzburg). */
+import Base from '../../layouts/Base.astro';
+import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
+import Button from '@estate/chassis/components/Button.astro';
+import { PLAYLISTS, KOREANISCHKURS } from '../../site';
+---
+
+<Base
+  title="About me"
+  description="Hyunok Jang has taught Korean for more than twenty years. She lives in Salzburg, Austria, and teaches Korean in English on YouTube."
+  canonical="/about/"
+>
+  <section class="l-section">
+    <div class="l-shell l-shell--prose l-stack l-stack--loose">
+      <SectionHeader as="h1" eyebrow="About" title="Hi, I'm Hyunok" />
+      <div class="prose l-stack">
+        <p>
+          I was born in Korea and I have taught Korean for more than twenty years. Today I live in
+          Salzburg, Austria. I teach Korean to German speakers there, and in English on YouTube.
+        </p>
+        <p>
+          I teach the way I would like to learn: the foundations first, one step at a time. You start
+          with Hangeul, the Korean alphabet. Once you can read it, every lesson after it makes more
+          sense. I explain each part in plain English, so you understand not only what to say but
+          why Korean works that way.
+        </p>
+        <p>
+          Learning a language takes time and steady practice. I will not promise you shortcuts.
+          What I can promise is a clear path and lessons that build on each other.
+        </p>
+        <p>
+          For German speakers I run <a href={KOREANISCHKURS}>Koreanischkurs</a>, a Korean school with
+          live courses and books, together with my business partner Gerhard Reus.
+        </p>
+      </div>
+      <div class="l-cluster">
+        <Button href={PLAYLISTS[0].href}>Start with the alphabet</Button>
+        <Button href="/#lessons" variant="ghost">All lessons</Button>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .prose p {
+    color: var(--ink-muted);
+    font-size: var(--text-m);
+    line-height: var(--leading-relaxed);
+  }
+
+  .prose a {
+    color: var(--link);
+  }
+
+  .prose a:hover {
+    color: var(--link-hover);
+  }
+</style>

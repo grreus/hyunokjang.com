@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+
+# The xCloud pull script runs `git clean -df`, which deletes untracked files
+# before the deploy script runs. Ignored files are spared, so the site's .env
+# (written by xCloud, if ever used) must be listed here or it is destroyed on
+# every single deploy.
+.env
+.env.*
+dist.next/
+dist.old/

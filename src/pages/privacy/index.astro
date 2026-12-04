@@ -1,0 +1,111 @@
+---
+/* Privacy policy for hyunokjang.com as it is at launch: a static site with
+ * no form, no cookie, no analytics, no embed and self-hosted fonts.
+ *
+ * Change this page in the same commit as any of these:
+ * - the signup form arrives (Portal and Brevo, see the Koreanischkurs
+ *   privacy policy's "Signing up for the Lernpfad" for the wording to adapt);
+ * - Cloudflare Web Analytics is switched on for this hostname;
+ * - the hosting moves away from Hetzner, xCloud or Cloudflare.
+ * The hosting and mailbox facts mirror koreanischkurs.com/en/privacy/. */
+import Legal from '../../layouts/Legal.astro';
+import { EMAIL, CONTACT_URL } from '../../site';
+---
+
+<Legal
+  title="Privacy policy"
+  description="What happens to your data when you visit hyunokjang.com."
+  canonical="/privacy/"
+>
+  <h2>Who is responsible</h2>
+  <p>The controller under the General Data Protection Regulation (GDPR) is:</p>
+  <address>
+    k-jang OG<br />
+    Ignaz-Härtl-Straße 8<br />
+    5020 Salzburg<br />
+    Austria
+  </address>
+  <p>
+    Email: <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. If you have a question about your data or
+    want to use one of your rights, write to this address. We have not appointed a data protection
+    officer because we are not required to (Article 37 GDPR).
+  </p>
+
+  <h2>In short</h2>
+  <p>
+    This website sets no cookies, stores nothing on your device, has no form, measures no visits
+    and loads nothing from other companies. The fonts come from our own server. The videos are
+    plain links to YouTube, not embedded players.
+  </p>
+
+  <h2>Visiting this website</h2>
+  <p>
+    The website runs on a server in a data centre in Germany operated by Hetzner Online GmbH,
+    Industriestraße 25, 91710 Gunzenhausen, Germany, which acts as our processor. We manage the
+    server through xCloud Hosting, LLC, Milton, Delaware, USA, which helps us set up, maintain and
+    back up the server and has technical access to it for that purpose. Administrative access from
+    outside the European Economic Area may involve a transfer to a third country; see{' '}
+    <a href="https://xcloud.host/gdpr-policy/" rel="noopener">xCloud's privacy information</a>.
+  </p>
+  <p>
+    Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA, sits in front of the
+    server as a content delivery network. Cloudflare receives your browser's request, sets up the
+    encrypted connection and processes your IP address to deliver the pages and protect the
+    website against attacks. Cloudflare acts as our processor; transfers to the USA rely on its
+    certification under the EU-US Data Privacy Framework and the European Commission's Standard
+    Contractual Clauses.
+  </p>
+  <p>
+    Our server keeps access logs with the date, time, requested address and browser identifier.
+    Because all requests pass through Cloudflare, these logs hold Cloudflare's IP address, not
+    yours. We use them only to run the website securely and to fix errors, and they are deleted
+    automatically after no more than 30 days.
+  </p>
+  <p>
+    The legal basis is our legitimate interest in delivering this website securely
+    (Article 6(1)(f) GDPR).
+  </p>
+
+  <h2>Links to YouTube and other websites</h2>
+  <p>
+    When you follow a link to YouTube or to koreanischkurs.com, you leave this website. From then
+    on the privacy policy of that website applies: Google's for YouTube, and{' '}
+    <a href="https://koreanischkurs.com/en/privacy/">ours for koreanischkurs.com</a>, which also
+    covers the <a href={CONTACT_URL}>contact form</a> we use for this website.
+  </p>
+
+  <h2>Emails to us</h2>
+  <p>
+    If you email us, we process your address, your name and what you write so that we can reply.
+    Our mailboxes are hosted by MXroute LLC in Harleton, Texas, USA, which stores emails on servers
+    in the USA. We keep emails as long as we need them for your question and delete them no later
+    than three years after the end of the year in which we last wrote to each other. The legal
+    basis is our legitimate interest in answering you (Article 6(1)(f) GDPR).
+  </p>
+
+  <h2>The former Classroom</h2>
+  <p>
+    Until December 2026 this website ran a free member area called the Classroom, on WordPress.
+    It has closed. We kept a record of each account (email address, first name and the date it was
+    created) so that we can answer questions about it. We do not use these addresses to send
+    newsletters. The old installation is switched off and kept, with a backup, until we delete it.
+    The legal basis is our legitimate interest in being able to answer for the accounts we held
+    (Article 6(1)(f) GDPR). If you had an account and want your data deleted now, write to us.
+  </p>
+
+  <h2>Your rights</h2>
+  <p>
+    You have the right of access (Article 15 GDPR), rectification (Article 16), erasure
+    (Article 17), restriction of processing (Article 18), data portability (Article 20) and
+    objection to processing based on our legitimate interests (Article 21). An informal email to{' '}
+    <a href={`mailto:${EMAIL}`}>{EMAIL}</a> is enough. It costs nothing, and we reply within one
+    month at the latest.
+  </p>
+  <p>
+    You can also complain to a supervisory authority. Ours is the Austrian Data Protection
+    Authority, <a href="https://www.dsb.gv.at/" rel="noopener">www.dsb.gv.at</a>. If you live or
+    work in another EU country, you can also contact the authority there.
+  </p>
+
+  <p>Last updated: 4 December 2026.</p>
+</Legal>

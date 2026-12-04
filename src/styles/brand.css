@@ -1,0 +1,348 @@
+/* koreanischkurs.com - brand.css
+ * The ONLY file in this repo (besides chassis tokens/) where raw values may
+ * exist (check-tokens exempts any file named brand.css).
+ *
+ * Layer 1: literal KK palette + self-hosted fonts. Names describe the color.
+ * Layer 2: semantic contract consumed by chassis components + site
+ *          components. Components touch Layer 2 only.
+ *
+ * Source of every anchor value: 03 knowledge/10 positioning/
+ * Koreanischkurs Visual Identity Core.md. Its color law, as CSS:
+ * red marks primary CTAs and the owner-approved paid-offer cards; yellow carries
+ * highlights and badges, never long text; cobalt marks links, focus and
+ * information surfaces; legibility always beats marking. Site-minted
+ * derivatives are logged inline.
+ *
+ * UI feel per the identity note: minimal, calm, clear, generous whitespace,
+ * clean edges, subtle shadows, ONE primary CTA per surface.
+ */
+
+/* ---- Fonts (self-hosted woff2 from the @fontsource npm packages, both SIL
+ * OFL; no Google Fonts request ever). Cabin carries display, Lato carries
+ * text: the estate type decision of 2026-08-20, and already what all four
+ * live Korean surfaces serve (koreanischkurs.com, elearning., shop.,
+ * hyunokjang.com), so the rebuild looks like the sites it points at. The
+ * 2021 brand book's Titillium Web stays what the identity note (section 4)
+ * calls it, "visuelle Herkunft, nicht automatisch technische Implementation":
+ * origin, not implementation. Swapping faces touches only this file and
+ * public/fonts.
+ * Cuts shipped follow the weight tokens below: Cabin at 600 and 700 (display
+ * type asks for both), Lato at 400 and 700. Verified against the packages:
+ * Cabin has 400/500/600/700, Lato has 100/300/400/700/900 and no 600 cut at
+ * all, so emphatic body text resolves up to the real 700 file rather than to
+ * a synthesized bold. The unicode-range pairs are copied from each package's
+ * unicode.json, so each range states what its subset file actually holds.
+ * Hangul glyphs (inline Korean is a core content feature) fall back to the
+ * system Korean faces in the stacks below; no Korean webfont is shipped. */
+@font-face {
+  font-family: Cabin;
+  src: url("/fonts/cabin-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+    U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122,
+    U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: Cabin;
+  src: url("/fonts/cabin-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+    U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122,
+    U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: Cabin;
+  src: url("/fonts/cabin-latin-ext-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+    U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: Cabin;
+  src: url("/fonts/cabin-latin-ext-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+    U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: Lato;
+  src: url("/fonts/lato-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+    U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122,
+    U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: Lato;
+  src: url("/fonts/lato-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+    U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122,
+    U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: Lato;
+  src: url("/fonts/lato-latin-ext-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+    U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: Lato;
+  src: url("/fonts/lato-latin-ext-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+    U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+:root {
+  /* =================== Layer 1: literal KK palette =================== */
+  --kk-honey: #faac00; /* highlights and badges, never long text */
+  --kk-red: #d61818; /* primary CTAs and approved paid-offer cards */
+  --kk-cobalt: #004ca9; /* links, focus, information */
+  --kk-grey: #4d4d4d; /* the text anchor */
+  --kk-white: #fff; /* the page ground */
+
+  /* Two reds and two blues exist on paper. The designer's LogoMaster (.ai)
+   * and _assets/brands/kk/Koreanischkurs Colors/colors.json carry #D81209
+   * and #0049AB; those are the logo and print plate fills. The web canon is
+   * the identity note's #D61818 / #004CA9 above (kk/README.md: the vault
+   * note wins), and the shipped marks under public/logos, rendered from
+   * Isotype02, measure #d61818. A design-system tokens.json generated from
+   * this file carries the master fills separately as logo colours, never as
+   * a second web red or blue. Honey, grey and white agree everywhere. */
+
+  /* Site-minted derivatives (not in the identity note, logged here):
+   * red-deep     = CTA hover, one step darker than the anchor red;
+   * cobalt-deep  = link hover;
+   * grey-mute    = secondary text, 4.55:1 on white;
+   * cloud        = neutral alternate surface one step off white;
+   * paper        = warm honey-tinted panel surface for quiet emphasis;
+   * honey-soft   = badge/highlight fill light enough for grey ink. */
+  --kk-red-deep: #a31212;
+  --kk-cobalt-deep: #003b84;
+  --kk-grey-mute: #6f6f6f;
+  --kk-cloud: #f6f6f4;
+  --kk-paper: #fdf7e9;
+  --kk-honey-soft: #fff3d6;
+
+  /* Design round of 7 October 2026 (the brand's device language from the
+   * covers, thumbnails and the channel banner, brought onto the page):
+   * charcoal    = text on honey fields; grey on honey is 4.41:1, charcoal
+   *               on honey 7.2:1, charcoal on honey-soft 12:1;
+   * honey-warm  = the orange end of the cover gradient, fill only;
+   * cobalt-soft = a light information ground (chips, glance cards);
+   * cobalt-night = the deepest cobalt, footer base and wave shading. */
+  --kk-charcoal: #2d2d2d;
+  --kk-honey-warm: #f39200;
+  --kk-cobalt-soft: #eaf1fb;
+  --kk-cobalt-night: #00306c;
+
+  /* ======================= Layer 2: semantic ======================== */
+  --surface: var(--kk-white);
+  --ink: var(--kk-grey);
+  --ink-muted: var(--kk-grey-mute);
+
+  /* Red is the accent slot: chassis primary buttons ride it, which is
+   * exactly the "Rot ist fuer Primaer-CTAs reserviert" law. Everything
+   * that is NOT a primary CTA must avoid --accent. */
+  --accent: var(--kk-red);
+  --accent-ink: var(--kk-white);
+  --accent-deep: var(--kk-red-deep);
+
+  --surface-alt: var(--kk-cloud);
+  --surface-raised: var(--kk-white);
+  --surface-dark: var(--kk-grey);
+  --surface-paper: var(--kk-paper);
+  --surface-accent: var(--kk-honey-soft);
+  --surface-info: var(--kk-cobalt-soft);
+
+  /* Brand fields: the large colour grounds of the device language, used
+   * by BrandField, the Hangul tiles and the footer. Fill only; text on a
+   * field takes the band's own ink (see .l-section--honey and --brand). */
+  --field-honey: var(--kk-honey);
+  --field-honey-warm: var(--kk-honey-warm);
+  --field-red: var(--kk-red);
+  --field-cobalt: var(--kk-cobalt);
+  --field-cobalt-deep: var(--kk-cobalt-night);
+  --ink-on-honey: var(--kk-charcoal);
+
+  /* The Hangul texture. On a light field it is off for now (BrandField);
+   * at 7% it read busy on honey, so it waits at 4% (20 October 2026). */
+  --pattern-on-dark: rgb(255 255 255 / 0.05);
+  --pattern-on-light: rgb(45 45 45 / 0.04);
+  --outline-on-field: var(--kk-white);
+
+  /* The chassis .l-section--color band pairs --surface-accent with
+   * --accent-ink (white). With honey-soft here that band would be white on
+   * cream, so it is unused (0 uses) and must stay unused. Band vocabulary on
+   * this site: white (default), cloud (--surface-alt), paper
+   * (--surface-paper). No dark band and no red band until the R3 ruling. */
+
+  --paper-ink: var(--kk-grey);
+  --ink-on-dark: var(--kk-white);
+  --ink-on-dark-muted: rgb(255 255 255 / 0.78);
+
+  --line: rgb(77 77 77 / 0.16);
+  --line-subtle: rgb(77 77 77 / 0.1);
+  --line-strong: rgb(77 77 77 / 0.28);
+  --line-on-dark: rgb(255 255 255 / 0.22);
+
+  /* Focus is cobalt: "Blau markiert Links, Fokus und Informationsflaechen". */
+  --focus-ring: color-mix(in srgb, var(--kk-cobalt) 75%, transparent);
+  --focus-ring-on-dark: color-mix(in srgb, var(--kk-white) 80%, transparent);
+
+  /* Links are cobalt estate-wide on this site; site components consume
+   * these two, chassis eyebrows ride the same information color. */
+  --link: var(--kk-cobalt);
+  --link-hover: var(--kk-cobalt-deep);
+  --eyebrow-ink: var(--kk-cobalt);
+
+  /* Highlight slot: yellow, badge-scale only. --highlight is fill and
+   * stroke only (badge grounds, rules, decorative strokes), never text:
+   * honey on white is 1.92:1 and grey on honey 4.41:1 (large text at best).
+   * The only sanctioned text pairing is --highlight-soft ground with
+   * --highlight-ink (7.67:1). A tokens.json role description must say so. */
+  --highlight: var(--kk-honey);
+  --highlight-soft: var(--kk-honey-soft);
+  --highlight-ink: var(--kk-grey);
+
+  /* Type weights (chassis v0.2.0 semantic contract). Calm hierarchy:
+   * display 700, everything emphatic 600, running text 400. Cabin backs
+   * both display values with a real cut, so headings and the wordmark land
+   * exactly where they are declared. Lato has no 600, so emphatic body text
+   * (buttons, nav, labels) resolves to the shipped 700 file. */
+  --weight-display: 700;
+  --weight-strong: 600;
+  --weight-medium: 600;
+  --weight-normal: 400;
+
+  /* Field-hero titles (design pass, 20 October 2026): the h1 on a brand
+   * field (PageHero, the Lernpfad hero, the directory and travel guide
+   * heads) sits one step lighter and smaller than --h-1, so the field and
+   * the red waves carry the boldness and the title does not shout. 36px on
+   * phones, 56px from 1280. Article and entity h1s and every h2 keep the
+   * display weight. Cabin 600 is the preloaded cut. */
+  --weight-hero: 600;
+  --h-hero: clamp(2.25rem, calc(0.025 * (100vw - 30rem) + 2.25rem), 3.5rem);
+
+  /* Shadows tinted with the brand grey, kept subtle per the identity. */
+  --shadow-ink: 60 60 60;
+
+  /* ========================= recipe tokens ========================== */
+  --overlay: rgb(45 45 45 / 0.55);
+  --scrim-hero:
+    linear-gradient(
+      180deg,
+      rgb(45 45 45 / 0.38) 0%,
+      rgb(45 45 45 / 0) 34%,
+      rgb(45 45 45 / 0) 60%,
+      rgb(45 45 45 / 0.55) 100%
+    );
+  --shade-card:
+    linear-gradient(180deg, rgb(45 45 45 / 0) 0%, rgb(45 45 45 / 0.26) 100%);
+  --media-placeholder:
+    linear-gradient(135deg, #fdf7e9 0%, #f8ecd2 55%, #f3e2ba 100%);
+
+  /* =========================== font stacks ==========================
+   * Cabin carries display, Lato carries body. Neither webfont holds a
+   * single Hangul glyph, so every Korean run is served by Apple SD
+   * Gothic Neo (Apple), Malgun Gothic (Windows), or whatever system-ui
+   * resolves to elsewhere. Checked across src/content: the Hangul all
+   * sits in running text right now, no heading and no entity title
+   * carries it. The Korean faces stay in the display stack anyway, so
+   * the first one that does cannot fall through to a serif. */
+  --font-body:
+    "Lato", "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", system-ui,
+    sans-serif;
+  --font-display:
+    "Cabin", "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", system-ui,
+    sans-serif;
+  --font-mono: ui-monospace, "Consolas", monospace;
+}
+
+/* color-mix() fallback: a browser without it (Safari before 16.2, older
+ * Android WebViews) drops the declaration and shows no focus ring at all.
+ * Solid cobalt and solid white instead; the ring still reads. */
+@supports not (color: color-mix(in srgb, red 50%, blue)) {
+  :root {
+    --focus-ring: var(--kk-cobalt);
+    --focus-ring-on-dark: var(--kk-white);
+  }
+}
+
+/* Dark scopes: tokens whose root declaration bakes light-ground values
+ * re-declare here (custom properties substitute var() at declaration
+ * scope; the remap does not travel through --ink). */
+.l-section--dark {
+  --focus-ring: var(--focus-ring-on-dark);
+  --eyebrow-ink: var(--ink-on-dark);
+  --link: var(--kk-white);
+  --link-hover: var(--kk-honey);
+}
+
+/* Brand bands (design round, 7 October 2026). Cobalt carries white text at
+ * 8.1:1; honey on cobalt is 4.2:1, so honey there is for large figures and
+ * fills only. The honey band carries charcoal text at 7.2:1; red CTAs keep
+ * white text on red at 5.3:1. */
+.l-section--brand {
+  --surface: var(--kk-cobalt);
+  --ink: var(--kk-white);
+  --ink-muted: var(--ink-on-dark-muted);
+  --line: var(--line-on-dark);
+  --line-subtle: var(--line-on-dark);
+  --line-strong: var(--line-on-dark);
+  --focus-ring: var(--focus-ring-on-dark);
+  --eyebrow-ink: var(--kk-white);
+  --link: var(--kk-white);
+  --link-hover: var(--kk-honey);
+  --surface-paper: var(--kk-cobalt-night);
+  --paper-ink: var(--kk-white);
+
+  /* The chassis border shorthands resolve their line colour at :root, so a
+   * band has to restate them or its outlines keep the grey of a light page. */
+  --border-subtle: 1px solid var(--line-subtle);
+  --border-default: 1px solid var(--line);
+  --border-strong: 2px solid var(--line-strong);
+}
+
+.l-section--honey {
+  --surface: var(--kk-honey);
+  --ink: var(--kk-charcoal);
+  --ink-muted: var(--kk-charcoal);
+  --line: rgb(45 45 45 / 0.2);
+  --line-subtle: rgb(45 45 45 / 0.14);
+  --line-strong: rgb(45 45 45 / 0.32);
+  --eyebrow-ink: var(--kk-charcoal);
+  --link: var(--kk-charcoal);
+  --link-hover: var(--kk-charcoal);
+
+  /* Cards and forms set on a honey field sit on white. */
+  --surface-paper: var(--kk-white);
+  --border-subtle: 1px solid var(--line-subtle);
+  --border-default: 1px solid var(--line);
+  --border-strong: 2px solid var(--line-strong);
+}

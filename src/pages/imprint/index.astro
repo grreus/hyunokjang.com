@@ -1,0 +1,69 @@
+---
+/* The English imprint. The company facts are the ones on the Koreanischkurs
+ * Impressum (koreanischkurs.com/richtlinien/impressum/, owner answers of
+ * 6 September 2026), which already lists hyunokjang.com among the domains it
+ * covers. Keep the two in step: a change there is a change here. */
+import Legal from '../../layouts/Legal.astro';
+import { EMAIL } from '../../site';
+---
+
+<Legal
+  title="Imprint"
+  description="Imprint and disclosure for hyunokjang.com, operated by k-jang OG in Salzburg, Austria."
+  canonical="/imprint/"
+>
+  <p>Information under § 5 of the Austrian E-Commerce Act (ECG) and § 25 of the Austrian Media Act (MedienG):</p>
+
+  <address>
+    k-jang OG<br />
+    Ignaz-Härtl-Straße 8<br />
+    5020 Salzburg<br />
+    Austria
+  </address>
+
+  <dl>
+    <dt>Email</dt>
+    <dd><a href={`mailto:${EMAIL}`}>{EMAIL}</a></dd>
+    <dt>Telephone</dt>
+    <dd><a href="tel:+4369917799991">+43 699 17799991</a></dd>
+    <dt>Commercial register number</dt>
+    <dd>FN 570637 y</dd>
+    <dt>Commercial register court</dt>
+    <dd>Landesgericht Salzburg (Salzburg Regional Court)</dd>
+    <dt>VAT number</dt>
+    <dd>ATU79487734</dd>
+    <dt>Partners authorised to represent the company</dt>
+    <dd>Hyunok Jang, Gerhard Reus</dd>
+    <dt>Business purpose</dt>
+    <dd>Korean language teaching, publishing our own textbooks and running an eLearning platform</dd>
+    <dt>Ownership</dt>
+    <dd>Hyunok Jang 50 percent, Gerhard Reus 50 percent</dd>
+  </dl>
+
+  <h2>Editorial line</h2>
+  <p>
+    This website teaches Korean to English speakers. The lessons come from Hyunok Jang, who has
+    taught Korean for more than twenty years. We are independent: no third party holds a share,
+    and there are no sponsors and no paid content.
+  </p>
+  <p>
+    The same imprint, in German, is published at{' '}
+    <a href="https://koreanischkurs.com/richtlinien/impressum/" hreflang="de">koreanischkurs.com</a>.
+  </p>
+
+  <h2>Content and links</h2>
+  <p>
+    We write the content of this website with care, but we cannot guarantee that everything is
+    complete, correct and current. The operators of websites we link to are responsible for
+    their content. If we learn that a linked page is unlawful, we remove the link.
+  </p>
+
+  <h2>Copyright</h2>
+  <p>
+    The content on this website is protected by copyright. Copying, editing or distributing it
+    needs our written permission. Downloads and copies are allowed for private use.
+  </p>
+
+  <h2>Privacy</h2>
+  <p>How we handle your data is explained in our <a href="/privacy/">privacy policy</a>.</p>
+</Legal>
