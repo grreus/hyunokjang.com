@@ -6,8 +6,9 @@ Imprint and Privacy pages. Hyunok speaks in the first person.
 
 It replaced a WordPress member site (SureDash "Classroom") on the owner's
 decision of 2 December 2026, after a legal audit found no imprint, no privacy
-policy and a terms link that went nowhere. The WordPress site is parked, not
-deleted. This reverses the older note in `../janghyunok.com/README.md` that
+policy and a terms link that went nowhere. The WordPress site was deleted from
+the server on 5 December 2026 after a verified full backup (owner's
+decision; the backup is kept offline). This reverses the older note in `../janghyunok.com/README.md` that
 hyunokjang.com stays on WordPress.
 
 **Strictly distinct from janghyunok.com**, Hyunok's Korean-language guide
@@ -31,7 +32,7 @@ not.
   Koreanischkurs English list, the koreanischkurs.com Lernpfad pattern
   (`docs/brevo-signup.md`). Login, progress tracking and community are
   dropped. Every old address answers, by the same path or a 301
-  (`docs/old-urls.txt`, `scripts/old-addresses.mjs`). The 63 old accounts
+  (`docs/old-urls.txt`, `scripts/old-addresses.mjs`). The old accounts
   are not imported; they get one notice email
   (`docs/classroom-closing-email.md`).
 

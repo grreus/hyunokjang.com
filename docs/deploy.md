@@ -65,15 +65,19 @@ rules.
 
 ## The switch, in order
 
-1. Fresh full backup of the WordPress site in xCloud, and the member export
-   (done 4 December 2026, kept outside git and the vault).
-2. The new site runs on its staging name, behind Basic Authentication, and
-   every page is checked there.
-3. The WordPress site gets a new name (for example `old.hyunokjang.com`) and
-   Basic Authentication: parked, not deleted.
-4. The new site takes the domain `hyunokjang.com` (and `www`), SSL issued,
-   Basic Authentication off.
-5. Check from outside: every address in `docs/old-urls.txt` answers 200 or
+Owner's decision of 5 December 2026: no staging name and no parked
+WordPress. The old site is deleted and the new one deployed straight on the
+domain. Every deploy builds and checks before it swaps, so a broken build
+never goes live; the local build was checked before the push.
+
+1. A fresh full backup of the WordPress site: the database export and the
+   file zip, both checked complete, kept offline in two places. The export
+   must be taken right before the deletion (the one of 4 December 14:43 missed
+   one registration).
+2. Delete the WordPress site in xCloud.
+3. Create the new site with the domain `hyunokjang.com` (and `www`), the
+   settings above, SSL issued; then the two nginx entries.
+4. Check from outside: every address in `docs/old-urls.txt` answers 200 or
    301 to a 200 (the ChatGPT landing paths first), an unknown address 404, no
    cookie, no third-party request on a page nobody touches.
 

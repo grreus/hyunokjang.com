@@ -1,6 +1,6 @@
 # The Classroom closing email (draft, 4 December 2026, revised the same day)
 
-One email to the 63 former Classroom accounts, sent once by the owner after
+One email to the 64 former Classroom accounts (63 read on 4 December plus one who registered that evening), sent once by the owner after
 the switch, from Hyunok's address. They opened an account, which was not
 consent to email, so this is a notice that the login has closed, not a
 newsletter: no tracking, no list, no follow-up. Send it as BCC, or one by one
