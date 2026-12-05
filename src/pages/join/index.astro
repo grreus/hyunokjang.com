@@ -3,17 +3,17 @@
  * ChatGPT sends people to (22 of 67 landings in the owner's log check of
  * 4 December 2026). It keeps its address and answers 200 as the signup page
  * of the free course: no account any more, the first lesson one click away,
- * and the worksheet signup once the Brevo form exists. Until then the page
+ * and the lesson path signup once the Brevo form exists. Until then the page
  * still does its job: it starts the course. */
 import Base from '../../layouts/Base.astro';
 import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
 import Button from '@estate/chassis/components/Button.astro';
 import CourseSignup from '../../components/CourseSignup.astro';
 import { FIRST_LESSON, VIDEO_LESSONS, lessonPath } from '../../data/course';
-import { SIGNUP_LIVE, WORKSHEETS } from '../../site';
+import { SIGNUP_LIVE } from '../../site';
 
 const description = SIGNUP_LIVE
-  ? 'Join my free Korean course in English: no account needed. Leave your email for the worksheets and the lesson path, or start with lesson 1 right away.'
+  ? 'Join my free Korean course in English: no account needed. Leave your email for the lesson path, or start with lesson 1 right away.'
   : 'Join my free Korean course in English: no account needed. Start with lesson 1 right away.';
 ---
 
@@ -33,21 +33,17 @@ const description = SIGNUP_LIVE
 
       {SIGNUP_LIVE ? (
         <div class="l-stack">
-          <h2 class="sub">The worksheets and the lesson path, by email</h2>
+          <h2 class="sub">The lesson path, by email</h2>
           <p class="lead">
-            Writing helps you remember. Leave your email and I will send you my worksheets and the
-            lesson path, one step after the other.
+            Leave your email and I will send you the lesson path: seven short emails over about three weeks that take you from Hangul to your first sentences.
           </p>
           <CourseSignup id="join" />
         </div>
       ) : (
         <div class="l-stack">
-          <h2 class="sub">Worksheets</h2>
-          <p class="lead">
-            Writing helps you remember. My worksheets for Hangul and the first lessons are free to
-            download and print.
-          </p>
-          <div><Button href={WORKSHEETS} variant="ghost">Get the worksheets</Button></div>
+          <h2 class="sub">Write along</h2>
+          <p class="lead">Writing helps you remember. Each alphabet lesson has a free writing sheet with boxes for the letters. Print it and write along with the video.</p>
+          <div><Button href={lessonPath(FIRST_LESSON.slug)} variant="ghost">Lesson 1 with its writing sheet</Button></div>
         </div>
       )}
 

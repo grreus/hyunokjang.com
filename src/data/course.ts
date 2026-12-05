@@ -10,7 +10,8 @@
  *   video's own YouTube description, in Hyunok's voice, because the Classroom
  *   lesson posts held only the video. Facts come only from those
  *   descriptions. scripts/check-site.mjs fails a lesson page without one.
- * The worksheets are not on WordPress; they are on koreanischkurs.com.
+ * Writing sheets: only the alphabet lessons have one (`sheet`, see
+ * hangulSheet in src/site.ts); there are no English worksheets yet.
  *
  * Slugs are written decoded (Hangul as Hangul). The build writes the folder
  * under that name and nginx decodes the request before it looks for the
@@ -30,8 +31,8 @@ export interface Lesson {
   drill?: string;
   /** A few sentences in Hyunok's voice: what the lesson covers. */
   summary?: string;
-  /** Worksheet PDFs, served from /worksheets/. */
-  worksheets?: { title: string; file: string }[];
+  /** Number of the Hangul writing sheet for this alphabet lesson. */
+  sheet?: number;
 }
 
 export interface Part {
@@ -55,14 +56,14 @@ export const COURSE: Part[] = [
         summary:
           'Before we learn a single word, we start where every Korean learner should: the alphabet. Hangul was designed to be learned quickly, and once you can read it, everything else gets easier.\n\nIn the next eight lessons I walk you through it step by step. Take your time, and read along out loud.',
       },
-      { slug: 'hangul-1-10-basic-vowels', title: 'The 10 basic vowels', video: 'iYE3dXlmI4I' },
-      { slug: 'hangul-2-14-basic-consonants', title: 'The 14 basic consonants', video: 'eiMkVojgJV0' },
-      { slug: 'hangul-3-combining-letters', title: 'Combining consonants and vowels', video: '_0caBIQ81ns', drill: 'COqtN6WfYTM' },
-      { slug: 'hangul-4-the-placeholder-consonant', title: 'The silent placeholder ㅇ', video: 'iDA5kcM-fBg' },
-      { slug: 'hangul-5-5-double-consonants', title: 'The 5 double consonants', video: '1fIE_LmEwW0', drill: 'pbpc76ymAOk' },
-      { slug: 'hangul-6-11-compound-vowels', title: 'The 11 compound vowels', video: 'U4gwIGEpLag', drill: '5Tno7i8zB7o' },
-      { slug: 'hangul-7-final-consonant-batchim', title: 'The final consonant: 받침', video: 'QH0f76p6ySg', drill: 'H_G6jdQqZ78' },
-      { slug: 'hangul-8-pronunciation-rule-liaison', title: 'Linking syllables: the liaison rule', video: 'BsSn0QPOhPw', drill: 'jDDFrmhKZU4' },
+      { slug: 'hangul-1-10-basic-vowels', sheet: 1, title: 'The 10 basic vowels', video: 'iYE3dXlmI4I' },
+      { slug: 'hangul-2-14-basic-consonants', sheet: 2, title: 'The 14 basic consonants', video: 'eiMkVojgJV0' },
+      { slug: 'hangul-3-combining-letters', sheet: 3, title: 'Combining consonants and vowels', video: '_0caBIQ81ns', drill: 'COqtN6WfYTM' },
+      { slug: 'hangul-4-the-placeholder-consonant', sheet: 4, title: 'The silent placeholder ㅇ', video: 'iDA5kcM-fBg' },
+      { slug: 'hangul-5-5-double-consonants', sheet: 5, title: 'The 5 double consonants', video: '1fIE_LmEwW0', drill: 'pbpc76ymAOk' },
+      { slug: 'hangul-6-11-compound-vowels', sheet: 6, title: 'The 11 compound vowels', video: 'U4gwIGEpLag', drill: '5Tno7i8zB7o' },
+      { slug: 'hangul-7-final-consonant-batchim', sheet: 7, title: 'The final consonant: 받침', video: 'QH0f76p6ySg', drill: 'H_G6jdQqZ78' },
+      { slug: 'hangul-8-pronunciation-rule-liaison', sheet: 8, title: 'Linking syllables: the liaison rule', video: 'BsSn0QPOhPw', drill: 'jDDFrmhKZU4' },
     ],
   },
   {

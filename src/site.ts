@@ -9,11 +9,17 @@ export const CONTACT_URL = 'https://koreanischkurs.com/en/contact/';
 export const EMAIL = 'janghyunok@koreanischkurs.com';
 
 export const YOUTUBE = 'https://www.youtube.com/@hyunokjang';
-export const WORKSHEETS = 'https://koreanischkurs.com/en/downloads/';
+/* The Hangul writing sheets: boxes for the letters of each alphabet lesson,
+ * made for koreanischkurs.com. Their one instruction line is German; there
+ * are no English worksheets yet (checked 5 December 2026), so only these
+ * eight are offered, labelled as such (owner ruling of that day). */
+export const hangulSheet = (lesson: number) =>
+  `https://arbeitsblaetter.koreanischkurs.com/hangeul-${String(lesson).padStart(3, '0')}-schreibuebung.pdf`;
 export const KOREANISCHKURS = 'https://koreanischkurs.com/en/';
 
 
-/* The worksheet signup (owner plan of 4 December 2026): a Brevo form on the
+/* The lesson path signup (owner plan of 4 December 2026, worksheets
+ * narrowed to the Hangul sheets on 5 December): a Brevo form on the
  * Koreanischkurs English list, posted the way koreanischkurs.com posts its
  * Lernpfad form (src/components/CourseSignup.astro). Both values come from
  * the form the owner creates in Brevo (docs/brevo-signup.md): the action is

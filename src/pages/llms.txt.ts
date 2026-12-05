@@ -13,7 +13,7 @@ export const GET: APIRoute = () => {
     `> ${ANSWER}`,
     '',
     'Hyunok Jang is a Korean teacher with more than twenty years of experience, based in Salzburg, Austria. She teaches Korean to English speakers on YouTube (@hyunokjang) and to German speakers at Koreanischkurs (koreanischkurs.com). Every lesson of this course is an open page with the lesson video and a written summary; there is no login and no fee. The course starts with Hangul, the Korean alphabet, and follows one path in order.' +
-      (SIGNUP_LIVE ? ' Learners can sign up by email for the worksheets and the lesson path.' : ''),
+      (SIGNUP_LIVE ? ' Learners can sign up for a free lesson path by email, and the alphabet lessons have printable writing sheets.' : ''),
     '',
     '## Start here',
     '',

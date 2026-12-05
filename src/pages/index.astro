@@ -13,7 +13,7 @@ import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
 import Button from '@estate/chassis/components/Button.astro';
 import VideoFacade from '../components/VideoFacade.astro';
 import CourseSignup from '../components/CourseSignup.astro';
-import { YOUTUBE, WORKSHEETS, SIGNUP_LIVE } from '../site';
+import { YOUTUBE, SIGNUP_LIVE } from '../site';
 import { ANSWER, ORG, PERSON, COURSE_NODE } from '../data/schema';
 import { COURSE, FIRST_LESSON, VIDEO_LESSONS, lessonPath } from '../data/course';
 
@@ -36,8 +36,8 @@ const faq = [
   {
     q: 'What do I get by email?',
     a: SIGNUP_LIVE
-      ? 'If you sign up, my worksheets and the lesson path, one step after the other, and after that news about new lessons and my English course. Signing up is optional, and you can unsubscribe at any time.'
-      : 'Nothing unless you ask for it. The worksheets for Hangul and the first lessons are free to download, and a signup for them by email is coming.',
+      ? 'If you sign up, the lesson path: seven short emails over about three weeks, from Hangul to your first sentences, and after that news about new lessons and my English course. Signing up is optional, and you can unsubscribe at any time.'
+      : 'Nothing unless you ask for it. An email lesson path is coming. The writing sheets for the alphabet are on the lesson pages already.',
   },
   {
     q: 'Do I need to know any Korean already?',
@@ -212,12 +212,13 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [ORG, PERSON, COURS
     <div class="l-shell l-shell--prose l-stack l-stack--loose">
       <SectionHeader
         eyebrow="Practice on paper"
-        title="Free worksheets"
+        title="Write along"
         deck={SIGNUP_LIVE
-          ? 'Writing helps you remember. Leave your email and I will send you my worksheets and the lesson path, one step after the other.'
-          : 'Writing helps you remember. My worksheets for Hangul and the first lessons are free to download and print.'}
+          ? 'Writing helps you remember. Each alphabet lesson has a free writing sheet with boxes for the letters. Print it and write along with the video. And if you like, I send you the lesson path by email.'
+          : 'Writing helps you remember. Each alphabet lesson has a free writing sheet with boxes for the letters. Print it and write along with the video.'}
       />
-      {SIGNUP_LIVE ? <CourseSignup /> : <div><Button href={WORKSHEETS} variant="ghost">Get the worksheets</Button></div>}
+      <div><Button href={lessonPath(first.slug)} variant="ghost">Lesson 1 with its writing sheet</Button></div>
+      {SIGNUP_LIVE && <CourseSignup />}
     </div>
   </section>
 

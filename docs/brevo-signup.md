@@ -1,56 +1,86 @@
-# The worksheet signup in Brevo
+# The lesson path signup in Brevo
 
-The form on the course pages (`src/components/CourseSignup.astro`) posts to a
-Brevo subscription form, the same way koreanischkurs.com posts its Lernpfad
-form. The site shows no form until `BREVO_FORM_ACTION` and `TURNSTILE_SITEKEY`
-in `src/site.ts` are filled in, because a form that cannot deliver would drop
+The form on hyunokjang.com (`src/components/CourseSignup.astro`) posts to a
+Brevo subscription form, the same way koreanischkurs.com posts its German
+Lernpfad form. Brevo holds everything behind it: the list, the form, the
+confirmation email and the automation that sends the seven lesson path
+emails. The site never sends an email itself.
+
+The site shows no form until `BREVO_FORM_ACTION` and `TURNSTILE_SITEKEY` in
+`src/site.ts` are filled in, because a form that cannot deliver would drop
 signups silently. Both values are public (they sit in every page's HTML); no
 API key or password is involved.
 
-The Brevo clicks are the owner's. Claude fills in the two values, builds,
-checks, and after the switch runs one real signup with an address the owner
-names.
+What the signup offers (owner ruling of 5 December 2026): the English lesson
+path by email, then news about lessons and the English course. Worksheets are
+not promised: there are no English ones. The eight Hangul writing sheets are
+linked on the alphabet lesson pages and in E1.
 
-## Click list for the owner
+The texts to paste are in `docs/lesson-path-emails.md`.
 
-In Brevo, in the Koreanischkurs account:
+## Click list for the owner (Brevo, Koreanischkurs account)
 
-1. **Contacts, Lists.** Open the Koreanischkurs English list (create it if it
-   does not exist yet: name `Koreanischkurs English`). Nothing to change.
-2. **Contacts, Forms, Create a subscription form.** Name it
-   `hyunokjang.com worksheets (EN)`.
-3. **Build step.** Keep the Email field (required). Add the `FIRSTNAME`
-   field, label `First name`, not required. Add an opt-in checkbox with this
-   text, word for word:
-   > Yes, send me the worksheets and the lesson path, and after that more
-   > emails about new lessons, learning material and my English course. I can
-   > unsubscribe at any time.
-4. **Build step, Captcha.** Switch the captcha on (Brevo uses Cloudflare
-   Turnstile).
-5. **Settings step.** Form language English. Add the contacts to the
-   Koreanischkurs English list only.
-6. **Confirmation step.** Choose **Double opt-in**. Sender: Hyunok Jang,
-   janghyunok@koreanischkurs.com. Use an English confirmation template
-   (Claude drafts the text if you want one). Redirect after confirmation:
-   `https://hyunokjang.com/thank-you/`.
-7. **Success step.** If Brevo offers a redirect after the form is sent, set it
-   to `https://hyunokjang.com/thank-you/` too.
-8. **Share step, Embed (HTML code).** Copy two things into the chat:
+**A. The list**
+
+1. **Contacts → Lists → Create a list.** Name: `Koreanischkurs English`.
+   (If it exists already, use it.) This is the one English list, shared later
+   by koreanischkurs.com's English pages (owner ruling of 2 December 2026).
+
+**B. The confirmation email**
+
+2. **Campaigns → Templates → Create a template**, name
+   `EN double opt-in`. Paste the "Confirmation email" from
+   `lesson-path-emails.md`. The button must use Brevo's confirmation link
+   (in the editor: button link → **Double opt-in confirmation link**). Sender
+   Hyunok Jang, janghyunok@koreanischkurs.com. Save it, then tick it as a
+   **double opt-in template** if Brevo asks (the template needs the tag
+   `optin` in its settings to show up in the form).
+
+**C. The form**
+
+3. **Contacts → Forms → Create a subscription form.** Name:
+   `hyunokjang.com lesson path (EN)`.
+4. **Build step.** Keep the Email field (required). Add the field
+   `FIRSTNAME`, label `First name`, not required. Add the opt-in checkbox
+   with this text, word for word:
+   > Yes, send me the lesson path by email, and after that more emails about
+   > new lessons, learning material and my English course. I can unsubscribe
+   > at any time.
+5. **Build step, Captcha:** switch it on.
+6. **Settings step:** form language English; add contacts to
+   `Koreanischkurs English` only.
+7. **Confirmation step: Double opt-in.** Template: `EN double opt-in`.
+   Redirect after confirmation: `https://hyunokjang.com/thank-you/`.
+8. **Success step:** if Brevo offers a redirect after the form is sent, set
+   `https://hyunokjang.com/thank-you/` too.
+9. **Share step → Embed (HTML code).** Copy two values into the chat:
    - the address in `action="https://....sibforms.com/serve/..."`;
    - the `data-sitekey="0x..."` value of the captcha.
-9. **Automations.** One automation: start when a contact is added to the
-   Koreanischkurs English list (after confirmation), first email "Your
-   worksheets" with the worksheet links. Claude drafts the email text and the
-   links; you paste them and switch it on.
 
-## What Claude checks afterwards
+**D. The seven emails and the automation**
 
-- The form appears on `/course/` and on every lesson page, and posts to the
-  address from step 8.
-- A page nobody touches loads nothing from another host (`npm run check`).
-- One real signup with an owned address: the confirmation email arrives, the
-  confirmation link lands on `/thank-you/`, the contact appears in the list as
-  confirmed, and the worksheet email arrives.
-- Unknown until that test: whether Brevo's Turnstile key accepts
-  hyunokjang.com as the page's address. If the test fails there, the fix is
-  in Brevo's captcha settings, not in the site.
+10. **Campaigns → Templates:** create seven templates, `EN path E1` to
+    `EN path E7`, each with the subject, preview text and body from
+    `lesson-path-emails.md`. Sender Hyunok Jang,
+    janghyunok@koreanischkurs.com. Buttons as written there.
+11. **Automations → Create an automation → Custom**, name
+    `EN lesson path`. Entry: **Contact added to a list** →
+    `Koreanischkurs English`. Then: send E1 → wait 3 days → E2 → wait 2 days
+    → E3 → wait 3 days → E4 → wait 3 days → E5 → wait 4 days → E6 → wait
+    3 days → E7 → end.
+12. Leave the automation **paused** until Claude has switched the form on and
+    the test signup below has run; then activate it.
+
+## What Claude does afterwards
+
+- Puts the two values from step 9 into `src/site.ts`, builds, checks, pushes
+  (on the owner's yes, because a push deploys).
+- Checks that the form appears on `/`, `/join/`, `/course/` and every lesson,
+  and that a page nobody touches still loads nothing from another host.
+- Runs one real signup with an address the owner names: the confirmation
+  email arrives, its button lands on `/thank-you/`, the contact appears in
+  `Koreanischkurs English` as confirmed, and E1 arrives once the automation
+  is active.
+- Unknown until that test: whether Brevo's captcha key accepts hyunokjang.com
+  as the page's address. If it fails there, the fix is in Brevo's captcha
+  settings, not in the site.

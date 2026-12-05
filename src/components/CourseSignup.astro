@@ -1,5 +1,5 @@
 ---
-/* The worksheet signup: first name (optional), email, one explicit consent
+/* The lesson path signup: first name (optional), email, one explicit consent
  * checkbox. It posts to a Brevo form on the Koreanischkurs English list, the
  * same way koreanischkurs.com posts its Lernpfad form
  * (koreanischkurs.com/src/components/LernpfadSignup.astro holds the full
@@ -20,7 +20,7 @@ interface Props {
   id?: string;
   submitLabel?: string;
 }
-const { id = 'signup', submitLabel = 'Send me the worksheets' } = Astro.props;
+const { id = 'signup', submitLabel = 'Send me the lesson path' } = Astro.props;
 const live = SIGNUP_LIVE;
 ---
 
@@ -48,15 +48,15 @@ const live = SIGNUP_LIVE;
 
       {/* The link stays outside the label, so opening the policy and ticking
           the box are separate actions. The sentence names everything that is
-          sent: the worksheets and the lesson path first, then more email about
-          lessons and the English course. A policy informs; it is not
+          sent: the lesson path first, then more email about lessons and the
+          English course. A policy informs; it is not
           "accepted" here. */}
       <div class="consent">
         <input type="checkbox" id="OPT_IN" name="OPT_IN" value="1" required />
         <div class="consent__copy">
           <label for="OPT_IN">
-            Yes, send me the worksheets and the lesson path, and after that more emails about new
-            lessons, learning material and my English course. I can unsubscribe at any time.
+            Yes, send me the lesson path by email, and after that more emails about new lessons,
+            learning material and my English course. I can unsubscribe at any time.
           </label>{' '}
           <a class="consent__link" href="/privacy/#signup">Privacy policy</a>
         </div>
