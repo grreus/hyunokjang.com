@@ -16,19 +16,37 @@ path by email, then news about lessons and the English course. The English
 worksheets are not behind the signup: they are on the lesson pages, free
 and open (44 lessons, with answer keys), and the emails point to them.
 
+How the lists work (owner ruling of 5 December 2026, mirroring the German
+Lernpfad and the one-list doctrine of 27 November 2026):
+
+- `Lesson path EN` is only the **trigger**: joining it starts the seven
+  emails, and the automation removes the contact at the end. It is never an
+  audience.
+- `Koreanischkurs English` is the **permanent** list of everyone who agreed to
+  English mails. News about lessons and the English course goes to it. It is
+  separate from the German "Koreanischkurs" (ruling of 2 December 2026), so
+  German news never reaches English learners.
+- Labels, not lists: `SOURCE = hyunokjang` (set once, never overwritten) and
+  `LANGUAGE = en`.
+- Your 15 November ruling routes every signup through Portal. Portal has no
+  English door yet, so this Brevo form is the bridge; when the door exists,
+  only `BREVO_FORM_ACTION` changes to Portal's address and the pages stay.
+
 The texts to paste are in `docs/lesson-path-emails.md`.
 
 ## Click list for the owner (Brevo, Koreanischkurs account)
 
-**A. The list**
+**A. The lists and labels**
 
-1. **Contacts → Lists → Create a list.** Name: `Koreanischkurs English`.
-   (If it exists already, use it.) This is the one English list, shared later
-   by koreanischkurs.com's English pages (owner ruling of 2 December 2026).
+1. **Contacts → Lists → Create a list** twice: `Lesson path EN` (the
+   trigger) and `Koreanischkurs English` (the permanent list). If either
+   exists already, use it.
+2. **Contacts → Settings → Contact attributes:** make sure `SOURCE` (text)
+   exists, as on koreanischkurs.com, and add `LANGUAGE` (text) if it does not.
 
 **B. The confirmation email**
 
-2. **Campaigns → Templates → Create a template**, name
+3. **Campaigns → Templates → Create a template**, name
    `EN double opt-in`. Paste the "Confirmation email" from
    `lesson-path-emails.md`. The button must use Brevo's confirmation link
    (in the editor: button link → **Double opt-in confirmation link**). Sender
@@ -38,42 +56,46 @@ The texts to paste are in `docs/lesson-path-emails.md`.
 
 **C. The form**
 
-3. **Contacts → Forms → Create a subscription form.** Name:
+4. **Contacts → Forms → Create a subscription form.** Name:
    `hyunokjang.com lesson path (EN)`.
-4. **Build step.** Keep the Email field (required). Add the field
+5. **Build step.** Keep the Email field (required). Add the field
    `FIRSTNAME`, label `First name`, not required. Add the opt-in checkbox
    with this text, word for word:
    > Yes, send me the lesson path by email, and after that more emails about
    > new lessons, learning material and my English course. I can unsubscribe
    > at any time.
-5. **Build step, Captcha:** switch it on.
-6. **Settings step:** form language English; add contacts to
-   `Koreanischkurs English` only.
-7. **Confirmation step: Double opt-in.** Template: `EN double opt-in`.
+   Add two **hidden fields**: attribute `SOURCE` with the value
+   `hyunokjang`, and attribute `LANGUAGE` with the value `en`. (The site
+   sends both values too, so they arrive even if Brevo drops a hidden field.)
+6. **Build step, Captcha:** switch it on.
+7. **Settings step:** form language English; add contacts to **both**
+   `Lesson path EN` and `Koreanischkurs English`.
+8. **Confirmation step: Double opt-in.** Template: `EN double opt-in`.
    Redirect after confirmation: `https://hyunokjang.com/thank-you/`.
-8. **Success step:** if Brevo offers a redirect after the form is sent, set
+9. **Success step:** if Brevo offers a redirect after the form is sent, set
    `https://hyunokjang.com/thank-you/` too.
-9. **Share step → Embed (HTML code).** Copy two values into the chat:
+10. **Share step → Embed (HTML code).** Copy two values into the chat:
    - the address in `action="https://....sibforms.com/serve/..."`;
    - the `data-sitekey="0x..."` value of the captcha.
 
 **D. The seven emails and the automation**
 
-10. **Campaigns → Templates:** create seven templates, `EN path E1` to
+11. **Campaigns → Templates:** create seven templates, `EN path E1` to
     `EN path E7`, each with the subject, preview text and body from
     `lesson-path-emails.md`. Sender Hyunok Jang,
     janghyunok@koreanischkurs.com. Buttons as written there.
-11. **Automations → Create an automation → Custom**, name
-    `EN lesson path`. Entry: **Contact added to a list** →
-    `Koreanischkurs English`. Then: send E1 → wait 3 days → E2 → wait 2 days
-    → E3 → wait 3 days → E4 → wait 3 days → E5 → wait 4 days → E6 → wait
-    3 days → E7 → end.
-12. Leave the automation **paused** until Claude has switched the form on and
+12. **Automations → Create an automation → Custom**, name
+    `EN lesson path`. Entry: **Contact added to a list** → `Lesson path EN`.
+    Then: send E1 → wait 3 days → E2 → wait 2 days → E3 → wait 3 days → E4
+    → wait 3 days → E5 → wait 4 days → E6 → wait 3 days → E7 → **remove the
+    contact from `Lesson path EN`** → end. (They stay on
+    `Koreanischkurs English`.)
+13. Leave the automation **paused** until Claude has switched the form on and
     the test signup below has run; then activate it.
 
 ## What Claude does afterwards
 
-- Puts the two values from step 9 into `src/site.ts`, builds, checks, pushes
+- Puts the two values from step 10 into `src/site.ts`, builds, checks, pushes
   (on the owner's yes, because a push deploys).
 - Checks that the form appears on `/`, `/join/`, `/course/` and every lesson,
   and that a page nobody touches still loads nothing from another host.
