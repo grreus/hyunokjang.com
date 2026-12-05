@@ -12,9 +12,9 @@ signups silently. Both values are public (they sit in every page's HTML); no
 API key or password is involved.
 
 What the signup offers (owner ruling of 5 December 2026): the English lesson
-path by email, then news about lessons and the English course. Worksheets are
-not promised: there are no English ones. The eight Hangul writing sheets are
-linked on the alphabet lesson pages and in E1.
+path by email, then news about lessons and the English course. The English
+worksheets are not behind the signup: they are on the lesson pages, free
+and open (44 lessons, with answer keys), and the emails point to them.
 
 The texts to paste are in `docs/lesson-path-emails.md`.
 

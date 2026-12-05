@@ -37,7 +37,7 @@ const faq = [
     q: 'What do I get by email?',
     a: SIGNUP_LIVE
       ? 'If you sign up, the lesson path: seven short emails over about three weeks, from Hangul to your first sentences, and after that news about new lessons and my English course. Signing up is optional, and you can unsubscribe at any time.'
-      : 'Nothing unless you ask for it. An email lesson path is coming. The writing sheets for the alphabet are on the lesson pages already.',
+      : 'Nothing unless you ask for it. The worksheets are on the lesson pages, free and open. An email lesson path is coming.',
   },
   {
     q: 'Do I need to know any Korean already?',
@@ -49,7 +49,7 @@ const faq = [
   },
   {
     q: 'Do I need any apps or materials?',
-    a: 'No. Everything is here: short videos, repeat-after drills, and native-speaker audio, with a written summary for every lesson. Just press play and follow along.',
+    a: 'No. Everything is here: short videos, repeat-after drills, native-speaker audio and printable worksheets, with a written summary for every lesson. Just press play and follow along.',
   },
   {
     q: 'Who teaches the lessons?',
@@ -212,12 +212,12 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [ORG, PERSON, COURS
     <div class="l-shell l-shell--prose l-stack l-stack--loose">
       <SectionHeader
         eyebrow="Practice on paper"
-        title="Write along"
+        title="Free worksheets"
         deck={SIGNUP_LIVE
-          ? 'Writing helps you remember. Each alphabet lesson has a free writing sheet with boxes for the letters. Print it and write along with the video. And if you like, I send you the lesson path by email.'
-          : 'Writing helps you remember. Each alphabet lesson has a free writing sheet with boxes for the letters. Print it and write along with the video.'}
+          ? 'Writing helps you remember. Most lessons come with free worksheets in English, with answer keys: writing practice, gap texts, dialogues and conjugation tables. Print them and write along with the video. And if you like, I send you the lesson path by email.'
+          : 'Writing helps you remember. Most lessons come with free worksheets in English, with answer keys: writing practice, gap texts, dialogues and conjugation tables. Print them and write along with the video.'}
       />
-      <div><Button href={lessonPath(first.slug)} variant="ghost">Lesson 1 with its writing sheet</Button></div>
+      <div><Button href={lessonPath(first.slug)} variant="ghost">Lesson 1 and its worksheet</Button></div>
       {SIGNUP_LIVE && <CourseSignup />}
     </div>
   </section>

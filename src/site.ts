@@ -9,12 +9,32 @@ export const CONTACT_URL = 'https://koreanischkurs.com/en/contact/';
 export const EMAIL = 'janghyunok@koreanischkurs.com';
 
 export const YOUTUBE = 'https://www.youtube.com/@hyunokjang';
-/* The Hangul writing sheets: boxes for the letters of each alphabet lesson,
- * made for koreanischkurs.com. Their one instruction line is German; there
- * are no English worksheets yet (checked 5 December 2026), so only these
- * eight are offered, labelled as such (owner ruling of that day). */
-export const hangulSheet = (lesson: number) =>
-  `https://arbeitsblaetter.koreanischkurs.com/hangeul-${String(lesson).padStart(3, '0')}-schreibuebung.pdf`;
+/* The English worksheets: PDFs in the k-jang `arbeitsblaetter` bucket, one
+ * flat pool next to the German ones (uploaded 5 December 2026). Answer keys
+ * are one PDF per exercise type, covering all lessons. */
+export const WORKSHEET_URL = (file: string) => `https://arbeitsblaetter.koreanischkurs.com/${file}`;
+
+const KINDS: [string, string][] = [
+  ['writing-practice', 'Writing practice'],
+  ['fill-in-the-blank-dialogue', 'Fill-in-the-blank dialogue'],
+  ['fill-in-the-blank', 'Fill in the blanks'],
+  ['conjugation-table', 'Conjugation table'],
+  ['answering-questions', 'Answering questions'],
+  ['sentence-practice', 'Sentence practice'],
+];
+
+/** Label of a worksheet file, from its exercise type. */
+export const worksheetKind = (file: string) => KINDS.find(([k]) => file.replace(/\.pdf$/, '').endsWith(k))!;
+
+/** The answer key for a worksheet, or null (the Hangul writing sheets have none).
+ * Two keys keep the names they were uploaded with (the bucket is append-only). */
+export const answerKey = (file: string): string | null => {
+  if (file.startsWith('hangeul-')) return null;
+  const [kind] = worksheetKind(file);
+  const series = file.startsWith('irregular-') ? 'irregular' : 'beginner';
+  if (series === 'beginner' && kind === 'fill-in-the-blank') return 'Beginner-Fill-in-the-Blank-answer-key.pdf';
+  return `${series}-${kind}-answer-key.pdf`;
+};
 export const KOREANISCHKURS = 'https://koreanischkurs.com/en/';
 
 

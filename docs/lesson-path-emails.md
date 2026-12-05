@@ -15,9 +15,10 @@ What changed against the drafts, and why:
 - What a Hangul lesson has, said exactly: a video, native-speaker audio to
   listen and repeat, and a writing sheet to print. Five of them (3, 5, 6, 7,
   8) also have a pronunciation drill. The drafts said every lesson had a drill.
-- The writing sheets are the eight Hangul sheets from koreanischkurs.com.
-  Their one instruction line is German, and E1 says so. There are no other
-  English worksheets (checked 5 December 2026), so none are promised.
+- Worksheets: the English PDFs (uploaded to the arbeitsblaetter bucket on
+  5 December 2026) sit on the lesson pages, free and open, with answer
+  keys. 44 of the 61 lessons have one or more. The emails point to them;
+  they do not attach them.
 - E5's numbered topic list with deep links (left out of the drafts because
   the English lesson set was unconfirmed) is back: the 30 lessons are
   confirmed and open.
@@ -100,9 +101,9 @@ later.
 **Your start: Step 1, the basic vowels.** In your first lesson you learn the
 10 basic vowels and how to read, say, and write them. Each Hangul lesson on
 hyunokjang.com has a short video, native-speaker audio to listen and repeat
-after, and a writing sheet to print, so you hear every sound the right way and
-write every letter by hand. (The sheets come from our German course, so their
-one line of instructions is in German. The boxes are all you need.)
+after, and a worksheet to print, so you hear every sound the right way and
+write every letter by hand. Most lessons after the alphabet have worksheets
+too, with answer keys, right on the lesson page.
 
 Button: Start Step 1 → Hangul lesson 1
 
@@ -241,7 +242,7 @@ That is how what you learn actually sticks.
 native-speaker audio to listen to and repeat after, and lessons 3, 5, 6, 7
 and 8 also have a short drill video. They show the same letters from a
 slightly different angle, which is ideal for reviewing and locking in what you
-already know. And if you have not printed the writing sheets yet, now is a
+already know. And if you have not printed the worksheets yet, now is a
 good moment.
 
 Button: Practice with the Hangul lessons → The alphabet (all 8)
