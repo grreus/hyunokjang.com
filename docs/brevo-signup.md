@@ -19,7 +19,7 @@ and open (44 lessons, with answer keys), and the emails point to them.
 How the lists work (owner ruling of 5 December 2026, mirroring the German
 Lernpfad and the one-list doctrine of 27 November 2026):
 
-- `Lesson path EN` is only the **trigger**: joining it starts the seven
+- `Lernpfad EN` is only the **trigger**: joining it starts the seven
   emails, and the automation removes the contact at the end. It is never an
   audience.
 - `Koreanischkurs English` is the **permanent** list of everyone who agreed to
@@ -27,7 +27,10 @@ Lernpfad and the one-list doctrine of 27 November 2026):
   separate from the German "Koreanischkurs" (ruling of 2 December 2026), so
   German news never reaches English learners.
 - Labels, not lists: `SOURCE = hyunokjang` (set once, never overwritten) and
-  `LANGUAGE = en`.
+  `LANGUAGE = en`. The automation sets them, as the German Lernpfad's
+  automation sets `SOURCE = lernpfad`; the form carries no hidden fields.
+  `SOURCE` is a category attribute in this account, so `hyunokjang` must
+  be one of its values; `LANGUAGE` is text.
 - Your 15 November ruling routes every signup through Portal. Portal has no
   English door yet, so this Brevo form is the bridge; when the door exists,
   only `BREVO_FORM_ACTION` changes to Portal's address and the pages stay.
@@ -38,11 +41,11 @@ The texts to paste are in `docs/lesson-path-emails.md`.
 
 **A. The lists and labels**
 
-1. **Contacts → Lists → Create a list** twice: `Lesson path EN` (the
+1. **Contacts → Lists → Create a list** twice: `Lernpfad EN` (the
    trigger) and `Koreanischkurs English` (the permanent list). If either
    exists already, use it.
-2. **Contacts → Settings → Contact attributes:** make sure `SOURCE` (text)
-   exists, as on koreanischkurs.com, and add `LANGUAGE` (text) if it does not.
+2. **Contacts → Settings → Contact attributes:** open `SOURCE` (type
+   category) and add the value `hyunokjang`. `LANGUAGE` (text) exists.
 
 **B. The confirmation email**
 
@@ -64,12 +67,10 @@ The texts to paste are in `docs/lesson-path-emails.md`.
    > Yes, send me the lesson path by email, and after that more emails about
    > new lessons, learning material and my English course. I can unsubscribe
    > at any time.
-   Add two **hidden fields**: attribute `SOURCE` with the value
-   `hyunokjang`, and attribute `LANGUAGE` with the value `en`. (The site
-   sends both values too, so they arrive even if Brevo drops a hidden field.)
+   No hidden fields: the automation sets the labels.
 6. **Build step, Captcha:** switch it on.
 7. **Settings step:** form language English; add contacts to **both**
-   `Lesson path EN` and `Koreanischkurs English`.
+   `Lernpfad EN` and `Koreanischkurs English`.
 8. **Confirmation step: Double opt-in.** Template: `EN double opt-in`.
    Redirect after confirmation: `https://hyunokjang.com/thank-you/`.
 9. **Success step:** if Brevo offers a redirect after the form is sent, set
@@ -85,10 +86,12 @@ The texts to paste are in `docs/lesson-path-emails.md`.
     `lesson-path-emails.md`. Sender Hyunok Jang,
     janghyunok@koreanischkurs.com. Buttons as written there.
 12. **Automations → Create an automation → Custom**, name
-    `EN lesson path`. Entry: **Contact added to a list** → `Lesson path EN`.
+    `EN lesson path`. Entry: **Contact added to a list** → `Lernpfad EN`.
+    First: **if** `SOURCE` is empty → **update contact** `SOURCE` =
+    `hyunokjang`; then **update contact** `LANGUAGE` = `en`.
     Then: send E1 → wait 3 days → E2 → wait 2 days → E3 → wait 3 days → E4
     → wait 3 days → E5 → wait 4 days → E6 → wait 3 days → E7 → **remove the
-    contact from `Lesson path EN`** → end. (They stay on
+    contact from `Lernpfad EN`** → end. (They stay on
     `Koreanischkurs English`.)
 13. Leave the automation **paused** until Claude has switched the form on and
     the test signup below has run; then activate it.

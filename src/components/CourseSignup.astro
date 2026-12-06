@@ -70,10 +70,9 @@ const live = SIGNUP_LIVE;
         <input type="text" id="email_address_check" name="email_address_check" tabindex="-1" autocomplete="off" />
       </div>
 
-      {/* Labels for Brevo (owner ruling of 5 December 2026): where the person
-          signed up, set once, and the language of the mails they get. */}
-      <input type="hidden" name="SOURCE" value="hyunokjang" />
-      <input type="hidden" name="LANGUAGE" value="en" />
+      {/* The labels SOURCE and LANGUAGE are set by the Brevo automation, not
+          here: SOURCE is a category attribute in the account
+          (docs/brevo-signup.md). */}
       <input type="hidden" name="locale" value="en" />
 
       <div class="turnstile" id="turnstile-slot" data-sitekey={TURNSTILE_SITEKEY} hidden></div>
