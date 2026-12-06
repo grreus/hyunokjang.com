@@ -22,7 +22,7 @@ Lernpfad and the one-list doctrine of 27 November 2026):
 - `Lernpfad EN` is only the **trigger**: joining it starts the seven
   emails, and the automation removes the contact at the end. It is never an
   audience.
-- `Koreanischkurs English` is the **permanent** list of everyone who agreed to
+- `Koreanischkurs EN` is the **permanent** list of everyone who agreed to
   English mails. News about lessons and the English course goes to it. It is
   separate from the German "Koreanischkurs" (ruling of 2 December 2026), so
   German news never reaches English learners.
@@ -42,7 +42,7 @@ The texts to paste are in `docs/lesson-path-emails.md`.
 **A. The lists and labels**
 
 1. **Contacts → Lists → Create a list** twice: `Lernpfad EN` (the
-   trigger) and `Koreanischkurs English` (the permanent list). If either
+   trigger) and `Koreanischkurs EN` (the permanent list). If either
    exists already, use it.
 2. **Contacts → Settings → Contact attributes:** open `SOURCE` (type
    category) and add the value `hyunokjang`. `LANGUAGE` (text) exists.
@@ -70,7 +70,7 @@ The texts to paste are in `docs/lesson-path-emails.md`.
    No hidden fields: the automation sets the labels.
 6. **Build step, Captcha:** switch it on.
 7. **Settings step:** form language English; add contacts to **both**
-   `Lernpfad EN` and `Koreanischkurs English`.
+   `Lernpfad EN` and `Koreanischkurs EN`.
 8. **Confirmation step: Double opt-in.** Template: `EN double opt-in`.
    Redirect after confirmation: `https://hyunokjang.com/thank-you/`.
 9. **Success step:** if Brevo offers a redirect after the form is sent, set
@@ -92,7 +92,7 @@ The texts to paste are in `docs/lesson-path-emails.md`.
     Then: send E1 → wait 3 days → E2 → wait 2 days → E3 → wait 3 days → E4
     → wait 3 days → E5 → wait 4 days → E6 → wait 3 days → E7 → **remove the
     contact from `Lernpfad EN`** → end. (They stay on
-    `Koreanischkurs English`.)
+    `Koreanischkurs EN`.)
 13. Leave the automation **paused** until Claude has switched the form on and
     the test signup below has run; then activate it.
 
@@ -104,7 +104,7 @@ The texts to paste are in `docs/lesson-path-emails.md`.
   and that a page nobody touches still loads nothing from another host.
 - Runs one real signup with an address the owner names: the confirmation
   email arrives, its button lands on `/thank-you/`, the contact appears in
-  `Koreanischkurs English` as confirmed, and E1 arrives once the automation
+  `Koreanischkurs EN` as confirmed, and E1 arrives once the automation
   is active.
 - Unknown until that test: whether Brevo's captcha key accepts hyunokjang.com
   as the page's address. If it fails there, the fix is in Brevo's captcha
