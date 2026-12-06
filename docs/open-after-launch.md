@@ -1,0 +1,209 @@
+# Open after the launch
+
+Gathered on 6 December 2026, after hyunokjang.com went live on the new site in
+the night of 4 to 5 December 2026 and the WordPress site was deleted. Sources:
+the plan and build chats of 18 November to 6 December 2026 and their closure
+audit, this repo's docs, and the owner's rulings of 6 December 2026. Tick a
+line when it is done; do not let a second list grow elsewhere. The task
+carrier in Linear is KOR-109 (it still describes the old SureContact and
+SMTP2GO path and is to be rewritten to this list).
+
+Who: G = Gerhard, H = Hyunok, A = agent in this repo.
+
+## 1. The signup goes live (Brevo, then one push)
+
+The click list is in [brevo-signup.md](brevo-signup.md); the mail texts are in
+[lesson-path-emails.md](lesson-path-emails.md). Live state on 6 December 2026:
+`/join/` shows no form, because `BREVO_FORM_ACTION` and `TURNSTILE_SITEKEY` in
+`src/site.ts` are empty.
+
+- [ ] G: Brevo steps A to C of the click list: the lists `Lernpfad EN` and
+  `Koreanischkurs EN`, the value `hyunokjang` on the category attribute
+  `SOURCE`, the template `EN double opt-in`, the form
+  `hyunokjang.com lesson path (EN)`.
+- [ ] G: send the two values from step 10 into the chat: the form's
+  `action` address and the captcha `data-sitekey`.
+- [ ] G: Brevo step D: the seven templates `EN path E1` to `EN path E7` and
+  the automation `EN lesson path`, left **paused**.
+- [ ] G: check that janghyunok@koreanischkurs.com is a verified sender in
+  Brevo. Every English mail uses it, and nobody has confirmed it in either
+  chat.
+- [ ] A: put the two values into `src/site.ts`, build, `npm run check`.
+- [ ] A, on G's yes: push. The push also carries the local commits that are
+  not on GitHub yet. On 6 December 2026 `main` is four commits ahead of
+  `origin/main` (d39ac5a): 5b7a3de, b55e7c7 and 925f40e from the build chat
+  (docs, and the form component without hidden fields), and 2466911 (asset
+  folder paths). They go out together with the form values, never the form
+  values alone: the remote version of the component still sends the old
+  hidden fields.
+- [ ] A: one real test signup with an address G names: confirmation mail,
+  its button lands on `/thank-you/`, the contact is confirmed in
+  `Koreanischkurs EN`. Unknown until then: whether Brevo's captcha key
+  accepts hyunokjang.com.
+- [ ] G: switch the automation on (1 minute), then E1 arrives for the test
+  address.
+- [ ] A: `src/site.ts` header comment still says "worksheets narrowed to the
+  Hangul sheets on 5 December". That is no longer true (44 lessons carry
+  English worksheets). Fix with the push above.
+- [ ] A: the privacy page already describes the signup form, Turnstile and
+  Brevo's processing. Acceptable for a few days; check it matches the moment
+  the form is live.
+
+## 2. The former Classroom members
+
+**Owner ruling, 6 December 2026:** keep the list for now, write to the old
+members honestly, invite them, and see the reactions. The free tester access
+for old members stays in the eLearning plan, for those who answer or sign up.
+No silent import by email.
+
+What it changes. The live `/privacy/` ("The former Classroom") still promises
+that the list of addresses is used once for one email and deleted as soon as
+the email is sent. That sentence came from the 4 December correction; nothing
+has been sent or deleted since. So the page changes first, then the mail goes.
+The closing notice changes too: the draft in
+[classroom-closing-email.md](classroom-closing-email.md) is a closing notice,
+not an invitation, and one of its lines is already out of date (it offers the
+worksheets by email; since 5 December they are open on the lesson pages). Both
+texts are rewritten in batch A2 with the voice guide and G's approval of the
+wording. The page will name a keep-until date. Proposal: 31 March 2027. It is
+**not approved** until G approves the wording in A2.
+
+- [ ] A, G approves: rewrite the privacy paragraph "The former Classroom" to
+  the ruling, with the keep-until date.
+- [ ] A, G approves: rewrite the closing notice as the honest invitation, in
+  English and in Hyunok's voice.
+- [ ] G: send it from Hyunok's address after the form is live, as BCC or one
+  by one. 64 accounts in the member file (64 rows plus a header), which
+  includes G's and H's own test accounts: skip those two. The member file is
+  in `Documents\hyunokjang.com export\` on this PC, not in the repo.
+- [ ] G: delete the member file on the keep-until date the privacy page names
+  (not, as the 4 December plan said, right after sending).
+- [ ] A: the eLearning plan (vault, `06 work/Koreanischkurs Elearning Platform/`)
+  still expects to import "hyunokjang.com members" by email. Under the ruling
+  that becomes tester access for members who answer or sign up. The vault
+  side is written down there, not here.
+
+## 3. The WordPress backup
+
+State on 6 December 2026, as found on this PC:
+
+- One copy only, in the Downloads folder: the database export
+  `hyunokjang.com_s_35.6_20261204144321.sql` (4 December, 14:43) and
+  `Site folder.zip` (about 165 MB). The zip holds the old `wp-config.php`
+  with its secrets.
+- The export predates one late registration (4 December, 19:06). That
+  person is in the member file, so the notice reaches them, but is not in
+  the SQL. The fresh export that `docs/deploy.md` asked for right before the
+  deletion was not found in Downloads, Documents or Desktop.
+- A second copy (Drive or an external disk) was never confirmed.
+- The privacy page says a backup "is kept offline until we delete it", with
+  no date.
+
+- [ ] G: move both files out of Downloads into the website backups folder
+  and onto a second drive.
+- [ ] G: name a delete date for the backup; the privacy text gets it in the
+  same A2 rewrite.
+
+## 4. Search engines and AI assistants
+
+The click list is in [deploy.md](deploy.md), "Search engines and AI
+assistants".
+
+- [ ] G: proof that IndexNow runs: is `INDEXNOW=on` set in the xCloud
+  Environment of the site? Then a screenshot of a deploy log with the
+  `indexnow:` line. Promised in the build chat, never sent. The key file
+  answers 200.
+- [ ] G: Bing Webmaster Tools: add the site (import from Search Console
+  should work: DNS carries a google-site-verification record), submit
+  `sitemap-index.xml`, inspect `/` and `/join/`. Plan: in one go with
+  koreanischkurs.com.
+- [ ] G: the same in Google Search Console: submit the sitemap, inspect `/`
+  and `/join/`.
+
+## 5. Hyunok
+
+- [ ] H: read the texts written in her first person: Home and About ("my
+  business partner Gerhard Reus", "20+ years") and the lesson summaries in
+  her voice (61; the agent wrote 52 of them from the YouTube descriptions,
+  six were spot-checked). Her yes is the standing rule for lines about
+  herself. The site went live without it. Plan: Home, About and ten lesson
+  summaries first (about 20 minutes).
+- [ ] H: three PDF fixes, each re-uploaded under a **new name** because the
+  bucket is append-only: `beginner-053-sentence-practice.pdf` (the sentences
+  are still German; held back, recorded with an `issues` field in
+  koreanischkurs.com `src/data/worksheets.json`), `irregular-001`
+  ("Conjugataion"), `irregular-005` ("Lession").
+- [ ] H: English answer keys are missing: 3 English against 9 German.
+
+## 6. Outside this repo
+
+- [ ] A, G approves the push: the k-jang.com card for hyunokjang.com is now
+  false. EN "and a community. Free, with an account."; DE "Community.
+  Kostenlos, mit Anmeldung." There is no account and no community any more.
+  Recorded in k-jang.com `docs/copy-review.md` and its README Triggers; the
+  new card text is written there (batch A4).
+- [ ] G decides, keep or cancel, for what the deleted WordPress left behind.
+  Nothing in the repo or the vault decides any of these:
+  - the SureCart store account "Hyunok Jang" with 5 products, separate from
+    the shop's;
+  - the SureContact workspace "koreanisch-englisch" with its draft sequence
+    and its MCP;
+  - the licence seats the deleted install used (SureDash, SureMembers,
+    SureContact, SureRank, Presto, Wordfence, Novamira Pro);
+  - the Claude connector `novamira-hyunokjang-com`, still configured and
+    failing;
+  - the xCloud R2 backups of the deleted site (a full backup of 20 November
+    2026): kept or deleted with the site, unknown;
+  - the MXroute mailbox for hyunokjang.com: MX still points to MXroute. On
+    18 November G said he does not want an `email@hyunokjang.com` address
+    ("we want less sites"); contact now goes to koreanischkurs.com.
+
+## 7. The Portal door (parked)
+
+Ordered, then parked by G's choice of 5 December 2026: "Brevo form now". The
+Portal desk's contract and the rulings of 2 December live only in a temporary
+hand-over note (`portal-hyunokjang-answer-2026-12-02.md`); the facts that
+matter are copied here. Portal's repo docs have no hyunokjang door. Nobody
+has told the Portal desk that the door is parked.
+
+- Rulings of 2 December 2026 (relayed to the Portal desk): brand
+  Koreanischkurs with locale `en` (one English Koreanischkurs list, later
+  shared by koreanischkurs.com's `/en/` pages); site code `hyunokjang`,
+  separate from `janghyunok` (janghyunok.com); success address
+  `https://hyunokjang.com/thank-you/`; after confirmation
+  `https://hyunokjang.com/confirmed/`; G had not given his yes to build or
+  deploy the door.
+- The proposed contract: `POST https://portal.introducingsalzburg.com/hyunokjang/forms/newsletter`,
+  form-encoded; fields `first_name` (optional, at most 80 characters),
+  `email` (required), `consent` (required, unticked), `locale` (hidden,
+  `en`), `website` (Portal's empty spam field); allowed origin
+  `https://hyunokjang.com`. The consent label in Portal's form definition is
+  the sentence Portal stores, so the site must show exactly that sentence and
+  both change together. Portal stores the consent, hands the address to
+  Brevo's double opt-in for the brand and language, sends no mail of its own;
+  the address leaves Portal after 90 days, the consent record stays. No bot
+  check (no Turnstile) unless asked for. It needs the Portal newsletter lane
+  switched on in production (R1 owner steps, the Brevo step), plus the Brevo
+  list and double opt-in template numbers for the English list in Portal's
+  target row.
+- Since 5 December: `/confirmed/` does not exist (404) and is no longer
+  planned; Brevo redirects to `/thank-you/`.
+- A later move to Portal is more than a new form address: the privacy page
+  describes Brevo's own form and Brevo's Turnstile, which Portal's contract
+  does not have. The privacy text has to be rewritten with that move.
+
+- [ ] A: tell the Portal desk the door is parked (part of batch A0's close).
+
+## 8. Ideas, no owner date yet
+
+- [ ] Link hyunokjang.com from the English YouTube channel and the video
+  descriptions, starting with the eight Hangul videos, to raise signups. Not
+  done on the channel about page or on lesson 1 (checked signed out). G
+  edits, A writes the line.
+- [ ] A German version under `/de/` "later" (README). No trigger and no
+  owner named.
+- [ ] The English course. The home page and the signup consent promise it
+  publicly ("my English course", "I am building a course in English"). The
+  eLearning roadmap places English after the move (about March to April
+  2027), and whether a paid English tier exists is still open in the vault
+  eLearning notes.

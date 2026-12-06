@@ -34,6 +34,12 @@ Lernpfad and the one-list doctrine of 27 November 2026):
 - Your 15 November ruling routes every signup through Portal. Portal has no
   English door yet, so this Brevo form is the bridge; when the door exists,
   only `BREVO_FORM_ACTION` changes to Portal's address and the pages stay.
+  **Corrected 6 December 2026:** not "only". The privacy page describes
+  Brevo's own form and Brevo's own spam check (Turnstile, whose key belongs
+  to Brevo). Portal's proposed contract has no Turnstile, so a move to Portal
+  also needs the privacy text changed, together with the form address. The
+  Portal door is parked since the owner chose "Brevo form now" on 5
+  December; its facts are in `docs/open-after-launch.md`, section 7.
 
 The texts to paste are in `docs/lesson-path-emails.md`.
 
@@ -46,6 +52,10 @@ The texts to paste are in `docs/lesson-path-emails.md`.
    exists already, use it.
 2. **Contacts → Settings → Contact attributes:** open `SOURCE` (type
    category) and add the value `hyunokjang`. `LANGUAGE` (text) exists.
+2a. (Added 6 December 2026) **The sender:** check that
+   janghyunok@koreanischkurs.com is a verified sender in Brevo.
+   Every English mail below is sent from it, and
+   no chat has confirmed it. If it is not verified, verify it before step 3.
 
 **B. The confirmation email**
 

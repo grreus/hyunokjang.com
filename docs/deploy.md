@@ -74,6 +74,13 @@ never goes live; the local build was checked before the push.
    file zip, both checked complete, kept offline in two places. The export
    must be taken right before the deletion (the one of 4 December 14:43 missed
    one registration).
+   **What happened (recorded 6 December 2026):** no fresh export was found.
+   The only database export on this PC is the one of 4 December 14:43, with
+   the file zip, both in the Downloads folder, one copy only; a second copy
+   was never confirmed. The registration of 4 December 19:06 is not in it,
+   but is in the member export, so the notice still reaches that person. The
+   privacy page's "kept offline until we delete it" has no date yet. Open
+   steps: `docs/open-after-launch.md`, section 3.
 2. Delete the WordPress site in xCloud.
 3. Create the new site with the domain `hyunokjang.com` (and `www`), the
    settings above, SSL issued; then the two nginx entries.
