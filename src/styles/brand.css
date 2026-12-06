@@ -127,7 +127,7 @@
   --kk-white: #fff; /* the page ground */
 
   /* Two reds and two blues exist on paper. The designer's LogoMaster (.ai)
-   * and _assets/brands/kk/Koreanischkurs Colors/colors.json carry #D81209
+   * and _assets/brands/kk/identity/Koreanischkurs Colors/colors.json carry #D81209
    * and #0049AB; those are the logo and print plate fills. The web canon is
    * the identity note's #D61818 / #004CA9 above (kk/README.md: the vault
    * note wins), and the shipped marks under public/logos, rendered from
