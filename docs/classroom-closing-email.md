@@ -15,6 +15,15 @@ the same task, because it holds the same accounts.
 
 When: "a little later", not now (7 December 2026). No send date yet.
 
+**Owner ruling, 7 December 2026, later the same day:** the former members get
+the English eLearning free for life when it opens (early 2027, no month named
+in the email; the vault plan places the English layer after the member move,
+about March to April 2027). They claim it by signing up for the lesson path
+within the two weeks; on day 14, before the list is deleted, Brevo marks
+those contacts `CLASSROOM = yes`. The grant itself (grant kind `free_english`
+in the eLearning plan) is made from that label when the English eLearning
+opens.
+
 The drafts of 4 December (a closing notice sent by BCC from the mailbox) are
 replaced by this file.
 
@@ -33,10 +42,10 @@ and is deleted with the member file.
 
 Sender: Hyunok Jang, janghyunok@koreanischkurs.com. Reply-to the same.
 
-**Subject:** My free Korean course is now open to everyone
+**Subject:** The Classroom has closed: what changes for you
 
-**Preview text:** The Classroom has closed. Every lesson is still free, now
-without a login.
+**Preview text:** Every lesson is still free and now open to everyone, and
+my English eLearning is coming for you.
 
 ---
 
@@ -46,8 +55,8 @@ You joined my Classroom on hyunokjang.com to learn Korean with me. Thank you
 for that. The Classroom has closed, and I want to tell you honestly what has
 changed.
 
-Everything is still free, and now it is open to everyone. There is no login
-any more. Every lesson has its own page with the video and a short summary,
+The lessons are still free, as they always were, and now they are open to
+everyone. There is no login any more. Every lesson has its own page with the video and a short summary,
 in the same order as before. Most lessons also have worksheets to download,
 with answer keys:
 
@@ -60,10 +69,16 @@ alphabet.
 Your account, your progress tracking and the community closed with the old
 login. I am sorry if you were in the middle of something.
 
-If you would like me to guide you through the lessons by email, you can sign
-up for my lesson path on the course page. I will not add you myself, and
-this is the only email you will get from me about it. Two weeks from now I
-delete the list of Classroom accounts.
+I am also working on something new: my eLearning, so far only in German, is
+coming in English early next year. Because you learned with me in the
+Classroom, you get it free, for good.
+
+To claim it, sign up for my lesson path on the course page within the next
+two weeks. You get my lessons by email, step by step, and I mark you as a
+former Classroom member, so you hear first when the English eLearning opens
+and get in free. I will not add you myself, and this is the only email you
+will get from me about it. Two weeks from now I delete the list of Classroom
+accounts.
 
 If you have a question, just reply to this email.
 
@@ -138,12 +153,18 @@ the same day, goes out with the next push).
 11. **Send** (now, not scheduled). Note the date: the deletion date is 14 days
     later.
 
-**C. After 14 days: the deletion**
+**C. After 14 days: the mark, then the deletion**
 
 Careful: deleting a list in Brevo does not delete its contacts, and
 deleting a contact removes it from every list. Someone who signed up through
 the form in between is the same contact; they must stay.
 
+12a. **First the mark.** **Contacts → Settings → Contact attributes →
+    Create an attribute:** `CLASSROOM`, type **Boolean** (yes/no). Then
+    **Contacts:** filter "List `Classroom notice 2026-12`" **and** "in list
+    `Koreanischkurs EN`". Select all results → **Edit** → set `CLASSROOM`
+    to yes. These are the former members who signed up; they get the free
+    English eLearning. Tell the chat how many.
 12. **Contacts:** filter "List `Classroom notice 2026-12`" and "not in list
     `Koreanischkurs EN`" (add "not in" for every other list of the account
     too, so nobody who is on a German list is touched). Select all results

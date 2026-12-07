@@ -15,12 +15,13 @@ import VideoFacade from '../components/VideoFacade.astro';
 import CourseSignup from '../components/CourseSignup.astro';
 import { YOUTUBE, SIGNUP_LIVE } from '../site';
 import { ANSWER, ORG, PERSON, COURSE_NODE } from '../data/schema';
-import { COURSE, FIRST_LESSON, VIDEO_LESSONS, lessonPath } from '../data/course';
+import { COURSE, LESSONS, FIRST_LESSON, VIDEO_LESSONS, lessonPath } from '../data/course';
 
 const part = (id: string) => COURSE.find((p) => p.id === id)!;
 const pronunciation = part('pronunciation').lessons.length;
 const irregular = part('irregular').lessons.length;
 const first = FIRST_LESSON;
+const withSheets = LESSONS.filter((l) => l.sheets?.length).length;
 
 const answer = ANSWER;
 
@@ -38,6 +39,10 @@ const faq = [
     a: SIGNUP_LIVE
       ? 'If you sign up, the lesson path: seven short emails over about three weeks, from Hangul to your first sentences, and after that news about new lessons and my English course. Signing up is optional, and you can unsubscribe at any time.'
       : 'Nothing unless you ask for it. The worksheets are on the lesson pages, free and open. An email lesson path is coming.',
+  },
+  {
+    q: 'Are there worksheets?',
+    a: `Yes. ${withSheets} lessons have free worksheets in English to print, with answer keys: writing practice, gap texts, dialogues and conjugation tables. They are on each lesson page, with no sign-up.`,
   },
   {
     q: 'Do I need to know any Korean already?',

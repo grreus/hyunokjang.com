@@ -9,10 +9,12 @@ import SectionHeader from '@estate/chassis/components/SectionHeader.astro';
 import Button from '@estate/chassis/components/Button.astro';
 import CourseSignup from '../../components/CourseSignup.astro';
 import { COURSE, LESSONS, FIRST_LESSON, VIDEO_LESSONS, lessonPath } from '../../data/course';
+
+const withSheets = LESSONS.filter((l) => l.sheets?.length).length;
 import { SIGNUP_LIVE } from '../../site';
 import { BASE, ORG, PERSON, COURSE_NODE } from '../../data/schema';
 
-const description = `A free Korean course in English by Hyunok Jang: ${VIDEO_LESSONS.length} video lessons from the Korean alphabet to your first sentences, pronunciation rules and irregular verbs. No login, no fee.`;
+const description = `A free Korean course in English by Hyunok Jang: ${VIDEO_LESSONS.length} video lessons from the Korean alphabet to your first sentences, pronunciation rules and irregular verbs, ${withSheets} of them with free printable worksheets. No login, no fee.`;
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -34,7 +36,7 @@ const jsonLd = {
         as="h1"
         eyebrow="Free Korean course"
         title="Learn Korean with me, from the first letter"
-        deck="Take the lessons in this order. Each one is a short video with a summary, and each one builds on the one before. You need no account and you pay nothing."
+        deck={`Take the lessons in this order. Each one is a short video with a summary, and each one builds on the one before. ${withSheets} lessons also have worksheets to print, in English, with answer keys. You need no account and you pay nothing.`}
       />
       <div class="l-cluster">
         <Button href={lessonPath(FIRST_LESSON.slug)}>Start with lesson 1</Button>
@@ -53,6 +55,7 @@ const jsonLd = {
           {part.lessons.filter((l) => !l.intro).map((lesson) => (
             <li class="lessons__item">
               <a href={lessonPath(lesson.slug)}>{lesson.title}</a>
+              {lesson.sheets?.length ? <span class="lessons__tag"> · worksheet{lesson.sheets.length > 1 ? 's' : ''}</span> : null}
             </li>
           ))}
         </ol>
@@ -64,7 +67,7 @@ const jsonLd = {
   <section class="l-section l-section--paper">
     <div class="l-shell l-stack l-stack--loose signup-wrap">
       <SectionHeader
-        eyebrow="Practice on paper"
+        eyebrow="By email"
         title="The lesson path, by email"
         deck="Leave your email and I will send you the lesson path: seven short emails over about three weeks that take you from Hangul to your first sentences."
       />
@@ -90,6 +93,11 @@ const jsonLd = {
   .lessons__item::marker {
     color: var(--ink-muted);
     font-weight: var(--weight-strong);
+  }
+
+  .lessons__tag {
+    color: var(--ink-muted);
+    font-size: var(--text-s);
   }
 
   .lessons__item a {

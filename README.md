@@ -1,14 +1,16 @@
 # hyunokjang.com
 
 Hyunok Jang's English teaching site: who she is, her free Korean course (every
-lesson on its own page, in order), the worksheet signup, and the English
+lesson on its own page, in order, 44 lessons with free English worksheets),
+the lesson path signup (Brevo), and the English
 Imprint and Privacy pages. Hyunok speaks in the first person.
 
 It replaced a WordPress member site (SureDash "Classroom") on the owner's
 decision of 2 December 2026, after a legal audit found no imprint, no privacy
 policy and a terms link that went nowhere. The WordPress site was deleted from
 the server on 5 December 2026 after a verified full backup (owner's
-decision; the backup is kept offline). This reverses the older note in `../janghyunok.com/README.md` that
+decision; the backup is kept offline until two weeks after the Classroom
+notice, then deleted). This reverses the older note in `../janghyunok.com/README.md` that
 hyunokjang.com stays on WordPress.
 
 **Strictly distinct from janghyunok.com**, Hyunok's Korean-language guide
@@ -28,13 +30,21 @@ not.
   sends people to the free course (about 15 signups a month since
   9 September 2026), so the course survives the move. Every lesson has an
   open page on its old address, with a video facade and a summary; the
-  worksheets and the lesson path come by email through a Brevo form on the
+  lesson path comes by email through a Brevo form on the
   Koreanischkurs English list, the koreanischkurs.com Lernpfad pattern
   (`docs/brevo-signup.md`). Login, progress tracking and community are
   dropped. Every old address answers, by the same path or a 301
   (`docs/old-urls.txt`, `scripts/old-addresses.mjs`). The old accounts
   are not imported; they get one notice email
   (`docs/classroom-closing-email.md`).
+- 5 December 2026: the English worksheets are open on the lesson pages, not
+  behind the signup; "Brevo form now", the Portal door parked.
+- 7 December 2026: one Classroom notice through Brevo, then the list and the
+  WordPress backup are deleted after two weeks; former members who sign up
+  within those two weeks get the English eLearning free for life when it
+  opens (early 2027). German stays on koreanischkurs.com. The open work and
+  its reasons: `docs/english-funnel-concept.md` and
+  `docs/open-after-launch.md`.
 
 ## Stack
 

@@ -199,7 +199,10 @@ import { EMAIL, CONTACT_URL } from '../../site';
     anyone who wants the lesson path by email signs up with the form above. We send that one email
     through Brevo, our email service (see above), and delete the list, in Brevo and on our side,
     two weeks after sending, so that replies and returned emails can be handled. Anyone who signs
-    up with the form stays on our list through that signup only. The old installation has been removed from the
+    up with the form stays on our list through that signup only. If they sign up within those two
+    weeks, we note on their entry in Brevo that they were a Classroom member, so that they get the
+    free access to our English eLearning that the email promises them; we keep that note as long as
+    they are subscribed or have that access. The old installation has been removed from the
     server; a backup of it is kept offline until two weeks after that one email, then deleted
     together with the list. The legal basis is
     our legitimate interest in telling account holders that a service they signed up for has
