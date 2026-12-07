@@ -38,14 +38,17 @@ export const answerKey = (file: string): string | null => {
 export const KOREANISCHKURS = 'https://koreanischkurs.com/en/';
 
 
-/* The lesson path signup (owner plan of 4 December 2026, worksheets
- * narrowed to the Hangul sheets on 5 December): a Brevo form on the
- * Koreanischkurs English list, posted the way koreanischkurs.com posts its
- * Lernpfad form (src/components/CourseSignup.astro). Both values come from
- * the form the owner creates in Brevo (docs/brevo-signup.md): the action is
+/* The lesson path signup (owner plan of 4 December 2026; the English
+ * worksheets are open on the lesson pages, not behind it): the Brevo form
+ * "Lernpfad EN", which adds to the lists Lernpfad EN and Koreanischkurs EN,
+ * posted the way koreanischkurs.com posts its Lernpfad form
+ * (src/components/CourseSignup.astro). Both values are copied from that
+ * form's embed code (7 December 2026, docs/brevo-signup.md): the action is
  * the form's "serve" address, the site key is the Turnstile key in Brevo's
- * own embed code. While the action is empty the site shows no form at all,
- * because a form that cannot deliver would drop signups silently. */
-export const BREVO_FORM_ACTION = '';
-export const TURNSTILE_SITEKEY = '';
+ * embed, the same key koreanischkurs.com uses. Emptying the action hides the
+ * form everywhere, because a form that cannot deliver would drop signups
+ * silently. */
+export const BREVO_FORM_ACTION =
+  'https://f0de5c41.sibforms.com/serve/MUIFAAgsoh_hTetlRrk3QCOJvEQex_aoXqGTQp2kdQDZSOratzOLEbh1JBDp2dFHrWu5OS-m26OSm44L-7PVXHuOm0WbLpI9ENYsE-9nYvHV-6U0HRjtSMlgYHxv3wW6jkwFwWeukRzZY1_oNtXkxOGqP3lj1pn4Z_h07ElXAlBngCUSS1jHdusFKLUI6AWkeU8mJAomNvuTPNXa';
+export const TURNSTILE_SITEKEY = '0x4AAAAAADvAd3pNTcgJKI1A';
 export const SIGNUP_LIVE = BREVO_FORM_ACTION !== '' && TURNSTILE_SITEKEY !== '';

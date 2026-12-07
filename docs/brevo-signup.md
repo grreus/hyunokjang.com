@@ -6,10 +6,23 @@ Lernpfad form. Brevo holds everything behind it: the list, the form, the
 confirmation email and the automation that sends the seven lesson path
 emails. The site never sends an email itself.
 
-The site shows no form until `BREVO_FORM_ACTION` and `TURNSTILE_SITEKEY` in
-`src/site.ts` are filled in, because a form that cannot deliver would drop
+The site shows no form while `BREVO_FORM_ACTION` and `TURNSTILE_SITEKEY` in
+`src/site.ts` are empty, because a form that cannot deliver would drop
 signups silently. Both values are public (they sit in every page's HTML); no
-API key or password is involved.
+API key or password is involved. They were filled in on 7 December 2026 from
+the embed code of the form the owner built.
+
+**The form as built (7 December 2026):** named `Lernpfad EN` in Brevo (the
+click list below proposed `hyunokjang.com lesson path (EN)`). Fields
+`FIRSTNAME` (not required), `EMAIL` (required), `OPT_IN` (required, value 1),
+the honeypot `email_address_check`, Cloudflare Turnstile with Brevo's key
+`0x4AAAAAADvAd3pNTcgJKI1A` (the same as koreanischkurs.com's). Lists
+`Lernpfad EN` and `Koreanischkurs EN`. Double opt-in with the active template
+`EN double opt-in`, its button on Brevo's double opt-in link; after the
+confirmation click Brevo goes to `https://hyunokjang.com/thank-you/`. No
+redirect after sending: the site's script goes to `/thank-you/` itself.
+Brevo's embed carries `locale=de` and German messages, because the account is
+German; the site sends `locale=en` and shows its own English messages.
 
 What the signup offers (owner ruling of 5 December 2026): the English lesson
 path by email, then news about lessons and the English course. The English
@@ -70,7 +83,7 @@ The texts to paste are in `docs/lesson-path-emails.md`.
 **C. The form**
 
 4. **Contacts → Forms → Create a subscription form.** Name:
-   `hyunokjang.com lesson path (EN)`.
+   `hyunokjang.com lesson path (EN)` (built as `Lernpfad EN`).
 5. **Build step.** Keep the Email field (required). Add the field
    `FIRSTNAME`, label `First name`, not required. Add the opt-in checkbox
    with this text, word for word:
@@ -106,16 +119,17 @@ The texts to paste are in `docs/lesson-path-emails.md`.
 13. Leave the automation **paused** until Claude has switched the form on and
     the test signup below has run; then activate it.
 
-## What Claude does afterwards
+## What happens afterwards
 
-- Puts the two values from step 10 into `src/site.ts`, builds, checks, pushes
-  (on the owner's yes, because a push deploys).
-- Checks that the form appears on `/`, `/join/`, `/course/` and every lesson,
-  and that a page nobody touches still loads nothing from another host.
-- Runs one real signup with an address the owner names: the confirmation
-  email arrives, its button lands on `/thank-you/`, the contact appears in
-  `Koreanischkurs EN` as confirmed, and E1 arrives once the automation
-  is active.
+- Done 7 December 2026: the two values from step 10 are in `src/site.ts`;
+  build and check are green; the form shows on `/`, `/join/`, `/course/` and
+  every lesson (64 pages); a page nobody touches loads nothing from another
+  host. Not pushed yet: the push is on the owner's yes, because it deploys.
+- After the push, the owner signs up once with his own test address (the
+  captcha needs a person): the confirmation email arrives, its button lands
+  on `/thank-you/`, the contact appears in `Lernpfad EN` and
+  `Koreanischkurs EN` as confirmed, and E1 arrives once the automation is
+  active.
 - Unknown until that test: whether Brevo's captcha key accepts hyunokjang.com
   as the page's address. If it fails there, the fix is in Brevo's captcha
   settings, not in the site.

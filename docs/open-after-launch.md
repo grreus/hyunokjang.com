@@ -15,20 +15,32 @@ Who: G = Gerhard, H = Hyunok, A = agent in this repo.
 The click list is in [brevo-signup.md](brevo-signup.md); the mail texts are in
 [lesson-path-emails.md](lesson-path-emails.md). Live state on 6 December 2026:
 `/join/` shows no form, because `BREVO_FORM_ACTION` and `TURNSTILE_SITEKEY` in
-`src/site.ts` are empty.
+`src/site.ts` are empty. On 7 December 2026 both are filled in locally (not
+pushed): the form shows on 64 pages.
 
-- [ ] G: Brevo steps A to C of the click list: the lists `Lernpfad EN` and
+- [x] G: Brevo steps A to C of the click list: the lists `Lernpfad EN` and
   `Koreanischkurs EN`, the value `hyunokjang` on the category attribute
-  `SOURCE`, the template `EN double opt-in`, the form
-  `hyunokjang.com lesson path (EN)`.
-- [ ] G: send the two values from step 10 into the chat: the form's
-  `action` address and the captcha `data-sitekey`.
+  `SOURCE`, the template `EN double opt-in` (active, its button uses Brevo's
+  double opt-in link), the form, named `Lernpfad EN` in Brevo (7 December
+  2026).
+- [x] G: send the two values from step 10 into the chat: the form's
+  `action` address and the captcha `data-sitekey` (7 December 2026).
 - [ ] G: Brevo step D: the seven templates `EN path E1` to `EN path E7` and
   the automation `EN lesson path`, left **paused**.
 - [ ] G: check that janghyunok@koreanischkurs.com is a verified sender in
   Brevo. Every English mail uses it, and nobody has confirmed it in either
   chat.
-- [ ] A: put the two values into `src/site.ts`, build, `npm run check`.
+- [x] A: put the two values into `src/site.ts`, build, `npm run check`
+  (7 December 2026, green). On the built pages the form shows on `/`,
+  `/join/`, `/course/` and every lesson page (64 pages), with exactly the
+  Brevo form's fields `FIRSTNAME`, `EMAIL`, `OPT_IN` and the honeypot
+  `email_address_check`, no hidden labels. A page nobody touches loads
+  nothing from another host and sets no cookie; the first click into the
+  form loads only `challenges.cloudflare.com`. On localhost the captcha says
+  "Unable to connect to website", as expected for a key that does not list
+  localhost; the test signup on the live site shows whether it accepts
+  hyunokjang.com. The site key is the same Brevo key koreanischkurs.com
+  uses.
 - [ ] A, on G's yes: push. The push also carries the local commits that are
   not on GitHub yet. On 6 December 2026 `main` is four commits ahead of
   `origin/main` (d39ac5a): 5b7a3de, b55e7c7 and 925f40e from the build chat
@@ -36,15 +48,19 @@ The click list is in [brevo-signup.md](brevo-signup.md); the mail texts are in
   folder paths). They go out together with the form values, never the form
   values alone: the remote version of the component still sends the old
   hidden fields.
-- [ ] A: one real test signup with an address G names: confirmation mail,
-  its button lands on `/thank-you/`, the contact is confirmed in
-  `Koreanischkurs EN`. Unknown until then: whether Brevo's captcha key
-  accepts hyunokjang.com.
+- [ ] G, after the push (the form has a captcha, so a person does it): one
+  real test signup with his own test address. A checks after it: the
+  confirmation mail, its button lands on `/thank-you/`, the contact is
+  confirmed in `Lernpfad EN` and `Koreanischkurs EN`. Unknown until then:
+  whether Brevo's captcha key accepts hyunokjang.com. Brevo's own embed
+  carries `locale=de` and German messages because the account is German;
+  the site sends `locale=en` and shows its own English messages. No
+  mishandling of that is known; the test signup is the proof.
 - [ ] G: switch the automation on (1 minute), then E1 arrives for the test
   address.
-- [ ] A: `src/site.ts` header comment still says "worksheets narrowed to the
-  Hangul sheets on 5 December". That is no longer true (44 lessons carry
-  English worksheets). Fix with the push above.
+- [x] A: `src/site.ts` header comment still said "worksheets narrowed to
+  the Hangul sheets on 5 December". Rewritten on 7 December 2026 with the
+  form values; goes out with the push above.
 - [ ] A: the privacy page already describes the signup form, Turnstile and
   Brevo's processing. Acceptable for a few days; check it matches the moment
   the form is live.
@@ -133,7 +149,11 @@ assistants".
   are still German; held back, recorded with an `issues` field in
   koreanischkurs.com `src/data/worksheets.json`), `irregular-001`
   ("Conjugataion"), `irregular-005` ("Lession").
-- [ ] H: English answer keys are missing: 3 English against 9 German.
+- [x] H: English answer keys: there are 9, one per exercise type, the same
+  as the German set (`beginner-{type}-answer-key.pdf`,
+  `irregular-{type}-answer-key.pdf`, two under their upload names). An
+  early listing of the Drive folder missed six of them; corrected 7 December
+  2026. Nothing to do.
 
 ## 6. Outside this repo
 
