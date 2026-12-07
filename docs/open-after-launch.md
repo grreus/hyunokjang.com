@@ -25,7 +25,7 @@ pushed): the form shows on 64 pages.
   2026).
 - [x] G: send the two values from step 10 into the chat: the form's
   `action` address and the captcha `data-sitekey` (7 December 2026).
-- [ ] G: Brevo step D: the seven templates `EN path E1` to `EN path E7` and
+- [x] G: Brevo step D: the seven templates `EN path E1` to `EN path E7` and
   the automation `EN lesson path`, left **paused**.
 - [ ] G: check that janghyunok@koreanischkurs.com is a verified sender in
   Brevo. Every English mail uses it, and nobody has confirmed it in either
@@ -41,14 +41,14 @@ pushed): the form shows on 64 pages.
   localhost; the test signup on the live site shows whether it accepts
   hyunokjang.com. The site key is the same Brevo key koreanischkurs.com
   uses.
-- [ ] A, on G's yes: push. The push also carries the local commits that are
+- [x] A, on G's yes: push (d74f36b, 7 December 2026). The push also carries the local commits that are
   not on GitHub yet. On 6 December 2026 `main` is four commits ahead of
   `origin/main` (d39ac5a): 5b7a3de, b55e7c7 and 925f40e from the build chat
   (docs, and the form component without hidden fields), and 2466911 (asset
   folder paths). They go out together with the form values, never the form
   values alone: the remote version of the component still sends the old
   hidden fields.
-- [ ] G, after the push (the form has a captcha, so a person does it): one
+- [x] G, after the push (the form has a captcha, so a person does it): one
   real test signup with his own test address. A checks after it: the
   confirmation mail, its button lands on `/thank-you/`, the contact is
   confirmed in `Lernpfad EN` and `Koreanischkurs EN`. Unknown until then:
@@ -56,8 +56,11 @@ pushed): the form shows on 64 pages.
   carries `locale=de` and German messages because the account is German;
   the site sends `locale=en` and shows its own English messages. No
   mishandling of that is known; the test signup is the proof.
-- [ ] G: switch the automation on (1 minute), then E1 arrives for the test
-  address.
+- [x] G: switch the automation on (1 minute), then E1 arrives for the test
+  address. Done 7 December 2026: his test signup worked end to end
+  (confirmation mail, `/thank-you/`, E1); the automation "Lernpfad EN Email
+  Sequence" is active with E1 to E7, proofread by G; Brevo's Turnstile
+  widget lists koreanischkurs.com and hyunokjang.com.
 - [x] A: `src/site.ts` header comment still said "worksheets narrowed to
   the Hangul sheets on 5 December". Rewritten on 7 December 2026 with the
   form values; goes out with the push above.
@@ -67,37 +70,38 @@ pushed): the form shows on 64 pages.
 
 ## 2. The former Classroom members
 
-**Owner ruling, 6 December 2026:** keep the list for now, write to the old
-members honestly, invite them, and see the reactions. The free tester access
-for old members stays in the eLearning plan, for those who answer or sign up.
-No silent import by email.
+**Owner ruling, 7 December 2026** (replaces the ruling of 6 December, "keep
+the list for now"): they never paid and the course was always advertised as
+free, so they get one honest email from Hyunok through a one-off Brevo
+campaign to a temporary list: the Classroom is closed, everything is free and
+open here with worksheets, and whoever wants the lesson path signs up. No
+automatic signup, no second email. About two weeks after sending, the
+temporary list and the old Classroom data are deleted; whoever signed up
+stays only through their own double opt-in. The free tester access for old
+members in the eLearning plan stays, for those who answer or sign up.
 
-What it changes. The live `/privacy/` ("The former Classroom") still promises
-that the list of addresses is used once for one email and deleted as soon as
-the email is sent. That sentence came from the 4 December correction; nothing
-has been sent or deleted since. So the page changes first, then the mail goes.
-The closing notice changes too: the draft in
-[classroom-closing-email.md](classroom-closing-email.md) is a closing notice,
-not an invitation, and one of its lines is already out of date (it offers the
-worksheets by email; since 5 December they are open on the lesson pages). Both
-texts are rewritten in batch A2 with the voice guide and G's approval of the
-wording. The page will name a keep-until date. Proposal: 31 March 2027. It is
-**not approved** until G approves the wording in A2.
+The email, the privacy change and the click list (import, campaign, send,
+deletion) are in [classroom-closing-email.md](classroom-closing-email.md).
+The import file (62 rows, test accounts removed) is next to the member file
+in `Documents\hyunokjang.com export\` on this PC, not in the repo.
 
-- [ ] A, G approves: rewrite the privacy paragraph "The former Classroom" to
-  the ruling, with the keep-until date.
-- [ ] A, G approves: rewrite the closing notice as the honest invitation, in
-  English and in Hyunok's voice.
-- [ ] G: send it from Hyunok's address after the form is live, as BCC or one
-  by one. 64 accounts in the member file (64 rows plus a header), which
-  includes G's and H's own test accounts: skip those two. The member file is
-  in `Documents\hyunokjang.com export\` on this PC, not in the repo.
-- [ ] G: delete the member file on the keep-until date the privacy page names
-  (not, as the 4 December plan said, right after sending).
+- [x] A: email text, privacy wording, click list and import file (7 December
+  2026).
+- [ ] H: reads the email (it speaks for her).
+- [ ] G approves, A: the privacy sentence "We delete that list of addresses
+  as soon as the email is sent" becomes the two-week wording; build, check,
+  push on G's yes. Before the send.
+- [ ] G: Brevo steps A and B: temporary list, import, campaign, test, send.
+  Note the send date.
+- [ ] G: 14 days after sending, step C: delete the contacts that are only on
+  the temporary list, the list, and both CSV files on this PC.
+- [ ] G decides: does "the old Classroom data" include the WordPress backup
+  (section 3)? If yes, the backup goes on the same date and the privacy
+  sentence about it changes with it.
 - [ ] A: the eLearning plan (vault, `06 work/Koreanischkurs Elearning Platform/`)
-  still expects to import "hyunokjang.com members" by email. Under the ruling
-  that becomes tester access for members who answer or sign up. The vault
-  side is written down there, not here.
+  still expects to import "hyunokjang.com members" by email. Under the
+  ruling that becomes tester access for members who answer or sign up. The
+  vault side is written down there, not here.
 
 ## 3. The WordPress backup
 
@@ -217,9 +221,11 @@ has told the Portal desk that the door is parked.
 ## 8. Ideas, no owner date yet
 
 - [ ] Link hyunokjang.com from the English YouTube channel and the video
-  descriptions, starting with the eight Hangul videos, to raise signups. Not
-  done on the channel about page or on lesson 1 (checked signed out). G
-  edits, A writes the line.
+  descriptions (owner task of 7 December 2026: every video, description and
+  pinned comment). The channel's Links section holds hyunokjang.com since 7
+  December 2026. The paste sheet for all 82 uploads is
+  [youtube-links.md](youtube-links.md), most viewed first, in eight pieces
+  of about 30 minutes. G pastes.
 - [ ] A German version under `/de/` "later" (README). No trigger and no
   owner named.
 - [ ] The English course. The home page and the signup consent promise it
