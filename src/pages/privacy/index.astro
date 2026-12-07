@@ -196,8 +196,10 @@ import { EMAIL, CONTACT_URL } from '../../site';
     website, open to everyone. We use the email address and first name of each account once, to
     tell its owner that the Classroom closed and where the lessons are now. We do not add these
     addresses to our mailing list, because opening a Classroom account was not consent to email:
-    anyone who wants the lesson path by email signs up with the form above. We delete that list of
-    addresses as soon as the email is sent. The old installation has been removed from the
+    anyone who wants the lesson path by email signs up with the form above. We send that one email
+    through Brevo, our email service (see above), and delete the list, in Brevo and on our side,
+    two weeks after sending, so that replies and returned emails can be handled. Anyone who signs
+    up with the form stays on our list through that signup only. The old installation has been removed from the
     server; a backup of it is kept offline until we delete it. The legal basis is
     our legitimate interest in telling account holders that a service they signed up for has
     ended (Article 6(1)(f) GDPR). If you had an account and want your data deleted now, write to
