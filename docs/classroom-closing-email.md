@@ -9,6 +9,12 @@ automatic signup and no second email. About two weeks after sending, the
 temporary list and the old Classroom data are deleted. Anyone who signed up
 in the meantime stays on our lists only through their own double opt-in.
 
+**Owner ruling on the backup, 7 December 2026:** the old WordPress backup
+(the SQL export and the site zip) is deleted on the same day 14, as part of
+the same task, because it holds the same accounts.
+
+When: "a little later", not now (7 December 2026). No send date yet.
+
 The drafts of 4 December (a closing notice sent by BCC from the mailbox) are
 replaced by this file.
 
@@ -78,38 +84,21 @@ goes out: it speaks for her.
 ## Before sending
 
 - [ ] Hyunok has read the email (her yes).
-- [ ] The privacy page paragraph "The former Classroom" is changed and pushed
-  (below). Until then the page says the list is deleted "as soon as the
-  email is sent" and does not name Brevo for it.
+- [x] The privacy page paragraph "The former Classroom" names Brevo and the
+  two weeks (pushed as 10894ee, 7 December 2026).
+- [ ] The backup sentence on the privacy page says the backup goes on the
+  same day (committed 7 December 2026, push on Gerhard's yes).
 - [x] The signup form is live on `/course/` (7 December 2026, tested end to
   end by Gerhard).
 
 ## The privacy page (`src/pages/privacy/index.astro`)
 
-What it says on 7 December 2026: "We use the email address and first name of
-each account once, to tell its owner that the Classroom closed and where the
-lessons are now. We do not add these addresses to our mailing list [...]. We
-delete that list of addresses as soon as the email is sent."
-
-That fits the ruling except two points: the email now goes through Brevo,
-and the list is kept two weeks, not deleted on sending. The smallest change
-replaces the sentence "We delete that list of addresses as soon as the email
-is sent." with:
-
-> We send that one email through Brevo, our email service (see above), and
-> delete the list, in Brevo and on our side, two weeks after sending, so that
-> replies and returned emails can be handled. Anyone who signs up with the
-> form stays on our list through that signup only.
-
-Plus "Last updated" to the day of the change. Not made yet: it needs
-Gerhard's yes, then build, check and a push.
-
-The same paragraph says the backup of the old installation "is kept offline
-until we delete it". That backup (the SQL export and the site zip) also
-holds the Classroom accounts. If "the old Classroom data are deleted" is
-meant to include it, the backup goes on the same date and that sentence
-changes too; if the backup stays, the sentence stays. Open, see
-`open-after-launch.md`, section 3.
+"The former Classroom" says, as of 7 December 2026: the one email goes
+through Brevo; the list is deleted, in Brevo and on our side, two weeks after
+sending; whoever signs up stays only through that signup (pushed as
+10894ee); and the backup of the old installation "is kept offline until two
+weeks after that one email, then deleted together with the list" (committed
+the same day, goes out with the next push).
 
 ## Click list for Gerhard (Brevo, Koreanischkurs account)
 
@@ -164,5 +153,12 @@ the form in between is the same contact; they must stay.
     double opt-in.
 14. On this PC: delete `hyunokjang-members-2026-12-04.csv` and
     `hyunokjang-classroom-notice-import.csv` in
-    `Documents\hyunokjang.com export\`, and empty the recycle bin.
+    `Documents\hyunokjang.com export\`.
+14a. The old WordPress backup, same day: delete the SQL export
+    `hyunokjang.com_s_35.6_20261204144321.sql` and `Site folder.zip`
+    wherever they are now (Downloads, the website backups folder, and any
+    second copy on another drive or in Drive). Then empty the recycle bin.
+14b. xCloud: if backups of the deleted hyunokjang.com site are still listed
+    (a full backup of 20 November 2026 went to R2), delete them too. They
+    hold the same accounts.
 15. Tell the chat the date. The agent ticks it in `open-after-launch.md`.

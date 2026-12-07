@@ -88,16 +88,20 @@ in `Documents\hyunokjang.com export\` on this PC, not in the repo.
 - [x] A: email text, privacy wording, click list and import file (7 December
   2026).
 - [ ] H: reads the email (it speaks for her).
-- [ ] G approves, A: the privacy sentence "We delete that list of addresses
-  as soon as the email is sent" becomes the two-week wording; build, check,
-  push on G's yes. Before the send.
+- [x] G approves, A: the privacy sentence "We delete that list of addresses
+  as soon as the email is sent" becomes the two-week wording (pushed as
+  10894ee, 7 December 2026).
+- [ ] A, on G's yes: push the backup sentence ("kept offline until two weeks
+  after that one email, then deleted together with the list"). Before the
+  send. The send itself comes "a little later" (7 December 2026).
 - [ ] G: Brevo steps A and B: temporary list, import, campaign, test, send.
   Note the send date.
 - [ ] G: 14 days after sending, step C: delete the contacts that are only on
-  the temporary list, the list, and both CSV files on this PC.
-- [ ] G decides: does "the old Classroom data" include the WordPress backup
-  (section 3)? If yes, the backup goes on the same date and the privacy
-  sentence about it changes with it.
+  the temporary list, the list, both CSV files on this PC, and the old
+  WordPress backup (SQL export, site zip, any xCloud backup of the site).
+- [x] G decides: does "the old Classroom data" include the WordPress backup
+  (section 3)? Yes (7 December 2026): deleted on day 14 with the list, steps
+  14a and 14b of the click list; the privacy sentence says so.
 - [ ] A: the eLearning plan (vault, `06 work/Koreanischkurs Elearning Platform/`)
   still expects to import "hyunokjang.com members" by email. Under the
   ruling that becomes tester access for members who answer or sign up. The
@@ -121,7 +125,8 @@ State on 6 December 2026, as found on this PC:
 
 - [ ] G: move both files out of Downloads into the website backups folder
   and onto a second drive.
-- [ ] G: name a delete date for the backup; the privacy text gets it in the
+- [x] G: name a delete date for the backup (7 December 2026: day 14 after
+  the Classroom notice, section 2); the privacy text gets it in the
   same A2 rewrite.
 
 ## 4. Search engines and AI assistants
