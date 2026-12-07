@@ -51,72 +51,50 @@ is a week of keeping data with no purpose, and the backup with the old
 | Channel About text: one sentence naming the free course on hyunokjang.com | A writes, G pastes | 10 min |
 | The channel's Links section holds only hyunokjang.com (G: intended). 25 or so descriptions still point to instagram.com/koreanischkurs; they can stay | none | |
 
-## 4. koreanischkurs.com /en/ sends English learners nowhere (biggest gap)
+## 4. koreanischkurs.com /en/ now sends English learners here (done, 7 December 2026)
 
-Found in the koreanischkurs.com repo:
+Before: no page linked hyunokjang.com, `/en/videos/` sent every lesson to
+YouTube, the English Lernpfad card offered the German emails, and a
+Classroom-era ruling forbade promoting hyunokjang.com. Why send them here:
+koreanischkurs.com has nothing in English to sign up for or to buy yet;
+hyunokjang.com has the English lesson pages, worksheets and the English
+lesson path. One English course, one English list, two doors.
 
-- **No page links to hyunokjang.com.** It appears only as plain text in the
-  legal pages.
-- `/en/videos/` repeats the same 65 English videos as hyunokjang.com but links
-  each to YouTube, not to the lesson pages with summaries and worksheets.
-- The English Lernpfad card says the emails are in German, and `/en/` has no
-  signup form. An English visitor on koreanischkurs.com cannot join the
-  English lesson path.
-- `docs/decisions.md` line 146 still says: "Do not promote the separate
-  hyunokjang.com learning area as the English destination." That ruling is
-  from the Classroom era (a login area with no legal pages). Since 5
-  December the reason is gone.
+Done in koreanischkurs.com, branch `work/en-to-hyunokjang` (commit
+ef51f97, not pushed): the English lesson path card and the English home card
+point to `hyunokjang.com/join/`; every lesson on `/en/videos/` adds "Summary
+and worksheets" to its hyunokjang.com page (65 of 65 mapped); the English
+books and eLearning "in preparation" pages start learners on
+`hyunokjang.com/course/`; `docs/decisions.md` records the new ruling and
+marks the old one superseded. When English books or eLearning exist, they
+are still offered from koreanischkurs.com.
 
-Proposal (needs G's yes, then a session in the koreanischkurs.com repo):
-revise that ruling; `/en/videos/` and the English learning cards point to
-`hyunokjang.com/course/` and its lesson pages; the English Lernpfad card
-points to the English lesson path on hyunokjang.com. One English course, one
-English list, two doors.
+## 5. German: no open lesson pages, on either site
 
-## 5. German: not on hyunokjang.com, but the same pattern on koreanischkurs.com
+The question: German lesson pages on hyunokjang.com, or on
+koreanischkurs.com. **Recommendation, revised after the owner's points of 7
+December 2026: neither, for now.**
 
-The question was: translate hyunokjang.com to German, add all German videos,
-and use it for the German Lernpfad, books and eLearning.
+- The German structured course already exists, and it is the paid product:
+  the eLearning teaches the same lessons, in order, with exercises. Open
+  German lesson pages with summaries and worksheets would give away the
+  structure the eLearning sells. In English nothing is sold yet, so open
+  pages are the funnel there; in German they would compete with the
+  checkout.
+- koreanischkurs.com is a magazine, not a course: it covers topics in
+  articles, many with the video inside (56 videos are joined to articles),
+  and `/videos/` gives the order of all 157 course videos with the book
+  each belongs to. That is the right free layer for German: videos, the
+  Lernpfad, the articles, then book and eLearning.
+- On hyunokjang.com a German course would not collide with German lesson
+  pages (there are none), but with those articles and with the German
+  brand, and it would split the German list.
 
-**Recommendation: no German on hyunokjang.com.** Build the German version of
-the lesson pages on koreanischkurs.com instead. Reasons, all from the record:
-
-- The German audience is on @koreanisch (about 24,900 subscribers, 311
-  uploads) and on koreanischkurs.com, which already sells the books
-  (Amazon.de) and the eLearning and runs the German Lernpfad. A German course
-  on hyunokjang.com would compete with koreanischkurs.com for the same German
-  searches, split the German list in two, and add a site where the owner said
-  "we want less sites".
-- The content rule: one master per language, never a second editable copy.
-- koreanischkurs.com already has every ingredient: `/videos/` lists 157
-  course videos from `src/data/curriculum.json` (Hangeul 8, Übungen 6,
-  Anfänger 100, unregelmäßige Verben 9, Aussprache 13, Fortgeschrittene 21),
-  mapped to Buch Teil 1 to 3, and the worksheet catalogue holds 270 PDFs keyed
-  by series and lesson. What it lacks is a page per lesson: today every video
-  links out to YouTube and the worksheets sit on a separate download page.
-
-What the German lesson pages would be: `/lektion/{slug}/` (or under
-`/videos/`), one per course video, with the video facade, a summary in
-Hyunok's German voice, the matching worksheets and answer keys, the
-Lernpfad signup, and as the next step **the book that contains this lesson**
-(Teil 1, 2 or 3, by lesson number) and the eLearning. That is the ladder the
-vault describes, on the site that can sell it. The English site proved the
-template; on koreanischkurs.com it is a chassis component plus a data join,
-not a new site.
-
-Naming: not "Kurs". `/kurse/` on koreanischkurs.com is the paid live
-courses and the eLearning is the paid online course; the free pages are
-"Videolektionen" or "Der Lernweg" (the `/videos/` page is already titled
-"Der Lernweg auf YouTube").
-
-Size: about 157 summaries to write (from the YouTube descriptions, as here),
-one page template, the data join to worksheets and books. A project of its
-own: its own session in the koreanischkurs.com repo.
-
-Timing against the eLearning: the WordPress eLearning offer closes on 28
-December 2026 and the new platform takes members from about March to April
-2027. German lesson pages that end in "eLearning" should link to
-`/elearning/`, whose offer state that repo already manages.
+Gap found on the way: the German YouTube playlist "Koreanische Vokabeln und
+Ausdrücke" (about 70 videos) is not on `/videos/`; the expressions live as
+24 articles under Sprache → Vokabeln. Listing that playlist on `/videos/`
+(as a section, like Fortgeschrittene) is a small koreanischkurs.com task;
+merging articles is not needed for it.
 
 ## 6. hyunokjang.com fixes (small, A)
 

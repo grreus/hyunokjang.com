@@ -37,6 +37,47 @@ YouTube links the whole address.
 
 Tick the box when a video is done.
 
+## Piece 0: the channel itself (about 20 minutes, do it first)
+
+These reach every viewer, not one video at a time.
+
+**1. Upload defaults** (Studio → Settings → Upload defaults → Basic info →
+Description). Every new upload starts with this; edit the lesson link per
+video when it has its own page.
+
+```text
+My free Korean course, every lesson in order with a summary and worksheets: https://hyunokjang.com/course/
+```
+
+The 111 English Shorts scheduled up to May 2027 were uploaded already, so
+upload defaults do not reach them. Open two or three scheduled ones in
+Studio: if their descriptions lack the line, add it as you go, or tell the
+chat and it writes a per-Short sheet.
+
+**2. Channel description** (Studio → Customization → Basic info →
+Description). Put this at the top, keep what follows if you like it:
+
+```text
+I am Hyunok Jang, a Korean teacher with more than twenty years of experience. Here I teach Korean in English, step by step, starting with Hangul, the Korean alphabet.
+
+Every lesson also has its own free page on my website, in order, with a summary and worksheets to print: https://hyunokjang.com/course/
+```
+
+**3. Playlist descriptions** (Studio → Content → Playlists → the pencil on
+each). One line at the top of each:
+
+| Playlist | First line |
+|---|---|
+| Learn the Korean Alphabet (8 steps) | `Each lesson with a summary, audio and a writing worksheet: https://hyunokjang.com/course/#hangul` |
+| Hangeul Pronunciation Drills | `The alphabet lessons these drills belong to, with audio and worksheets: https://hyunokjang.com/course/#hangul` |
+| Korean for Beginners | `All 30 lessons in order, with summaries and worksheets: https://hyunokjang.com/course/#beginners` |
+| Irregular Verbs and Adjectives | `Each lesson with a summary and worksheets: https://hyunokjang.com/course/#irregular` |
+| Advanced Korean Pronunciation | `Each rule with a short summary: https://hyunokjang.com/course/#pronunciation` |
+
+**4. Shorts related video.** In piece 8, set each Short's related video
+(Studio → the Short → Related video) to the full lesson its entry links. A
+related video is clickable in Shorts; a text link is not.
+
 ## Piece 1: videos 1 to 10
 
 ### 1. The 10 Basic Korean Vowels: Your First Step in Hangeul | The Korean Alphabet Lesson 1
