@@ -99,6 +99,10 @@ in `Documents\hyunokjang.com export\` on this PC, not in the repo.
 - [ ] G: 14 days after sending, step C: delete the contacts that are only on
   the temporary list, the list, both CSV files on this PC, and the old
   WordPress backup (SQL export, site zip, any xCloud backup of the site).
+- [ ] A, once G reports step C done: cut the privacy paragraph "The former
+  Classroom" down to what is still true. The list, the CSVs and the backup
+  are gone, so their sentences go; the CLASSROOM mark stays, so its sentence
+  stays, with one line saying the Classroom closed in December 2026.
 - [x] G decides: does "the old Classroom data" include the WordPress backup
   (section 3)? Yes (7 December 2026): deleted on day 14 with the list, steps
   14a and 14b of the click list; the privacy sentence says so.
