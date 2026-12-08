@@ -5,6 +5,14 @@ Audit of 7 December 2026: hyunokjang.com live, this repo, koreanischkurs.com
 (eLearning platform, books, email doctrine, YouTube). Who: G = Gerhard,
 H = Hyunok, A = agent.
 
+**State on 8 December 2026:** everything for A here is done and live:
+sections 3 (all 82 YouTube uploads link their lessons), 4, 6, the k-jang.com
+card, and the German gap of section 5 (`/videos/` lists "Vokabeln und
+Ausdrücke", and Fortgeschrittene with all 30 public lessons). The 27 lesson
+addresses with Hangul were renamed to Latin letters, with 301s. What is left
+belongs to G and H and is tracked in Linear KOR-109 and
+`open-after-launch.md`.
+
 ## 1. The funnel as it stands
 
 YouTube @hyunokjang (82 uploads, about 2,000 subscribers) → hyunokjang.com
