@@ -210,7 +210,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/pronouncing-f-and-v-sound
 - Watch: https://www.youtube.com/watch?v=gmch846ggGA
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/when-batchim-%E3%85%87-%E3%85%81-%E3%85%82-%E3%84%B1-meet-consonant-%E3%84%B9/
+Summary for this lesson: https://hyunokjang.com/lesson/when-batchim-ieung-mieum-bieup-giyeok-meet-consonant-rieul/
 ```
 
 ### 13. Understanding Korean Politeness Levels: 존댓말 and 반말 | Korean for Beginners Lesson 2
@@ -253,7 +253,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-003-
 - Watch: https://www.youtube.com/watch?v=XqSgkwXUv-4
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/understanding-the-korean-consonant-%E3%84%B9/
+Summary for this lesson: https://hyunokjang.com/lesson/understanding-the-korean-consonant-rieul/
 ```
 
 ### 17. When Batchim ㄱ, ㄷ, ㅂ Meet Consonants ㄱ, ㄷ, ㅂ, ㅅ ,ㅈ | Pronunciation Exception Rules for Hangul
@@ -263,7 +263,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/understanding-the-korean-
 - Watch: https://www.youtube.com/watch?v=C1qXXCexNpM
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/when-batchim-%E3%84%B1-%E3%84%B7-%E3%85%82-meet-consonants-%E3%84%B1-%E3%84%B7-%E3%85%82-%E3%85%85-%E3%85%88/
+Summary for this lesson: https://hyunokjang.com/lesson/when-batchim-giyeok-digeut-bieup-meet-consonants-giyeok-digeut-bieup-siot-jieut/
 ```
 
 ### 18. When Batchim ㄱ, ㄷ, ㅂ Meet Consonants ㄴ, ㅁ | Pronunciation Exception Rules for Hangul
@@ -273,7 +273,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/when-batchim-%E3%84%B1-%E
 - Watch: https://www.youtube.com/watch?v=mls8dMVZDNQ
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/when-batchim-%E3%84%B1-%E3%84%B7-%E3%85%82-meet-consonants-%E3%84%B4-%E3%85%81/
+Summary for this lesson: https://hyunokjang.com/lesson/when-batchim-giyeok-digeut-bieup-meet-consonants-nieun-mieum/
 ```
 
 ### 19. How to Say THANK YOU, SORRY, and EXCUSE ME in Korean | Korean for Beginners Lesson 4
@@ -307,7 +307,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-01
 - Watch: https://www.youtube.com/watch?v=AItj-GCax10
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/how-to-pronounce-the-korean-consonant-%E3%85%8E/
+Summary for this lesson: https://hyunokjang.com/lesson/how-to-pronounce-the-korean-consonant-hieut/
 ```
 
 ### 22. Pronouncing the Korean Consonant ㅅ | Pronunciation Exception Rules for Hangul
@@ -317,7 +317,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/how-to-pronounce-the-kore
 - Watch: https://www.youtube.com/watch?v=EBTcggKtrW8
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/pronouncing-the-korean-consonant-%E3%85%85/
+Summary for this lesson: https://hyunokjang.com/lesson/pronouncing-the-korean-consonant-siot/
 ```
 
 ### 23. Crash Course in Korean Verbs: Present Tense Conjugation and Usage | Korean for Beginners Lesson 12
@@ -371,7 +371,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beg
 - Watch: https://www.youtube.com/watch?v=S4PGywMb8uY
 
 ```text
-Worksheet and summary for this lesson: https://hyunokjang.com/lesson/the-topic-particle-%EC%9D%80-%EB%8A%94/
+Worksheet and summary for this lesson: https://hyunokjang.com/lesson/the-topic-particle-eun-neun/
 Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-007-fill-in-the-blank.pdf
 ```
 
@@ -382,7 +382,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-00
 - Watch: https://www.youtube.com/watch?v=65Vx-4RjpDM
 
 ```text
-Worksheets and summary for this lesson: https://hyunokjang.com/lesson/irregular-korean-verbs-and-adjectives-with-batchim-%E3%84%B9/
+Worksheets and summary for this lesson: https://hyunokjang.com/lesson/irregular-korean-verbs-and-adjectives-with-batchim-rieul/
 Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-005-conjugation-table.pdf
 Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-005-fill-in-the-blank-dialogue.pdf
 ```
@@ -394,7 +394,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irr
 - Watch: https://www.youtube.com/watch?v=pKbUhWvopgE
 
 ```text
-Worksheet and summary for this lesson: https://hyunokjang.com/lesson/negating-verbs-and-adjectives-with-%EC%A7%80-%EC%95%8A%EB%8B%A4/
+Worksheet and summary for this lesson: https://hyunokjang.com/lesson/negating-verbs-and-adjectives-with-ji-anta/
 Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-021-fill-in-the-blank-dialogue.pdf
 ```
 
@@ -405,7 +405,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beg
 - Watch: https://www.youtube.com/watch?v=wDzxHfLff7o
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/when-%E3%84%B7-or-%E3%85%8C-meet-%E3%85%A3-and-become-%E3%85%88-or-%E3%85%8A/
+Summary for this lesson: https://hyunokjang.com/lesson/when-digeut-or-tieut-meet-i-and-become-jieut-or-chieut/
 ```
 
 ## Piece 4: videos 31 to 40
@@ -428,7 +428,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-008-w
 - Watch: https://www.youtube.com/watch?v=JRTTUySJ4Vg
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/master-the-korean-consonants-%E3%84%B1%E3%84%B7%E3%85%82%E3%85%88/
+Summary for this lesson: https://hyunokjang.com/lesson/master-the-korean-consonants-giyeok-digeut-bieup-jieut/
 ```
 
 ### 33. How to Say NOT TO BE in Korean Using 아니에요 | Korean for Beginners Lesson 8
@@ -460,7 +460,7 @@ Answering questions (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-0
 - Watch: https://www.youtube.com/watch?v=qObWPorDAww
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/when-the-consonants-%E3%84%B1-and-%E3%84%B9-are-together-as-batchim-%E3%84%BA/
+Summary for this lesson: https://hyunokjang.com/lesson/when-the-consonants-giyeok-and-rieul-are-together-as-batchim-rieul-giyeok/
 ```
 
 ### 36. Location Prepositions: Describing Positions with Positional Nouns | Korean for Beginners Lesson 18
@@ -492,7 +492,7 @@ Answering questions (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-0
 - Watch: https://www.youtube.com/watch?v=Sa3kCSqYW7s
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/understanding-the-double-vowel-%EC%9D%98/
+Summary for this lesson: https://hyunokjang.com/lesson/understanding-the-double-vowel-ui/
 ```
 
 ### 39. Where Things or People Are: Learn the Location Particle 에 with 있다 and 없다 | Korean for Beginners 17
@@ -513,7 +513,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-01
 - Watch: https://www.youtube.com/watch?v=N22_0tE9eIY
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/compound-words-with-batchim-meeting-%E3%85%A3-%E3%85%91-%E3%85%95-%E3%85%9B-%E3%85%A0/
+Summary for this lesson: https://hyunokjang.com/lesson/compound-words-with-batchim-meeting-i-ya-yeo-yo-yu/
 ```
 
 ## Piece 5: videos 41 to 50
@@ -536,7 +536,7 @@ Sentence practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-026
 - Watch: https://www.youtube.com/watch?v=4fBDlM7oMT0
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/when-%E3%84%B4-comes-before-or-after-%E3%84%B9/
+Summary for this lesson: https://hyunokjang.com/lesson/when-nieun-comes-before-or-after-rieul/
 ```
 
 ### 43. Exercise on Pronouncing the Final Consonant Batchim 받침 | Hangul Pronunciation Practice for Lesson 7
@@ -568,7 +568,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-028-
 - Watch: https://www.youtube.com/watch?v=0lQXVm8PZmc
 
 ```text
-Worksheet and summary for this lesson: https://hyunokjang.com/lesson/the-object-particle-%EC%9D%84-%EB%A5%BC/
+Worksheet and summary for this lesson: https://hyunokjang.com/lesson/the-object-particle-eul-reul/
 Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-013-fill-in-the-blank.pdf
 ```
 
@@ -579,7 +579,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-01
 - Watch: https://www.youtube.com/watch?v=xgoUxycZ5fE
 
 ```text
-Summary for this lesson: https://hyunokjang.com/lesson/joining-%EC%9D%B4%EC%97%90%EC%9A%94-%EC%98%88%EC%9A%94-sentences-with-and-or-but/
+Summary for this lesson: https://hyunokjang.com/lesson/joining-ieyo-yeyo-sentences-with-and-or-but/
 ```
 
 ### 47. Korean WH-Questions for Beginners: Ask about Name, Country, and Job | Korean for Beginners Lesson 11
@@ -600,7 +600,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beg
 - Watch: https://www.youtube.com/watch?v=rDBvqlPPpJE
 
 ```text
-Worksheets and summary for this lesson: https://hyunokjang.com/lesson/irregular-korean-verbs-and-adjectives-with-%E3%85%A1/
+Worksheets and summary for this lesson: https://hyunokjang.com/lesson/irregular-korean-verbs-and-adjectives-with-eu/
 Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-001-conjugation-table.pdf
 Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-001-fill-in-the-blank-dialogue.pdf
 ```
@@ -647,7 +647,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beg
 - Watch: https://www.youtube.com/watch?v=I6XEn2JUhV0
 
 ```text
-Worksheet and summary for this lesson: https://hyunokjang.com/lesson/the-location-particle-%EC%97%90%EC%84%9C/
+Worksheet and summary for this lesson: https://hyunokjang.com/lesson/the-location-particle-eseo/
 Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-015-fill-in-the-blank.pdf
 ```
 
@@ -658,7 +658,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-01
 - Watch: https://www.youtube.com/watch?v=LYI6eY12moE
 
 ```text
-Worksheet and summary for this lesson: https://hyunokjang.com/lesson/irregular-verbs-and-adjectives-where-the-%EB%9F%AC-rule-applies/
+Worksheet and summary for this lesson: https://hyunokjang.com/lesson/irregular-verbs-and-adjectives-where-the-reo-rule-applies/
 Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-009-conjugation-table.pdf
 ```
 
@@ -680,7 +680,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-01
 - Watch: https://www.youtube.com/watch?v=ffd1NdhTL8k
 
 ```text
-Worksheets and summary for this lesson: https://hyunokjang.com/lesson/comparing-with-the-topic-particle-%EC%9D%80-%EB%8A%94/
+Worksheets and summary for this lesson: https://hyunokjang.com/lesson/comparing-with-the-topic-particle-eun-neun/
 Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-024-fill-in-the-blank-dialogue.pdf
 Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-024-fill-in-the-blank.pdf
 ```
@@ -692,7 +692,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-02
 - Watch: https://www.youtube.com/watch?v=CxzEzsZHwbQ
 
 ```text
-Worksheets and summary for this lesson: https://hyunokjang.com/lesson/korean-irregular-adjectives-with-batchim-%E3%85%8E/
+Worksheets and summary for this lesson: https://hyunokjang.com/lesson/korean-irregular-adjectives-with-batchim-hieut/
 Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-008-conjugation-table.pdf
 Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-008-fill-in-the-blank-dialogue.pdf
 ```
@@ -704,7 +704,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irr
 - Watch: https://www.youtube.com/watch?v=XFacr8taSMc
 
 ```text
-Worksheets and summary for this lesson: https://hyunokjang.com/lesson/irregular-korean-verbs-and-adjectives-ending-in-%EB%A5%B4/
+Worksheets and summary for this lesson: https://hyunokjang.com/lesson/irregular-korean-verbs-and-adjectives-ending-in-reu/
 Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-004-conjugation-table.pdf
 Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-004-fill-in-the-blank-dialogue.pdf
 ```
@@ -764,7 +764,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-006-w
 - Watch: https://www.youtube.com/watch?v=FPDAf1hremk
 
 ```text
-Worksheets and summary for this lesson: https://hyunokjang.com/lesson/learn-korean-irregular-verbs-and-adjectives-with-batchim-%E3%85%82/
+Worksheets and summary for this lesson: https://hyunokjang.com/lesson/learn-korean-irregular-verbs-and-adjectives-with-batchim-bieup/
 Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-002-conjugation-table.pdf
 Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-002-fill-in-the-blank-dialogue.pdf
 ```
@@ -776,7 +776,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irr
 - Watch: https://www.youtube.com/watch?v=AxBPv14ogB0
 
 ```text
-Worksheet and summary for this lesson: https://hyunokjang.com/lesson/conjugating-verbs-and-adjectives-ending-in-%ED%95%98%EB%8B%A4/
+Worksheet and summary for this lesson: https://hyunokjang.com/lesson/conjugating-verbs-and-adjectives-ending-in-hada/
 Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-006-conjugation-table.pdf
 ```
 
@@ -787,7 +787,7 @@ Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-00
 - Watch: https://www.youtube.com/watch?v=Dn9GeTrYh9Y
 
 ```text
-Worksheets and summary for this lesson: https://hyunokjang.com/lesson/understanding-irregular-verbs-and-adjectives-with-batchim-%E3%84%B7/
+Worksheets and summary for this lesson: https://hyunokjang.com/lesson/understanding-irregular-verbs-and-adjectives-with-batchim-digeut/
 Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-003-conjugation-table.pdf
 Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-003-fill-in-the-blank-dialogue.pdf
 ```
@@ -799,7 +799,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irr
 - Watch: https://www.youtube.com/watch?v=u0IbI8leywQ
 
 ```text
-Worksheets and summary for this lesson: https://hyunokjang.com/lesson/irregular-korean-verbs-and-adjectives-with-batchim-%E3%85%85/
+Worksheets and summary for this lesson: https://hyunokjang.com/lesson/irregular-korean-verbs-and-adjectives-with-batchim-siot/
 Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-007-conjugation-table.pdf
 Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-007-fill-in-the-blank-dialogue.pdf
 ```

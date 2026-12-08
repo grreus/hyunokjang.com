@@ -7,7 +7,9 @@
  *    with these rules and fails if one lands nowhere.
  *
  * Lessons keep their address (/lesson/{slug}/ is built), so they need no
- * rule. Each video page (/media/{slug}/) goes to the lesson with the same
+ * rule, except the 27 whose slug had Hangul: renamed to Latin letters on
+ * 8 December 2026 (src/data/renamed-lessons.json), each old lesson and
+ * video address goes straight to the new lesson. Each video page (/media/{slug}/) goes to the lesson with the same
  * slug; a drill video (/media/{slug}-drill/) goes to the lesson it belongs to.
  * The Classroom's course pages go to their part of /course/; the login,
  * community and portal pages go to /course/, where the lessons now are.
@@ -17,6 +19,18 @@
  * Every rule is a 301: the old address is gone for good. The /media/ rule
  * reads $request_uri so the percent-encoded Hangul in the slug is passed on
  * exactly as the browser sent it. */
+
+import RENAMED_FILE from '../src/data/renamed-lessons.json' with { type: 'json' };
+
+/** Old Hangul slug to new Latin slug. */
+export const RENAMED = Object.entries(RENAMED_FILE.renamed);
+
+/** The old addresses of a renamed lesson, decoded: its lesson page, its
+ * video page and its drill video page. */
+export const RENAMED_RULES = RENAMED.flatMap(([from, to]) =>
+  [`/lesson/${from}/`, `/media/${from}/`, `/media/${from}-drill/`].map((old) => [old, `/lesson/${to}/`]));
+
+const decode = (path) => { try { return decodeURIComponent(path); } catch { return path; } };
 
 export const EXACT = [
   ['/media/', '/course/'],
@@ -49,6 +63,8 @@ export const CONTACT = 'https://koreanischkurs.com/en/contact/';
  * (percent-encoded). */
 export function resolve(path) {
   for (const [from, to] of EXACT) if (path === from) return { status: 301, to };
+  const decoded = decode(path.split('?')[0]).replace(/([^/])$/, '$1/');
+  for (const [from, to] of RENAMED_RULES) if (decoded === from) return { status: 301, to };
   const media = path.match(/^\/media\/(.*?)(-drill)?\/?$/);
   if (media) return { status: 301, to: `/lesson/${media[1]}/` };
   const section = path.match(/^\/([^/]+)(\/|$)/)?.[1];
@@ -65,6 +81,12 @@ export function nginxConf() {
     '',
   ];
   for (const [from, to] of EXACT) lines.push(`location = ${from} { return 301 ${to}; }`);
+  lines.push(
+    '',
+    '# Lessons whose slug had Hangul, renamed on 8 December 2026: the old lesson,',
+    '# video and drill addresses go to the new lesson. nginx matches the decoded path.',
+  );
+  for (const [from, to] of RENAMED_RULES) lines.push(`location = "${from}" { return 301 ${to}; }`);
   lines.push(
     '',
     '# A video page goes to its lesson; a drill video to the lesson it belongs to.',

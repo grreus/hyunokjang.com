@@ -40,6 +40,13 @@ const DASHES = /[–—]/;
 for (const file of pages) {
   const rel = relative(DIST, file);
   const html = readFileSync(file, 'utf8');
+  /* A redirect page of a renamed lesson (astro.config.mjs): no content of its
+   * own, so it only has to point at a lesson the build has. */
+  const refresh = html.match(/^<!doctype html><title>Redirecting to: (\/lesson\/[^<]+\/)<\/title>/);
+  if (refresh) {
+    if (!existsSync(join(DIST, refresh[1], 'index.html'))) problems.push(`${rel}: redirects to ${refresh[1]}, which the build does not have`);
+    continue;
+  }
   if (!html.includes('href="/imprint/"')) problems.push(`${rel}: no link to /imprint/`);
   if (!html.includes('href="/privacy/"')) problems.push(`${rel}: no link to /privacy/`);
   if (DASHES.test(html)) problems.push(`${rel}: contains an em-dash or en-dash`);

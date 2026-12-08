@@ -1,0 +1,32 @@
+{
+  "_note": "Lesson slugs with Hangul, renamed to Latin letters on 8 December 2026 (owner: no Korean in URLs). Old slug to new slug. Syllables in Revised Romanization; a single letter by its name (giyeok, nieun, digeut, rieul, mieum, bieup, siot, ieung, jieut, chieut, tieut, hieut) or, for a vowel, its sound. The old addresses answer with a 301 (scripts/old-addresses.mjs) and, until that nginx entry is pasted, with a redirect page from the build (astro.config.mjs).",
+  "renamed": {
+    "the-topic-particle-은-는": "the-topic-particle-eun-neun",
+    "the-object-particle-을-를": "the-object-particle-eul-reul",
+    "the-location-particle-에서": "the-location-particle-eseo",
+    "negating-verbs-and-adjectives-with-지-않다": "negating-verbs-and-adjectives-with-ji-anta",
+    "comparing-with-the-topic-particle-은-는": "comparing-with-the-topic-particle-eun-neun",
+    "joining-이에요-예요-sentences-with-and-or-but": "joining-ieyo-yeyo-sentences-with-and-or-but",
+    "when-batchim-ㅇ-ㅁ-ㅂ-ㄱ-meet-consonant-ㄹ": "when-batchim-ieung-mieum-bieup-giyeok-meet-consonant-rieul",
+    "when-the-consonants-ㄱ-and-ㄹ-are-together-as-batchim-ㄺ": "when-the-consonants-giyeok-and-rieul-are-together-as-batchim-rieul-giyeok",
+    "compound-words-with-batchim-meeting-ㅣ-ㅑ-ㅕ-ㅛ-ㅠ": "compound-words-with-batchim-meeting-i-ya-yeo-yo-yu",
+    "when-ㄴ-comes-before-or-after-ㄹ": "when-nieun-comes-before-or-after-rieul",
+    "understanding-the-double-vowel-의": "understanding-the-double-vowel-ui",
+    "when-ㄷ-or-ㅌ-meet-ㅣ-and-become-ㅈ-or-ㅊ": "when-digeut-or-tieut-meet-i-and-become-jieut-or-chieut",
+    "when-batchim-ㄱ-ㄷ-ㅂ-meet-consonants-ㄴ-ㅁ": "when-batchim-giyeok-digeut-bieup-meet-consonants-nieun-mieum",
+    "when-batchim-ㄱ-ㄷ-ㅂ-meet-consonants-ㄱ-ㄷ-ㅂ-ㅅ-ㅈ": "when-batchim-giyeok-digeut-bieup-meet-consonants-giyeok-digeut-bieup-siot-jieut",
+    "how-to-pronounce-the-korean-consonant-ㅎ": "how-to-pronounce-the-korean-consonant-hieut",
+    "pronouncing-the-korean-consonant-ㅅ": "pronouncing-the-korean-consonant-siot",
+    "understanding-the-korean-consonant-ㄹ": "understanding-the-korean-consonant-rieul",
+    "master-the-korean-consonants-ㄱㄷㅂㅈ": "master-the-korean-consonants-giyeok-digeut-bieup-jieut",
+    "irregular-verbs-and-adjectives-where-the-러-rule-applies": "irregular-verbs-and-adjectives-where-the-reo-rule-applies",
+    "korean-irregular-adjectives-with-batchim-ㅎ": "korean-irregular-adjectives-with-batchim-hieut",
+    "irregular-korean-verbs-and-adjectives-with-batchim-ㅅ": "irregular-korean-verbs-and-adjectives-with-batchim-siot",
+    "conjugating-verbs-and-adjectives-ending-in-하다": "conjugating-verbs-and-adjectives-ending-in-hada",
+    "irregular-korean-verbs-and-adjectives-with-batchim-ㄹ": "irregular-korean-verbs-and-adjectives-with-batchim-rieul",
+    "irregular-korean-verbs-and-adjectives-ending-in-르": "irregular-korean-verbs-and-adjectives-ending-in-reu",
+    "understanding-irregular-verbs-and-adjectives-with-batchim-ㄷ": "understanding-irregular-verbs-and-adjectives-with-batchim-digeut",
+    "learn-korean-irregular-verbs-and-adjectives-with-batchim-ㅂ": "learn-korean-irregular-verbs-and-adjectives-with-batchim-bieup",
+    "irregular-korean-verbs-and-adjectives-with-ㅡ": "irregular-korean-verbs-and-adjectives-with-eu"
+  }
+}

@@ -52,7 +52,11 @@ location = /index.html {
 ### `old-addresses`: every WordPress address keeps answering
 
 Paste the whole of `deploy/nginx/old-addresses.conf` as one entry. Lessons
-keep their address (`/lesson/{slug}/` is a built page), so they need no rule.
+keep their address (`/lesson/{slug}/` is a built page), so they need no rule,
+except the 27 renamed on 8 December 2026 because their slug had Hangul
+(`src/data/renamed-lessons.json`): their old lesson, video and drill
+addresses get one exact 301 each. Whenever the file changes, replace the
+whole entry in xCloud with it.
 Every other old address gets a 301: a video page to its lesson, the
 Classroom's course pages to their part of `/course/`, the login, community
 and portal pages to `/course/`, the old contact page to koreanischkurs.com.
