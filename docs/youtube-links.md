@@ -82,7 +82,7 @@ related video is clickable in Shorts; a text link is not.
 
 ### 1. The 10 Basic Korean Vowels: Your First Step in Hangeul | The Korean Alphabet Lesson 1
 
-- [x] 8 thousand views. Done 8 December 2026; pinned comment on hold (a viewer comment is pinned, Gerhard decides).
+- [x] 8 thousand views. Done 8 December 2026: description only. The viewer comment pinned there stays, no link comment (owner ruling).
 - Studio: https://studio.youtube.com/video/iYE3dXlmI4I/edit
 - Watch: https://www.youtube.com/watch?v=iYE3dXlmI4I
 
