@@ -41,6 +41,15 @@ Tick the box when a video is done.
 
 These reach every viewer, not one video at a time.
 
+- [x] Done 8 December 2026. Upload default and the five playlist lines as
+  written below. The channel description deviates, by G's decision: the
+  text below adds a first-person line about Hyunok that still needs her yes,
+  and the description is capped at 1,000 characters. Instead, the outdated
+  paragraph "In 2024 ... 3 new videos every week" was replaced by: "Every
+  lesson also has its own free page on my website, in order, with a summary
+  and worksheets to print: https://hyunokjang.com/course/". The rest is
+  unchanged.
+
 **1. Upload defaults** (Studio → Settings → Upload defaults → Basic info →
 Description). Every new upload starts with this; edit the lesson link per
 video when it has its own page.
