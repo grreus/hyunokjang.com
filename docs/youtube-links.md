@@ -563,7 +563,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-028-
 
 ### 45. Mastering the Object Particle in Korean: How to Use 을/를 | Korean for Beginners Lesson 13
 
-- [ ] 280 views.
+- [x] 280 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/0lQXVm8PZmc/edit
 - Watch: https://www.youtube.com/watch?v=0lQXVm8PZmc
 
@@ -574,7 +574,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-01
 
 ### 46. Using AND & BUT with 이다 Sentences: 이고/고 and 이지만/지만 | Korean for Beginners Lesson 27
 
-- [ ] 269 views.
+- [x] 269 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/xgoUxycZ5fE/edit
 - Watch: https://www.youtube.com/watch?v=xgoUxycZ5fE
 
@@ -584,7 +584,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/joining-ieyo-yeyo-sentenc
 
 ### 47. Korean WH-Questions for Beginners: Ask about Name, Country, and Job | Korean for Beginners Lesson 11
 
-- [ ] 266 views.
+- [x] 266 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/C844HhrZX5w/edit
 - Watch: https://www.youtube.com/watch?v=C844HhrZX5w
 
@@ -595,7 +595,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beg
 
 ### 48. Irregular Korean Verbs and Adjectives with ㅡ | Korean Irregular Verbs and Adjectives
 
-- [ ] 264 views.
+- [x] 264 views. Done 8 December 2026. Links the irregular-001 PDFs; swap both links when Hyunok re-uploads them under a new name.
 - Studio: https://studio.youtube.com/video/rDBvqlPPpJE/edit
 - Watch: https://www.youtube.com/watch?v=rDBvqlPPpJE
 
@@ -607,7 +607,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irr
 
 ### 49. How to Use 도 in Korean: Adding ALSO and TOO to Korean Sentences | Korean for Beginners Lesson 23
 
-- [ ] 263 views.
+- [x] 263 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/RuDy6YPqSOU/edit
 - Watch: https://www.youtube.com/watch?v=RuDy6YPqSOU
 
@@ -618,7 +618,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-02
 
 ### 50. Exercise on Combining Consonants and Vowels | Hangul Pronunciation Practice for Lesson 3
 
-- [ ] 259 views. Pronunciation exercise.
+- [x] 259 views. Pronunciation exercise. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/COqtN6WfYTM/edit
 - Watch: https://www.youtube.com/watch?v=COqtN6WfYTM
 
@@ -631,7 +631,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-003-w
 
 ### 51. YOU'RE WELCOME and IT'S OKAY in Korean: Responding with 아닙니다 or 괜찮아요 | Korean for Beginners Lesson 9
 
-- [ ] 252 views.
+- [x] 252 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/jbKmMhCTD_8/edit
 - Watch: https://www.youtube.com/watch?v=jbKmMhCTD_8
 
@@ -642,7 +642,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beg
 
 ### 52. The Korean Location Particle 에서: Marking Locations of Actions | Korean for Beginners Lesson 15
 
-- [ ] 241 views.
+- [x] 241 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/I6XEn2JUhV0/edit
 - Watch: https://www.youtube.com/watch?v=I6XEn2JUhV0
 
@@ -653,7 +653,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-01
 
 ### 53. Irregular Verbs and Adjectives where the 러 Rule Applies | Korean Irregular Verbs and Adjectives
 
-- [ ] 228 views.
+- [x] 228 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/LYI6eY12moE/edit
 - Watch: https://www.youtube.com/watch?v=LYI6eY12moE
 
@@ -664,7 +664,7 @@ Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-00
 
 ### 54. Learn how to Say HAVE and DON'T HAVE in Korean: Using 있다 and 없다 | Korean for Beginners Lesson 16
 
-- [ ] 219 views.
+- [x] 219 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/7x8lGJT82-Y/edit
 - Watch: https://www.youtube.com/watch?v=7x8lGJT82-Y
 
