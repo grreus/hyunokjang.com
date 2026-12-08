@@ -77,8 +77,10 @@ alphabet.
 Your account, your progress tracking and the community closed with the old
 login. I am sorry if you were in the middle of something.
 
-The English eLearning opens early next year. You signed up for a free
-learning platform, so it is free for you, for good.
+The English eLearning opens early next year. As a thank you for learning
+with me in the Classroom, you get it free, for good, and you get in before
+everyone else. You would be among the first to learn with it in English, and
+what you tell me helps me make it right.
 
 To claim it, sign up for my lesson path on the course page within the next
 two weeks. You get my lessons by email, step by step, and I mark you as a
