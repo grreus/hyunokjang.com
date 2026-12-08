@@ -144,24 +144,21 @@ separated by semicolons, in
 
 **B. After 14 days: the mark, then the deletion**
 
-9. **The mark.** Brevo → Contacts → the list `Koreanischkurs EN` → export it
-   as CSV, and tell the chat where the file is. The agent matches it against
-   the import file and makes a small CSV of the former members who signed up
-   (`EMAIL`, `CLASSROOM` = yes).
-10. Brevo → Contacts → Settings → Contact attributes → create `CLASSROOM`,
-    type **Boolean**, if it does not exist yet. Then **Import contacts** →
-    that small CSV, into the list `Koreanischkurs EN`, with "update existing
-    contacts" on. Those people get the free English eLearning. Then delete
-    the exported list CSV.
-11. On this PC: delete `hyunokjang-members-2026-12-04.csv`,
-    `hyunokjang-classroom-notice-import.csv` and
-    `classroom-notice-bcc-batches.txt` in `Documents\hyunokjang.com export\`.
-12. The old WordPress backup, same day: delete the SQL export
-    `hyunokjang.com_s_35.6_20261204144321.sql` and `Site folder.zip`
-    wherever they are now (Downloads, the website backups folder, and any
-    second copy on another drive or in Drive). Then empty the recycle bin.
-13. xCloud: if backups of the deleted hyunokjang.com site are still listed
-    (a full backup of 20 November 2026 went to R2), delete them too. They
-    hold the same accounts.
-14. Tell the chat the date. The agent ticks it in `open-after-launch.md`
-    and shortens the privacy paragraph.
+State on 8 December 2026: Gerhard deleted the member export, the import
+file, the batch file, the SQL export and the site zip the same evening. The
+only copy of the addresses left is the sent email in eM Client (its Bcc
+line), which is what the mark on day 14 is made from.
+
+9. **The mark.** Brevo: export the list `Koreanischkurs EN` as CSV. In eM
+   Client, open the sent Classroom email, copy its Bcc line into a text
+   file. Tell the chat where both files are. The agent matches them and
+   makes a small CSV (`EMAIL`, `CLASSROOM` = yes).
+10. Brevo: Contacts, Settings, Contact attributes: create `CLASSROOM`, type
+    **Boolean**. Then **Import contacts**: that small CSV, into the list
+    `Koreanischkurs EN`, with "update existing contacts" on.
+11. Delete: the sent email in eM Client (and from its trash), the two
+    files of step 9 and the small CSV. Empty the recycle bin.
+12. xCloud and Cloudflare R2: if a backup of the old hyunokjang.com site is
+    still listed (a full backup of 20 November 2026 went to R2), delete it.
+13. Tell the chat. The agent cuts the privacy paragraph to one line and
+    ticks it in `open-after-launch.md`.
