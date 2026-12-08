@@ -88,16 +88,17 @@ in `Documents\hyunokjang.com export\` on this PC, not in the repo.
 
 - [x] A: email text, privacy wording, click list and import file (7 December
   2026).
-- [ ] H: reads the email (it speaks for her).
+- [x] H: reads the email (it speaks for her). Sent 8 December 2026 in the
+  wording Gerhard finalised with her.
 - [x] G approves, A: the privacy sentence "We delete that list of addresses
   as soon as the email is sent" becomes the two-week wording (pushed as
   10894ee, 7 December 2026).
 - [x] A, on G's yes (pushed as a80d64b, 7 December 2026): push the backup sentence ("kept offline until two weeks
   after that one email, then deleted together with the list"). Before the
   send. The send itself comes "a little later" (7 December 2026).
-- [ ] G: step A of the click list: send from eM Client, BCC in three
-  batches (owner ruling 8 December 2026: not through Brevo). Note the send
-  date.
+- [x] G: step A of the click list: sent from eM Client by BCC on
+  8 December 2026 (owner ruling the same day: not through Brevo). Two
+  signups the same hour. **Day 14 is 22 December 2026.**
 - [ ] G: 14 days after sending, step B: the CLASSROOM mark (export of
   `Koreanischkurs EN`, the agent matches), then delete the CSV files and the
   batch file on this PC, and the old

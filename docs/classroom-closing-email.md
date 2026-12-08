@@ -13,7 +13,10 @@ in the meantime stays on our lists only through their own double opt-in.
 (the SQL export and the site zip) is deleted on the same day 14, as part of
 the same task, because it holds the same accounts.
 
-When: "a little later", not now (7 December 2026). No send date yet.
+**Sent 8 December 2026** from eM Client, one BCC email to all 62. Day 14,
+the mark and the deletion, is **22 December 2026**. The text sent is the
+owner's final edit of the one below (subject "The Classroom has closed. What
+changes.").
 
 **Owner ruling, 7 December 2026, later the same day:** the former members get
 the English eLearning free for life when it opens (early 2027, no month named
@@ -107,7 +110,7 @@ goes out: it speaks for her.
 
 ## Before sending
 
-- [ ] Hyunok has read the email (her yes).
+- [x] Hyunok has read the email (her yes).
 - [x] The privacy page paragraph "The former Classroom" is cut to the one
   email, the two weeks and the mark (owner, 8 December 2026).
 - [x] The backup sentence on the privacy page says the backup goes on the
