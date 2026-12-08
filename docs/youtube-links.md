@@ -455,7 +455,7 @@ Answering questions (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-0
 
 ### 35. When the Consonants ㄱ and ㄹ Are Together as Batchim ㄺ | Pronunciation Exception Rules for Hangul
 
-- [ ] 329 views.
+- [x] 329 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/qObWPorDAww/edit
 - Watch: https://www.youtube.com/watch?v=qObWPorDAww
 
@@ -465,7 +465,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/when-the-consonants-giyeo
 
 ### 36. Location Prepositions: Describing Positions with Positional Nouns | Korean for Beginners Lesson 18
 
-- [ ] 326 views.
+- [x] 326 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/1I8dQJdQq34/edit
 - Watch: https://www.youtube.com/watch?v=1I8dQJdQq34
 
@@ -476,7 +476,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-01
 
 ### 37. How to Count People, Animals, and Age in Korean | Korean Counters Lesson 30
 
-- [ ] 325 views.
+- [x] 325 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/vcCgBB2Llp4/edit
 - Watch: https://www.youtube.com/watch?v=vcCgBB2Llp4
 
@@ -487,7 +487,7 @@ Answering questions (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-0
 
 ### 38. Understanding the Double Vowel 의 | Pronunciation Exception Rules for Hangul
 
-- [ ] 324 views.
+- [x] 324 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/Sa3kCSqYW7s/edit
 - Watch: https://www.youtube.com/watch?v=Sa3kCSqYW7s
 
@@ -497,7 +497,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/understanding-the-double-
 
 ### 39. Where Things or People Are: Learn the Location Particle 에 with 있다 and 없다 | Korean for Beginners 17
 
-- [ ] 323 views.
+- [x] 323 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/PNgg33qavkY/edit
 - Watch: https://www.youtube.com/watch?v=PNgg33qavkY
 
@@ -508,7 +508,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-01
 
 ### 40. Compound Words with Batchim Meeting ㅣ, ㅑ, ㅕ, ㅛ, ㅠ | Pronunciation Exception Rules for Hangul
 
-- [ ] 322 views.
+- [x] 322 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/N22_0tE9eIY/edit
 - Watch: https://www.youtube.com/watch?v=N22_0tE9eIY
 
@@ -520,7 +520,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/compound-words-with-batch
 
 ### 41. Connecting Sentences with BUT in Korean: 하지만 vs -지만 | Korean for Beginners Lesson 26
 
-- [ ] 320 views.
+- [x] 320 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/Aait4v0aL_M/edit
 - Watch: https://www.youtube.com/watch?v=Aait4v0aL_M
 
@@ -531,7 +531,7 @@ Sentence practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-026
 
 ### 42. When ㄴ Comes Before or After ㄹ | Pronunciation Exception Rules for Hangul
 
-- [ ] 304 views.
+- [x] 304 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/4fBDlM7oMT0/edit
 - Watch: https://www.youtube.com/watch?v=4fBDlM7oMT0
 
@@ -541,7 +541,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/when-nieun-comes-before-o
 
 ### 43. Exercise on Pronouncing the Final Consonant Batchim 받침 | Hangul Pronunciation Practice for Lesson 7
 
-- [ ] 303 views. Pronunciation exercise.
+- [x] 303 views. Pronunciation exercise. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/H_G6jdQqZ78/edit
 - Watch: https://www.youtube.com/watch?v=H_G6jdQqZ78
 
@@ -552,7 +552,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-007-w
 
 ### 44. Native Korean Numbers: How to Count from 1 to 99 in Korean | Korean for Beginners Lesson 28
 
-- [ ] 291 views.
+- [x] 291 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/2TVnuSoIFpc/edit
 - Watch: https://www.youtube.com/watch?v=2TVnuSoIFpc
 
