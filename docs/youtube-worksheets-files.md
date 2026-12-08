@@ -1,0 +1,52 @@
+# YouTube Files section: the worksheets still to attach (KOR-134)
+
+Made 8 December 2026 from the pilot's plan, without the 14 already done. For each row: open the Studio link, **Files**, **Add files from Google Drive**, folder "Koreanisch Arbeitsblätter-Englisch", search the file name, double-click it, save. Search the full English name: the German copies share the number. Held back until Hyunok fixes them: irregular-001, irregular-005, beginner-053.
+
+- [ ] 2. https://studio.youtube.com/video/39vd92y07uE/edit : `beginner-001-writing-practice`
+- [ ] 23. https://studio.youtube.com/video/NIDBruD47sQ/edit : `beginner-012-conjugation-table`
+- [ ] 24. https://studio.youtube.com/video/1WyYbX-lEzM/edit : `beginner-014-fill-in-the-blank-dialogue`
+- [ ] 26. https://studio.youtube.com/video/gqOx_graH6I/edit : `beginner-006-fill-in-the-blank-dialogue`
+- [ ] 27. https://studio.youtube.com/video/S4PGywMb8uY/edit : `beginner-007-fill-in-the-blank`
+- [ ] 29. https://studio.youtube.com/video/pKbUhWvopgE/edit : `beginner-021-fill-in-the-blank-dialogue`
+- [ ] 31. https://studio.youtube.com/video/jDDFrmhKZU4/edit : `hangeul-008-writing-practice`
+- [ ] 33. https://studio.youtube.com/video/4f9gvNmfOCE/edit : `beginner-008-fill-in-the-blank-dialogue`
+- [ ] 34. https://studio.youtube.com/video/-YIGAADyVLU/edit : `beginner-021-answering-questions`
+- [ ] 36. https://studio.youtube.com/video/1I8dQJdQq34/edit : `beginner-018-fill-in-the-blank`
+- [ ] 37. https://studio.youtube.com/video/vcCgBB2Llp4/edit : `beginner-030-answering-questions`
+- [ ] 39. https://studio.youtube.com/video/PNgg33qavkY/edit : `beginner-017-fill-in-the-blank`
+- [ ] 41. https://studio.youtube.com/video/Aait4v0aL_M/edit : `beginner-026-sentence-practice`
+- [ ] 43. https://studio.youtube.com/video/H_G6jdQqZ78/edit : `hangeul-007-writing-practice`
+- [ ] 44. https://studio.youtube.com/video/2TVnuSoIFpc/edit : `beginner-028-writing-practice`
+- [ ] 45. https://studio.youtube.com/video/0lQXVm8PZmc/edit : `beginner-013-fill-in-the-blank`
+- [ ] 47. https://studio.youtube.com/video/C844HhrZX5w/edit : `beginner-011-fill-in-the-blank-dialogue`
+- [ ] 49. https://studio.youtube.com/video/RuDy6YPqSOU/edit : `beginner-023-fill-in-the-blank`
+- [ ] 50. https://studio.youtube.com/video/COqtN6WfYTM/edit : `hangeul-003-writing-practice`
+- [ ] 51. https://studio.youtube.com/video/jbKmMhCTD_8/edit : `beginner-009-fill-in-the-blank-dialogue`
+- [ ] 52. https://studio.youtube.com/video/I6XEn2JUhV0/edit : `beginner-015-fill-in-the-blank`
+- [ ] 53. https://studio.youtube.com/video/LYI6eY12moE/edit : `irregular-009-conjugation-table`
+- [ ] 54. https://studio.youtube.com/video/7x8lGJT82-Y/edit : `beginner-016-fill-in-the-blank`
+- [ ] 55. https://studio.youtube.com/video/ffd1NdhTL8k/edit : `beginner-024-fill-in-the-blank-dialogue`, `beginner-024-fill-in-the-blank`
+- [ ] 56. https://studio.youtube.com/video/CxzEzsZHwbQ/edit : `irregular-008-conjugation-table`, `irregular-008-fill-in-the-blank-dialogue`
+- [ ] 57. https://studio.youtube.com/video/XFacr8taSMc/edit : `irregular-004-conjugation-table`, `irregular-004-fill-in-the-blank-dialogue`
+- [ ] 58. https://studio.youtube.com/video/c_WXuAGRPqk/edit : `beginner-019-answering-questions`, `beginner-019-conjugation-table`
+- [ ] 60. https://studio.youtube.com/video/pbpc76ymAOk/edit : `hangeul-005-writing-practice`
+- [ ] 61. https://studio.youtube.com/video/5Tno7i8zB7o/edit : `hangeul-006-writing-practice`
+- [ ] 62. https://studio.youtube.com/video/FPDAf1hremk/edit : `irregular-002-conjugation-table`, `irregular-002-fill-in-the-blank-dialogue`
+- [ ] 63. https://studio.youtube.com/video/AxBPv14ogB0/edit : `irregular-006-conjugation-table`
+- [ ] 64. https://studio.youtube.com/video/Dn9GeTrYh9Y/edit : `irregular-003-conjugation-table`, `irregular-003-fill-in-the-blank-dialogue`
+- [ ] 65. https://studio.youtube.com/video/u0IbI8leywQ/edit : `irregular-007-conjugation-table`, `irregular-007-fill-in-the-blank-dialogue`
+- [ ] 66. https://studio.youtube.com/video/PuZ3B4q7tXA/edit : `beginner-001-writing-practice`
+- [ ] 67. https://studio.youtube.com/video/xMbA4AuHt4A/edit : `beginner-001-writing-practice`
+- [ ] 68. https://studio.youtube.com/video/nR-eCnJn8W0/edit : `hangeul-004-writing-practice`
+- [ ] 69. https://studio.youtube.com/video/dMMu43pvdLw/edit : `hangeul-003-writing-practice`
+- [ ] 70. https://studio.youtube.com/video/vU0pR0eyswk/edit : `hangeul-001-writing-practice`
+- [ ] 71. https://studio.youtube.com/video/qaVPK-zIe7o/edit : `hangeul-002-writing-practice`
+- [ ] 72. https://studio.youtube.com/video/YUgWXPgUPwc/edit : `hangeul-002-writing-practice`
+- [ ] 73. https://studio.youtube.com/video/63v5uumgFxY/edit : `hangeul-001-writing-practice`
+- [ ] 74. https://studio.youtube.com/video/gJirKSl64To/edit : `beginner-021-answering-questions`
+- [ ] 75. https://studio.youtube.com/video/AZA5cY2D6Ok/edit : `hangeul-003-writing-practice`
+- [ ] 76. https://studio.youtube.com/video/YD_cLEitpVY/edit : `beginner-004-writing-practice`
+- [ ] 77. https://studio.youtube.com/video/wT-PNQXGdhg/edit : `hangeul-002-writing-practice`
+- [ ] 79. https://studio.youtube.com/video/u2vAzmzG5L0/edit : `hangeul-002-writing-practice`
+- [ ] 80. https://studio.youtube.com/video/LZW69mvy5os/edit : `hangeul-004-writing-practice`
+- [ ] 82. https://studio.youtube.com/video/3JtczYHGJrY/edit : `hangeul-005-writing-practice`
