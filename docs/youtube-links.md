@@ -344,7 +344,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beg
 
 ### 25. Korean Counters 101: The Right Way to Count in Korean | Korean for Beginners Lesson 29
 
-- [ ] 446 views.
+- [x] 446 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/MN7pffuut1k/edit
 - Watch: https://www.youtube.com/watch?v=MN7pffuut1k
 
@@ -355,7 +355,7 @@ Answering questions (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-0
 
 ### 26. How to Use the -요 Form of TO BE (이에요/예요) in Korean: Asking Questions | Korean for Beginners Lesson 6
 
-- [ ] 440 views.
+- [x] 440 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/gqOx_graH6I/edit
 - Watch: https://www.youtube.com/watch?v=gqOx_graH6I
 
@@ -366,7 +366,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beg
 
 ### 27. The Topic Particle 은/는 in Korean Grammar: A Beginner's Guide | Korean for Beginners Lesson 7
 
-- [ ] 437 views.
+- [x] 437 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/S4PGywMb8uY/edit
 - Watch: https://www.youtube.com/watch?v=S4PGywMb8uY
 
@@ -377,7 +377,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-00
 
 ### 28. Irregular Korean Verbs and Adjectives with Batchim ㄹ | Korean Irregular Verbs and Adjectives
 
-- [ ] 419 views.
+- [x] 419 views. Done 8 December 2026. Links the irregular-005 PDFs; swap both links when Hyunok re-uploads them under a new name.
 - Studio: https://studio.youtube.com/video/65Vx-4RjpDM/edit
 - Watch: https://www.youtube.com/watch?v=65Vx-4RjpDM
 
@@ -389,7 +389,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irr
 
 ### 29. How to Use 지 않다: The Second Way to Negate in Korean Grammar | Korean for Beginners Lesson 21
 
-- [ ] 416 views.
+- [x] 416 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/pKbUhWvopgE/edit
 - Watch: https://www.youtube.com/watch?v=pKbUhWvopgE
 
@@ -400,7 +400,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beg
 
 ### 30. When ㄷ or ㅌ Meet ㅣ and Become ㅈ or ㅊ | Pronunciation Exception Rules for Hangul
 
-- [ ] 411 views.
+- [x] 411 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/wDzxHfLff7o/edit
 - Watch: https://www.youtube.com/watch?v=wDzxHfLff7o
 
@@ -412,7 +412,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/when-digeut-or-tieut-meet
 
 ### 31. Exercise on Pronouncing the Liaison Rule | Hangul Pronunciation Practice for Lesson 8
 
-- [ ] 404 views. Pronunciation exercise.
+- [x] 404 views. Pronunciation exercise. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/jDDFrmhKZU4/edit
 - Watch: https://www.youtube.com/watch?v=jDDFrmhKZU4
 
@@ -423,7 +423,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-008-w
 
 ### 32. Master the Korean Consonants ㄱㄷㅂㅈ | Pronunciation Exception Rules for The Korean Alphabet Hangul
 
-- [ ] 360 views.
+- [x] 360 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/JRTTUySJ4Vg/edit
 - Watch: https://www.youtube.com/watch?v=JRTTUySJ4Vg
 
@@ -433,7 +433,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/master-the-korean-consona
 
 ### 33. How to Say NOT TO BE in Korean Using 아니에요 | Korean for Beginners Lesson 8
 
-- [ ] 354 views.
+- [x] 354 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/4f9gvNmfOCE/edit
 - Watch: https://www.youtube.com/watch?v=4f9gvNmfOCE
 
@@ -444,7 +444,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/beg
 
 ### 34. Yes and No in Korean: The Surprising Difference to English | Korean for Beginners Lesson 22
 
-- [ ] 339 views.
+- [x] 339 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/-YIGAADyVLU/edit
 - Watch: https://www.youtube.com/watch?v=-YIGAADyVLU
 
