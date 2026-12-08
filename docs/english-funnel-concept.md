@@ -38,8 +38,8 @@ German product to English speakers.
 | What | Who | Time |
 |---|---|---|
 | H reads the notice email (`classroom-closing-email.md`) | H | 5 min |
-| Brevo steps A and B: temporary list, import, campaign, test, send | G | 30 min |
-| Day 14: step C, contacts only on the temporary list, the list, both CSVs, the WordPress backup copies, any xCloud backup of the site | G | 20 min |
+| Send from eM Client, BCC in three batches (ruling 8 December 2026) | G | 15 min |
+| Day 14: step B, the CLASSROOM mark, the CSVs and the batch file, the WordPress backup copies, any xCloud backup of the site | G | 20 min |
 
 Why not wait: the privacy page (live) now says the list and the backup are
 deleted two weeks after the one email. It names no date, so a delay breaks

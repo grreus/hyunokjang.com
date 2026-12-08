@@ -19,16 +19,21 @@ When: "a little later", not now (7 December 2026). No send date yet.
 the English eLearning free for life when it opens (early 2027, no month named
 in the email; the vault plan places the English layer after the member move,
 about March to April 2027). They claim it by signing up for the lesson path
-within the two weeks; on day 14, before the list is deleted, Brevo marks
-those contacts `CLASSROOM = yes`. The grant itself (grant kind `free_english`
+within the two weeks; on day 14, before the list is deleted, their Brevo
+contacts get `CLASSROOM = yes`. The grant itself (grant kind `free_english`
 in the eLearning plan) is made from that label when the English eLearning
 opens.
 
 The drafts of 4 December (a closing notice sent by BCC from the mailbox) are
 replaced by this file.
 
-Who does what: Gerhard imports, checks and sends in Brevo. The agent never
-sends.
+**Owner ruling, 8 December 2026:** the email goes out from Hyunok's own
+mailbox in eM Client, by BCC in small batches, not as a Brevo campaign. No
+import into Brevo, no consent question there, replies land in her inbox.
+The cost: no first name in the greeting. The privacy page says "from our own
+mailbox" (changed the same day).
+
+Who does what: Gerhard sends from eM Client. The agent never sends.
 
 ## The import file
 
@@ -44,12 +49,9 @@ Sender: Hyunok Jang, janghyunok@koreanischkurs.com. Reply-to the same.
 
 **Subject:** The Classroom has closed: what changes for you
 
-**Preview text:** Every lesson is still free and now open to everyone, and
-my English eLearning is coming for you.
-
 ---
 
-Hi {{ contact.FIRSTNAME }},
+Hi,
 
 You joined my Classroom on hyunokjang.com to learn Korean with me. Thank you
 for that. The Classroom has closed, and I want to tell you honestly what has
@@ -99,87 +101,58 @@ goes out: it speaks for her.
 ## Before sending
 
 - [ ] Hyunok has read the email (her yes).
-- [x] The privacy page paragraph "The former Classroom" names Brevo and the
-  two weeks (pushed as 10894ee, 7 December 2026).
-- [ ] The backup sentence on the privacy page says the backup goes on the
-  same day (committed 7 December 2026, push on Gerhard's yes).
+- [x] The privacy page paragraph "The former Classroom" says the one email
+  goes from our own mailbox with hidden addresses, and the two weeks
+  (8 December 2026; it said Brevo before).
+- [x] The backup sentence on the privacy page says the backup goes on the
+  same day (pushed as a80d64b, 7 December 2026).
 - [x] The signup form is live on `/course/` (7 December 2026, tested end to
   end by Gerhard).
 
-## The privacy page (`src/pages/privacy/index.astro`)
+## Click list for Gerhard (eM Client, Hyunok's mailbox)
 
-"The former Classroom" says, as of 7 December 2026: the one email goes
-through Brevo; the list is deleted, in Brevo and on our side, two weeks after
-sending; whoever signs up stays only through that signup (pushed as
-10894ee); and the backup of the old installation "is kept offline until two
-weeks after that one email, then deleted together with the list" (committed
-the same day, goes out with the next push).
+**A. The send**
 
-## Click list for Gerhard (Brevo, Koreanischkurs account)
+The addresses are split into three batches of about 20, one line each,
+separated by semicolons, in
+`Documents\hyunokjang.com export\classroom-notice-bcc-batches.txt` (made
+8 December 2026 from the import file; deleted with it on day 14).
 
-**A. The temporary list**
+1. eM Client, **New email**, from **janghyunok@koreanischkurs.com**.
+2. **To:** janghyunok@koreanischkurs.com itself (her own address, so the
+   email has a visible recipient).
+3. **BCC:** paste batch 1 (show the BCC field first if it is hidden).
+   **Never To or CC:** that would show every address to everyone.
+4. **Subject** and the text from above, as plain text. Links stay plain
+   links.
+5. Send a test to your own address first; check the text and the link to
+   `/course/`.
+6. Send batch 1. Then the same email with batch 2, then batch 3, a few
+   minutes apart.
+7. Bounces ("undeliverable") come back to her inbox; nothing to do about
+   them. Replies she answers as usual.
+8. Note the send date: day 14 is two weeks later.
 
-1. **Contacts → Lists → Create a list:** `Classroom notice 2026-12`. It is
-   only for this one email.
-2. **Contacts → Import contacts → Import a file:** the import file above.
-   Map `EMAIL` to the email and `FIRSTNAME` to `FIRSTNAME`. Choose the list
-   `Classroom notice 2026-12` and no other list.
-3. Brevo asks you to confirm something about the contacts before the import.
-   **Read it.** These people never agreed to marketing emails; this is a
-   one-off notice that a service they used has closed. If Brevo's wording
-   asks you to confirm that they agreed to receive your marketing emails,
-   stop there and tell the chat: then the fallback is sending from the
-   mailbox as BCC in small batches.
-4. After the import: the list shows 62 contacts (fewer if some addresses
-   were already blocked in Brevo; that is fine).
+**B. After 14 days: the mark, then the deletion**
 
-**B. The campaign**
-
-5. **Campaigns → Create campaign → Email**, name
-   `Classroom notice 2026-12`.
-6. **Recipients:** only the list `Classroom notice 2026-12`.
-7. **Sender:** Hyunok Jang, janghyunok@koreanischkurs.com.
-   **Subject** and **preview text** from above.
-8. **Design:** a plain text layout (no images needed). Paste the email. The
-   greeting uses the first name field, `{{ contact.FIRSTNAME }}` (insert it
-   with Brevo's personalization button so the spelling is right). The links
-   are plain links.
-9. **Tracking:** in the campaign's settings or advanced options, switch off
-   Google Analytics tracking, and switch off open tracking and click
-   tracking if Brevo offers it for this campaign. If it does not, send
-   anyway and tell the chat what you saw.
-10. **Send a test** to your own address first. Check the first name, the
-    link to `/course/`, the sender and that nothing reads "test".
-11. **Send** (now, not scheduled). Note the date: the deletion date is 14 days
-    later.
-
-**C. After 14 days: the mark, then the deletion**
-
-Careful: deleting a list in Brevo does not delete its contacts, and
-deleting a contact removes it from every list. Someone who signed up through
-the form in between is the same contact; they must stay.
-
-12a. **First the mark.** **Contacts → Settings → Contact attributes →
-    Create an attribute:** `CLASSROOM`, type **Boolean** (yes/no). Then
-    **Contacts:** filter "List `Classroom notice 2026-12`" **and** "in list
-    `Koreanischkurs EN`". Select all results → **Edit** → set `CLASSROOM`
-    to yes. These are the former members who signed up; they get the free
-    English eLearning. Tell the chat how many.
-12. **Contacts:** filter "List `Classroom notice 2026-12`" and "not in list
-    `Koreanischkurs EN`" (add "not in" for every other list of the account
-    too, so nobody who is on a German list is touched). Select all results
-    and **delete** those contacts.
-13. **Contacts → Lists:** delete the list `Classroom notice 2026-12`. The
-    people who signed up stay in `Koreanischkurs EN` through their own
-    double opt-in.
-14. On this PC: delete `hyunokjang-members-2026-12-04.csv` and
-    `hyunokjang-classroom-notice-import.csv` in
-    `Documents\hyunokjang.com export\`.
-14a. The old WordPress backup, same day: delete the SQL export
+9. **The mark.** Brevo → Contacts → the list `Koreanischkurs EN` → export it
+   as CSV, and tell the chat where the file is. The agent matches it against
+   the import file and makes a small CSV of the former members who signed up
+   (`EMAIL`, `CLASSROOM` = yes).
+10. Brevo → Contacts → Settings → Contact attributes → create `CLASSROOM`,
+    type **Boolean**, if it does not exist yet. Then **Import contacts** →
+    that small CSV, into the list `Koreanischkurs EN`, with "update existing
+    contacts" on. Those people get the free English eLearning. Then delete
+    the exported list CSV.
+11. On this PC: delete `hyunokjang-members-2026-12-04.csv`,
+    `hyunokjang-classroom-notice-import.csv` and
+    `classroom-notice-bcc-batches.txt` in `Documents\hyunokjang.com export\`.
+12. The old WordPress backup, same day: delete the SQL export
     `hyunokjang.com_s_35.6_20261204144321.sql` and `Site folder.zip`
     wherever they are now (Downloads, the website backups folder, and any
     second copy on another drive or in Drive). Then empty the recycle bin.
-14b. xCloud: if backups of the deleted hyunokjang.com site are still listed
+13. xCloud: if backups of the deleted hyunokjang.com site are still listed
     (a full backup of 20 November 2026 went to R2), delete them too. They
     hold the same accounts.
-15. Tell the chat the date. The agent ticks it in `open-after-launch.md`.
+14. Tell the chat the date. The agent ticks it in `open-after-launch.md`
+    and shortens the privacy paragraph.

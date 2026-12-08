@@ -95,10 +95,12 @@ in `Documents\hyunokjang.com export\` on this PC, not in the repo.
 - [x] A, on G's yes (pushed as a80d64b, 7 December 2026): push the backup sentence ("kept offline until two weeks
   after that one email, then deleted together with the list"). Before the
   send. The send itself comes "a little later" (7 December 2026).
-- [ ] G: Brevo steps A and B: temporary list, import, campaign, test, send.
-  Note the send date.
-- [ ] G: 14 days after sending, step C: delete the contacts that are only on
-  the temporary list, the list, both CSV files on this PC, and the old
+- [ ] G: step A of the click list: send from eM Client, BCC in three
+  batches (owner ruling 8 December 2026: not through Brevo). Note the send
+  date.
+- [ ] G: 14 days after sending, step B: the CLASSROOM mark (export of
+  `Koreanischkurs EN`, the agent matches), then delete the CSV files and the
+  batch file on this PC, and the old
   WordPress backup (SQL export, site zip, any xCloud backup of the site).
 - [ ] A, once G reports step C done: cut the privacy paragraph "The former
   Classroom" down to what is still true. The list, the CSVs and the backup
