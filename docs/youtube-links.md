@@ -808,7 +808,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irr
 
 ### 66. How to Say HELLO in Korean | 안녕하세요 Meaning Explained #shorts
 
-- [ ] 9.4 thousand views. Short. Links to the lesson on the same topic.
+- [x] 9.4 thousand views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/PuZ3B4q7tXA/edit
 - Watch: https://www.youtube.com/shorts/PuZ3B4q7tXA
 
@@ -819,7 +819,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-001-
 
 ### 67. How to Say GOODBYE in Korean | Korean Farewells: 안녕히 가세요 vs 안녕히 계세요 #shorts
 
-- [ ] 1.2 thousand views. Short. Links to the lesson on the same topic.
+- [x] 1.2 thousand views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/xMbA4AuHt4A/edit
 - Watch: https://www.youtube.com/shorts/xMbA4AuHt4A
 
@@ -830,18 +830,18 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-001-
 
 ### 68. 60-Second Hangul: Words Made of Vowels (아이 우유)
 
-- [ ] 989 views. Short. Links to the lesson on the same topic.
+- [x] 989 views. Short. Links to the lesson on the same topic. Done 8 December 2026. Lesson 4 (silent ㅇ), not 3: words made of vowels are written with the placeholder ㅇ, and the Short's related video already pointed there.
 - Studio: https://studio.youtube.com/video/nR-eCnJn8W0/edit
 - Watch: https://www.youtube.com/shorts/nR-eCnJn8W0
 
 ```text
-Worksheet, audio and summary for the full lesson: https://hyunokjang.com/lesson/hangul-3-combining-letters/
-Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-003-writing-practice.pdf
+Worksheet, audio and summary for the full lesson: https://hyunokjang.com/lesson/hangul-4-the-placeholder-consonant/
+Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-004-writing-practice.pdf
 ```
 
 ### 69. 60-Second Hangul: Building Syllables, Part 1 of 2 (나 거 키)
 
-- [ ] 171 views. Short. Links to the lesson on the same topic.
+- [x] 171 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/dMMu43pvdLw/edit
 - Watch: https://www.youtube.com/shorts/dMMu43pvdLw
 
@@ -852,7 +852,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-003-w
 
 ### 70. 60-Second Hangul: Basic Vowels, Part 1 of 2 (ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ)
 
-- [ ] 127 views. Short. Links to the lesson on the same topic.
+- [x] 127 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/vU0pR0eyswk/edit
 - Watch: https://www.youtube.com/shorts/vU0pR0eyswk
 
@@ -863,7 +863,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-001-w
 
 ### 71. 60-Second Hangul: Consonants, Part 2 of 2 (ㅁ ㅂ ㅅ ㅇ ㅈ)
 
-- [ ] 109 views. Short. Links to the lesson on the same topic.
+- [x] 109 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/qaVPK-zIe7o/edit
 - Watch: https://www.youtube.com/shorts/qaVPK-zIe7o
 
@@ -874,7 +874,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-002-w
 
 ### 72. 60-Second Hangul: Consonants, Part 1 of 2 (ㄱ ㄴ ㄷ ㄹ)
 
-- [ ] 106 views. Short. Links to the lesson on the same topic.
+- [x] 106 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/YUgWXPgUPwc/edit
 - Watch: https://www.youtube.com/shorts/YUgWXPgUPwc
 
@@ -885,7 +885,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-002-w
 
 ### 73. 60-Second Hangul: Basic Vowels, Part 2 of 2 (ㅑ ㅕ ㅛ ㅠ)
 
-- [ ] 78 views. Short. Links to the lesson on the same topic.
+- [x] 78 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/63v5uumgFxY/edit
 - Watch: https://www.youtube.com/shorts/63v5uumgFxY
 
@@ -896,7 +896,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-001-w
 
 ### 74. Why Koreans say 아니요 when they DO have a pencil
 
-- [ ] 65 views. Short. Links to the lesson on the same topic.
+- [x] 65 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/gJirKSl64To/edit
 - Watch: https://www.youtube.com/shorts/gJirKSl64To
 
@@ -907,7 +907,7 @@ Answering questions (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-0
 
 ### 75. 60-Second Hangul: Building Syllables, Part 2 of 2 (도 부)
 
-- [ ] 51 views. Short. Links to the lesson on the same topic.
+- [x] 51 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/AZA5cY2D6Ok/edit
 - Watch: https://www.youtube.com/shorts/AZA5cY2D6Ok
 
@@ -918,7 +918,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-003-w
 
 ### 76. Sorry or excuse me in Korean? 죄송합니다 vs. 잠깐만요
 
-- [ ] 34 views. Short. Links to the lesson on the same topic.
+- [x] 34 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/YD_cLEitpVY/edit
 - Watch: https://www.youtube.com/shorts/YD_cLEitpVY
 
@@ -929,7 +929,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-004-
 
 ### 77. 60-Second Hangul: Is ㄹ an L or an R?
 
-- [ ] 32 views. Short. Links to the lesson on the same topic.
+- [x] 32 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/wT-PNQXGdhg/edit
 - Watch: https://www.youtube.com/shorts/wT-PNQXGdhg
 
@@ -940,7 +940,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-002-w
 
 ### 78. Why Koreans say Gerhard as 게르하드
 
-- [ ] 28 views. Short.
+- [x] 28 views. Short. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/UV3JGbPz3uk/edit
 - Watch: https://www.youtube.com/shorts/UV3JGbPz3uk
 
@@ -950,7 +950,7 @@ My free Korean course, every lesson with a summary and worksheets: https://hyuno
 
 ### 79. 60-Second Hangul: Same Mouth, More Air (ㅊ ㅋ ㅌ ㅍ)
 
-- [ ] 19 views. Short. Links to the lesson on the same topic.
+- [x] 19 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/u2vAzmzG5L0/edit
 - Watch: https://www.youtube.com/shorts/u2vAzmzG5L0
 
@@ -961,7 +961,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-002-w
 
 ### 80. 60-Second Hangul: The Silent ㅇ
 
-- [ ] 18 views. Short. Links to the lesson on the same topic.
+- [x] 18 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/LZW69mvy5os/edit
 - Watch: https://www.youtube.com/shorts/LZW69mvy5os
 
@@ -972,7 +972,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-004-w
 
 ### 81. Why Koreans say "over there" to call a waiter
 
-- [ ] 16 views. Short.
+- [x] 16 views. Short. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/xBj9_PZ5--s/edit
 - Watch: https://www.youtube.com/shorts/xBj9_PZ5--s
 
@@ -982,7 +982,7 @@ My free Korean course, every lesson with a summary and worksheets: https://hyuno
 
 ### 82. 60-Second Hangul: Double Consonants (ㄲ ㄸ ㅃ ㅆ ㅉ)
 
-- [ ] 3 views. Short. Links to the lesson on the same topic.
+- [x] 3 views. Short. Links to the lesson on the same topic. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/3JtczYHGJrY/edit
 - Watch: https://www.youtube.com/shorts/3JtczYHGJrY
 
