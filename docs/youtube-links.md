@@ -675,7 +675,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-01
 
 ### 55. Making Comparisons with 은/는 in Korean: How to Highlight Contrast | Korean for Beginners Lesson 24
 
-- [ ] 203 views.
+- [x] 203 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/ffd1NdhTL8k/edit
 - Watch: https://www.youtube.com/watch?v=ffd1NdhTL8k
 
@@ -687,7 +687,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-02
 
 ### 56. Korean Irregular Adjectives with Batchim ㅎ | Korean Irregular Verbs and Adjectives
 
-- [ ] 192 views.
+- [x] 192 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/CxzEzsZHwbQ/edit
 - Watch: https://www.youtube.com/watch?v=CxzEzsZHwbQ
 
@@ -699,7 +699,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irr
 
 ### 57. Irregular Korean Verbs and Adjectives ending in 르 | Korean Irregular Verbs and Adjectives
 
-- [ ] 189 views.
+- [x] 189 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/XFacr8taSMc/edit
 - Watch: https://www.youtube.com/watch?v=XFacr8taSMc
 
@@ -711,7 +711,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irr
 
 ### 58. Learn Korean Adjectives and your first Korean Children’s Song | Korean for Beginners Lesson 19
 
-- [ ] 185 views.
+- [x] 185 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/c_WXuAGRPqk/edit
 - Watch: https://www.youtube.com/watch?v=c_WXuAGRPqk
 
@@ -723,7 +723,7 @@ Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-019
 
 ### 59. Expressing Desires with -고 싶다 in Korean: How to Say What You Want | Korean for Beginners Lesson 20
 
-- [ ] 184 views.
+- [x] 184 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/4Gjn9XIHAMc/edit
 - Watch: https://www.youtube.com/watch?v=4Gjn9XIHAMc
 
@@ -735,7 +735,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-02
 
 ### 60. Exercise on Pronouncing Double Consonants | Hangul Pronunciation Practice for Lesson 5
 
-- [ ] 180 views. Pronunciation exercise.
+- [x] 180 views. Pronunciation exercise. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/pbpc76ymAOk/edit
 - Watch: https://www.youtube.com/watch?v=pbpc76ymAOk
 
@@ -748,7 +748,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-005-w
 
 ### 61. Exercise on Pronouncing Korean Double Vowels | Hangul Pronunciation Practice for Lesson 6
 
-- [ ] 165 views. Pronunciation exercise.
+- [x] 165 views. Pronunciation exercise. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/5Tno7i8zB7o/edit
 - Watch: https://www.youtube.com/watch?v=5Tno7i8zB7o
 
@@ -759,7 +759,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-006-w
 
 ### 62. Learn Korean Irregular Verbs and Adjectives with Batchim ㅂ | Korean Irregular Verbs and Adjectives
 
-- [ ] 155 views.
+- [x] 155 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/FPDAf1hremk/edit
 - Watch: https://www.youtube.com/watch?v=FPDAf1hremk
 
@@ -771,7 +771,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irr
 
 ### 63. Conjugating Verbs and Adjectives ending in 하다 | Korean Irregular Verbs and Adjectives
 
-- [ ] 129 views.
+- [x] 129 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/AxBPv14ogB0/edit
 - Watch: https://www.youtube.com/watch?v=AxBPv14ogB0
 
@@ -782,7 +782,7 @@ Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/irregular-00
 
 ### 64. Understanding Irregular Verbs and Adjectives with Batchim ㄷ | Korean Irregular Verbs and Adjectives
 
-- [ ] 118 views.
+- [x] 118 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/Dn9GeTrYh9Y/edit
 - Watch: https://www.youtube.com/watch?v=Dn9GeTrYh9Y
 
@@ -794,7 +794,7 @@ Fill-in-the-blank dialogue (PDF): https://arbeitsblaetter.koreanischkurs.com/irr
 
 ### 65. Irregular Korean Verbs and Adjectives with Batchim ㅅ | Korean Irregular Verbs and Adjectives
 
-- [ ] 96 views.
+- [x] 96 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/u0IbI8leywQ/edit
 - Watch: https://www.youtube.com/watch?v=u0IbI8leywQ
 
