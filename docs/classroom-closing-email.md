@@ -30,8 +30,7 @@ replaced by this file.
 **Owner ruling, 8 December 2026:** the email goes out from Hyunok's own
 mailbox in eM Client, by BCC in small batches, not as a Brevo campaign. No
 import into Brevo, no consent question there, replies land in her inbox.
-The cost: no first name in the greeting. The privacy page says "from our own
-mailbox" (changed the same day).
+The cost: no first name in the greeting. The privacy page names no channel.
 
 Who does what: Gerhard sends from eM Client. The agent never sends.
 
@@ -54,8 +53,15 @@ Sender: Hyunok Jang, janghyunok@koreanischkurs.com. Reply-to the same.
 Hi,
 
 You joined my Classroom on hyunokjang.com to learn Korean with me. Thank you
-for that. The Classroom has closed, and I want to tell you honestly what has
-changed.
+for that. The Classroom has closed, and I want to tell you honestly why.
+
+The plan for the Classroom was a full learning platform in English, with
+quizzes and exercises. At the same time we have our German eLearning, which is
+much bigger, and we are rebuilding it right now on new technology. Building a
+second, smaller platform only for English would have doubled that work and
+still given you half a course. So we decided differently: the free lessons now
+live on a simple website without a login, and our full eLearning is being
+translated into English.
 
 The lessons are still free, as they always were, and now they are open to
 everyone. There is no login any more. Every lesson has its own page with the video and a short summary,
@@ -71,9 +77,8 @@ alphabet.
 Your account, your progress tracking and the community closed with the old
 login. I am sorry if you were in the middle of something.
 
-I am also working on something new: my eLearning, so far only in German, is
-coming in English early next year. Because you learned with me in the
-Classroom, you get it free, for good.
+The English eLearning opens early next year. You signed up for a free
+learning platform, so it is free for you, for good.
 
 To claim it, sign up for my lesson path on the course page within the next
 two weeks. You get my lessons by email, step by step, and I mark you as a
@@ -101,9 +106,8 @@ goes out: it speaks for her.
 ## Before sending
 
 - [ ] Hyunok has read the email (her yes).
-- [x] The privacy page paragraph "The former Classroom" says the one email
-  goes from our own mailbox with hidden addresses, and the two weeks
-  (8 December 2026; it said Brevo before).
+- [x] The privacy page paragraph "The former Classroom" is cut to the one
+  email, the two weeks and the mark (owner, 8 December 2026).
 - [x] The backup sentence on the privacy page says the backup goes on the
   same day (pushed as a80d64b, 7 December 2026).
 - [x] The signup form is live on `/course/` (7 December 2026, tested end to
