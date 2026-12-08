@@ -64,9 +64,10 @@ pushed): the form shows on 64 pages.
 - [x] A: `src/site.ts` header comment still said "worksheets narrowed to
   the Hangul sheets on 5 December". Rewritten on 7 December 2026 with the
   form values; goes out with the push above.
-- [ ] A: the privacy page already describes the signup form, Turnstile and
+- [x] A: the privacy page already describes the signup form, Turnstile and
   Brevo's processing. Acceptable for a few days; check it matches the moment
-  the form is live.
+  the form is live. Checked 8 December 2026: double opt-in, Turnstile and
+  Brevo are described as the live form works.
 
 ## 2. The former Classroom members
 
@@ -91,7 +92,7 @@ in `Documents\hyunokjang.com export\` on this PC, not in the repo.
 - [x] G approves, A: the privacy sentence "We delete that list of addresses
   as soon as the email is sent" becomes the two-week wording (pushed as
   10894ee, 7 December 2026).
-- [ ] A, on G's yes: push the backup sentence ("kept offline until two weeks
+- [x] A, on G's yes (pushed as a80d64b, 7 December 2026): push the backup sentence ("kept offline until two weeks
   after that one email, then deleted together with the list"). Before the
   send. The send itself comes "a little later" (7 December 2026).
 - [ ] G: Brevo steps A and B: temporary list, import, campaign, test, send.
@@ -170,8 +171,9 @@ assistants".
 
 ## 6. Outside this repo
 
-- [ ] A, G approves the push: the k-jang.com card for hyunokjang.com is now
-  false. EN "and a community. Free, with an account."; DE "Community.
+- [x] A, G approves the push: the k-jang.com card for hyunokjang.com is now
+  false. Fixed in k-jang.com 17647fa (6 December) and 353aaf5 (8 December,
+  names the lesson path), both live. EN "and a community. Free, with an account."; DE "Community.
   Kostenlos, mit Anmeldung." There is no account and no community any more.
   Recorded in k-jang.com `docs/copy-review.md` and its README Triggers; the
   new card text is written there (batch A4).
@@ -225,16 +227,20 @@ has told the Portal desk that the door is parked.
   describes Brevo's own form and Brevo's Turnstile, which Portal's contract
   does not have. The privacy text has to be rewritten with that move.
 
-- [ ] A: tell the Portal desk the door is parked (part of batch A0's close).
+- [x] A: tell the Portal desk the door is parked (part of batch A0's close).
+  Told the Portal chat on 8 December 2026.
 
 ## 8. Ideas, no owner date yet
 
-- [ ] Link hyunokjang.com from the English YouTube channel and the video
+- [x] Link hyunokjang.com from the English YouTube channel and the video
   descriptions (owner task of 7 December 2026: every video, description and
   pinned comment). The channel's Links section holds hyunokjang.com since 7
   December 2026. The paste sheet for all 82 uploads is
   [youtube-links.md](youtube-links.md), most viewed first, in eight pieces
-  of about 30 minutes. G pastes.
+  of about 30 minutes. Done 8 December 2026 by a browser session on G's go:
+  all 65 videos and 17 Shorts, video 1 description only (a viewer comment
+  stays pinned). The 27 lessons whose address had Hangul were renamed to
+  Latin letters the same day, with 301s pasted in xCloud.
 - [ ] A German version under `/de/` "later" (README). No trigger and no
   owner named.
 - [ ] The English course. The home page and the signup consent promise it
