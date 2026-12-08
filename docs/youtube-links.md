@@ -82,7 +82,7 @@ related video is clickable in Shorts; a text link is not.
 
 ### 1. The 10 Basic Korean Vowels: Your First Step in Hangeul | The Korean Alphabet Lesson 1
 
-- [ ] 8 thousand views.
+- [x] 8 thousand views. Done 8 December 2026; pinned comment on hold (a viewer comment is pinned, Gerhard decides).
 - Studio: https://studio.youtube.com/video/iYE3dXlmI4I/edit
 - Watch: https://www.youtube.com/watch?v=iYE3dXlmI4I
 
@@ -93,7 +93,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-001-w
 
 ### 2. How to Say HELLO and GOODBYE in Korean: Greetings and Farewells | Korean for Beginners Lesson 1
 
-- [ ] 7 thousand views.
+- [x] 7 thousand views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/39vd92y07uE/edit
 - Watch: https://www.youtube.com/watch?v=39vd92y07uE
 - The description already has 4,904 characters (YouTube allows 5,000): put
@@ -106,7 +106,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-001-
 
 ### 3. The 14 Basic Korean Consonants: Pronunciation and Stroke Order | The Korean Alphabet Lesson 2
 
-- [ ] 4.5 thousand views.
+- [x] 4.5 thousand views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/eiMkVojgJV0/edit
 - Watch: https://www.youtube.com/watch?v=eiMkVojgJV0
 
@@ -117,7 +117,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-002-w
 
 ### 4. The 11 Korean Double Vowels: Mastering Korean Compound Vowel Sounds | The Korean Alphabet Lesson 6
 
-- [ ] 3.3 thousand views.
+- [x] 3.3 thousand views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/U4gwIGEpLag/edit
 - Watch: https://www.youtube.com/watch?v=U4gwIGEpLag
 
@@ -128,7 +128,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-006-w
 
 ### 5. Combining Consonants and Vowels in Korean: Forming Hangeul Syllables | The Korean Alphabet Lesson 3
 
-- [ ] 3.2 thousand views.
+- [x] 3.2 thousand views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/_0caBIQ81ns/edit
 - Watch: https://www.youtube.com/watch?v=_0caBIQ81ns
 
@@ -139,7 +139,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-003-w
 
 ### 6. Liaison Pronunciation Rule: Connecting Korean Syllables for Fluency | The Korean Alphabet Lesson 8
 
-- [ ] 2.4 thousand views.
+- [x] 2.4 thousand views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/BsSn0QPOhPw/edit
 - Watch: https://www.youtube.com/watch?v=BsSn0QPOhPw
 
@@ -150,7 +150,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-008-w
 
 ### 7. The Korean Placeholder: Silent ㅇ in Hangeul Explained | The Korean Alphabet Lesson 4
 
-- [ ] 2 thousand views.
+- [x] 2 thousand views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/iDA5kcM-fBg/edit
 - Watch: https://www.youtube.com/watch?v=iDA5kcM-fBg
 
@@ -161,7 +161,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-004-w
 
 ### 8. Batchim Basics: Understanding the Korean Final Consonant 받침 | The Korean Alphabet Lesson 7
 
-- [ ] 1.9 thousand views.
+- [x] 1.9 thousand views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/QH0f76p6ySg/edit
 - Watch: https://www.youtube.com/watch?v=QH0f76p6ySg
 
@@ -172,7 +172,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-007-w
 
 ### 9. The 5 Korean Double Consonants: Explosive Pronunciation Guide | The Korean Alphabet Lesson 5
 
-- [ ] 1.6 thousand views.
+- [x] 1.6 thousand views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/1fIE_LmEwW0/edit
 - Watch: https://www.youtube.com/watch?v=1fIE_LmEwW0
 
@@ -183,7 +183,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-005-w
 
 ### 10. Korean Honorifics Explained: Using 씨 and 님 Correctly | Korean for Beginners Lesson 5
 
-- [ ] 1.2 thousand views.
+- [x] 1.2 thousand views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/6DsnYEi6xks/edit
 - Watch: https://www.youtube.com/watch?v=6DsnYEi6xks
 
@@ -195,7 +195,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/the-address-terms-ssi-and
 
 ### 11. Pronouncing F and V Sounds in Korean | Pronunciation Exception Rules for Hangul
 
-- [ ] 1.2 thousand views.
+- [x] 1.2 thousand views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/vrU86SJsdsQ/edit
 - Watch: https://www.youtube.com/watch?v=vrU86SJsdsQ
 
@@ -205,7 +205,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/pronouncing-f-and-v-sound
 
 ### 12. When Batchim ㅇ, ㅁ, ㅂ, ㄱ Meet Consonant ㄹ | Pronunciation Exception Rules for Hangul
 
-- [ ] 1 thousand views.
+- [x] 1 thousand views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/gmch846ggGA/edit
 - Watch: https://www.youtube.com/watch?v=gmch846ggGA
 
@@ -215,7 +215,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/when-batchim-ieung-mieum-
 
 ### 13. Understanding Korean Politeness Levels: 존댓말 and 반말 | Korean for Beginners Lesson 2
 
-- [ ] 886 views.
+- [x] 886 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/ONmZ3mGtzTE/edit
 - Watch: https://www.youtube.com/watch?v=ONmZ3mGtzTE
 
@@ -225,7 +225,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/politeness-levels/
 
 ### 14. How to Combine Sentences with AND in Korean 그리고 vs 고 | Korean for Beginners Lesson 25
 
-- [ ] 818 views.
+- [x] 818 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/qG39_tClV34/edit
 - Watch: https://www.youtube.com/watch?v=qG39_tClV34
 
@@ -236,7 +236,7 @@ Sentence practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-025
 
 ### 15. Introducing Yourself in Korean: Names, Nationalities & Professions | Korean for Beginners Lesson 3
 
-- [ ] 811 views.
+- [x] 811 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/Qvf1_d3zUs0/edit
 - Watch: https://www.youtube.com/watch?v=Qvf1_d3zUs0
 
@@ -248,7 +248,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-003-
 
 ### 16. Understanding the Korean Consonant ㄹ | Pronunciation Exception Rules for Hangul
 
-- [ ] 720 views.
+- [x] 720 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/XqSgkwXUv-4/edit
 - Watch: https://www.youtube.com/watch?v=XqSgkwXUv-4
 
@@ -258,7 +258,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/understanding-the-korean-
 
 ### 17. When Batchim ㄱ, ㄷ, ㅂ Meet Consonants ㄱ, ㄷ, ㅂ, ㅅ ,ㅈ | Pronunciation Exception Rules for Hangul
 
-- [ ] 660 views.
+- [x] 660 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/C1qXXCexNpM/edit
 - Watch: https://www.youtube.com/watch?v=C1qXXCexNpM
 
@@ -268,7 +268,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/when-batchim-giyeok-digeu
 
 ### 18. When Batchim ㄱ, ㄷ, ㅂ Meet Consonants ㄴ, ㅁ | Pronunciation Exception Rules for Hangul
 
-- [ ] 657 views.
+- [x] 657 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/mls8dMVZDNQ/edit
 - Watch: https://www.youtube.com/watch?v=mls8dMVZDNQ
 
@@ -278,7 +278,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/when-batchim-giyeok-digeu
 
 ### 19. How to Say THANK YOU, SORRY, and EXCUSE ME in Korean | Korean for Beginners Lesson 4
 
-- [ ] 620 views.
+- [x] 620 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/1-lidlXMHpQ/edit
 - Watch: https://www.youtube.com/watch?v=1-lidlXMHpQ
 
@@ -289,7 +289,7 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-004-
 
 ### 20. How to Introduce Others in Korean: 여기는 and 이분은 for Introductions | Korean for Beginners Lesson 10
 
-- [ ] 608 views.
+- [x] 608 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/S8vBHBSlG8M/edit
 - Watch: https://www.youtube.com/watch?v=S8vBHBSlG8M
 
@@ -302,7 +302,7 @@ Fill in the blanks (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-01
 
 ### 21. How to Pronounce the Korean Consonant ㅎ | Pronunciation Exception Rules for Hangul
 
-- [ ] 560 views.
+- [x] 560 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/AItj-GCax10/edit
 - Watch: https://www.youtube.com/watch?v=AItj-GCax10
 
@@ -312,7 +312,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/how-to-pronounce-the-kore
 
 ### 22. Pronouncing the Korean Consonant ㅅ | Pronunciation Exception Rules for Hangul
 
-- [ ] 526 views.
+- [x] 526 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/EBTcggKtrW8/edit
 - Watch: https://www.youtube.com/watch?v=EBTcggKtrW8
 
@@ -322,7 +322,7 @@ Summary for this lesson: https://hyunokjang.com/lesson/pronouncing-the-korean-co
 
 ### 23. Crash Course in Korean Verbs: Present Tense Conjugation and Usage | Korean for Beginners Lesson 12
 
-- [ ] 504 views.
+- [x] 504 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/NIDBruD47sQ/edit
 - Watch: https://www.youtube.com/watch?v=NIDBruD47sQ
 
@@ -333,7 +333,7 @@ Conjugation table (PDF): https://arbeitsblaetter.koreanischkurs.com/beginner-012
 
 ### 24. Learn How to Negate Korean Sentences with 안: Negation in Korean | Korean for Beginners Lesson 14
 
-- [ ] 471 views.
+- [x] 471 views. Done 8 December 2026.
 - Studio: https://studio.youtube.com/video/1WyYbX-lEzM/edit
 - Watch: https://www.youtube.com/watch?v=1WyYbX-lEzM
 
