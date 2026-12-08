@@ -96,6 +96,8 @@ Writing practice (PDF): https://arbeitsblaetter.koreanischkurs.com/hangeul-001-w
 - [ ] 7 thousand views.
 - Studio: https://studio.youtube.com/video/39vd92y07uE/edit
 - Watch: https://www.youtube.com/watch?v=39vd92y07uE
+- The description already has 4,904 characters (YouTube allows 5,000): put
+  only the first line in the description; both lines go in the pinned comment.
 
 ```text
 Worksheet and summary for this lesson: https://hyunokjang.com/lesson/greetings-and-goodbyes/
