@@ -9,6 +9,7 @@ import VideoFacade from '../../components/VideoFacade.astro';
 import CourseSignup from '../../components/CourseSignup.astro';
 import { LESSONS, lessonPath } from '../../data/course';
 import { LISTEN } from '../../data/audio';
+import VIDEO_DATES from '../../data/video-dates.json';
 import { SITE_NAME, SIGNUP_LIVE, WORKSHEET_URL, worksheetKind, answerKey } from '../../site';
 
 export function getStaticPaths() {
@@ -31,6 +32,11 @@ const description =
   lesson.summary?.split(/(?<=\.)\s/)[0] ??
   `${lesson.title}: ${eyebrow.toLowerCase()} in Hyunok Jang's free Korean course in English.`;
 
+const uploadDate = lesson.video ? (VIDEO_DATES.dates as Record<string, string>)[lesson.video] : undefined;
+if (lesson.video && !uploadDate) {
+  throw new Error(`No upload date for video ${lesson.video} in src/data/video-dates.json`);
+}
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'LearningResource',
@@ -50,6 +56,7 @@ const jsonLd = {
       embedUrl: `https://www.youtube-nocookie.com/embed/${lesson.video}`,
       contentUrl: `https://www.youtube.com/watch?v=${lesson.video}`,
       thumbnailUrl: `https://hyunokjang.com/images/video/${lesson.video}.webp`,
+      uploadDate,
     },
   }),
 };
