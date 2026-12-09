@@ -13,8 +13,8 @@ in the meantime stays on our lists only through their own double opt-in.
 (the SQL export and the site zip) is deleted on the same day 14, as part of
 the same task, because it holds the same accounts.
 
-**Sent 8 December 2026** from eM Client, one BCC email to all 62. Day 14,
-the mark and the deletion, is **22 December 2026**. The text sent is the
+**Sent 8 December 2026** from eM Client, one BCC email to all 62. Everything
+was deleted by 9 December 2026 (part B). The text sent is the
 owner's final edit of the one below (subject "The Classroom has closed. What
 changes.").
 
@@ -142,23 +142,19 @@ separated by semicolons, in
    them. Replies she answers as usual.
 8. Note the send date: day 14 is two weeks later.
 
-**B. After 14 days: the mark, then the deletion**
+**B. Closed on 9 December 2026**
 
-State on 8 December 2026: Gerhard deleted the member export, the import
-file, the batch file, the SQL export and the site zip the same evening. The
-only copy of the addresses left is the sent email in eM Client (its Bcc
-line), which is what the mark on day 14 is made from.
+Gerhard deleted the sent email the day after sending, with the member
+files, the import file, the batch file, the SQL export, the site zip and
+the R2 backups (`hyunokjang-com/`). Nothing is left to match against, so
+there is no day-14 step and no `CLASSROOM` mark.
 
-9. **The mark.** Brevo: export the list `Koreanischkurs EN` as CSV. In eM
-   Client, open the sent Classroom email, copy its Bcc line into a text
-   file. Tell the chat where both files are. The agent matches them and
-   makes a small CSV (`EMAIL`, `CLASSROOM` = yes).
-10. Brevo: Contacts, Settings, Contact attributes: create `CLASSROOM`, type
-    **Boolean**. Then **Import contacts**: that small CSV, into the list
-    `Koreanischkurs EN`, with "update existing contacts" on.
-11. Delete: the sent email in eM Client (and from its trash), the two
-    files of step 9 and the small CSV. Empty the recycle bin.
-12. xCloud and Cloudflare R2: if a backup of the old hyunokjang.com site is
-    still listed (a full backup of 20 November 2026 went to R2), delete it.
-13. Tell the chat. The agent cuts the privacy paragraph to one line and
-    ticks it in `open-after-launch.md`.
+**Owner ruling, 9 December 2026, the free English eLearning:** everyone who
+joined `Koreanischkurs EN` from 8 to 22 December 2026 gets it free, by their
+Brevo signup date. That covers every former member who signed up within the
+two weeks the email named, and a few others; nobody who was promised it
+misses out. When the English eLearning opens, filter `Koreanischkurs EN` by
+date added, 8 to 22 December 2026.
+
+The privacy paragraph "The former Classroom" is cut to one sentence: the
+Classroom closed, its data is deleted (9 December 2026).

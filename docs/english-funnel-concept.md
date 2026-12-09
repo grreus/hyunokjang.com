@@ -39,7 +39,7 @@ German product to English speakers.
 |---|---|---|
 | H reads the notice email (`classroom-closing-email.md`) | H | 5 min |
 | Send from eM Client, BCC in three batches (ruling 8 December 2026) | G | 15 min |
-| Day 14: step B, the CLASSROOM mark, the CSVs and the batch file, the WordPress backup copies, any xCloud backup of the site | G | 20 min |
+| Delete the Classroom data and the old backups (done 9 December 2026) | G | done |
 
 Why not wait: the privacy page (live) now says the list and the backup are
 deleted two weeks after the one email. It names no date, so a delay breaks

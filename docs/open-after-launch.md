@@ -98,15 +98,14 @@ in `Documents\hyunokjang.com export\` on this PC, not in the repo.
   send. The send itself comes "a little later" (7 December 2026).
 - [x] G: step A of the click list: sent from eM Client by BCC on
   8 December 2026 (owner ruling the same day: not through Brevo). Two
-  signups the same hour. **Day 14 is 22 December 2026.**
-- [ ] G: 14 days after sending, step B: the CLASSROOM mark (export of
-  `Koreanischkurs EN`, the agent matches), then delete the CSV files and the
-  batch file on this PC, and the old
-  WordPress backup (SQL export, site zip, any xCloud backup of the site).
-- [ ] A, once G reports step C done: cut the privacy paragraph "The former
-  Classroom" down to what is still true. The list, the CSVs and the backup
-  are gone, so their sentences go; the CLASSROOM mark stays, so its sentence
-  stays, with one line saying the Classroom closed in December 2026.
+  signups the same hour.
+- [x] G: everything deleted on 8 and 9 December 2026 (the sent email, the
+  member and import files, the SQL export, the site zip, the R2 backups).
+  No day-14 step: the free English eLearning goes to everyone who joined
+  `Koreanischkurs EN` from 8 to 22 December 2026 (owner ruling, 9 December
+  2026; `classroom-closing-email.md`).
+- [x] A: privacy paragraph "The former Classroom" cut to one sentence
+  (9 December 2026).
 - [x] G decides: does "the old Classroom data" include the WordPress backup
   (section 3)? Yes (7 December 2026): deleted on day 14 with the list, steps
   14a and 14b of the click list; the privacy sentence says so.
