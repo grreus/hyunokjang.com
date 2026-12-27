@@ -5,7 +5,9 @@
  * 1. link to /imprint/ and /privacy/ (the legal reason this site exists);
  * 2. load no script, stylesheet, font, image or frame from another host
  *    (the privacy policy promises exactly that);
- * 3. contain no em-dash and no en-dash (house rule).
+ * 3. contain no em-dash and no en-dash (house rule);
+ * 4. link only to anchors that exist: "/#lessons" on /about/ outlived the
+ *    list it pointed to (27 December 2026).
  * And the pages the privacy policy and the old-address redirects rely on
  * must exist. */
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
@@ -58,6 +60,12 @@ for (const file of pages) {
   for (const m of html.matchAll(/[A-Za-z,;:]<a\s[^>]*>/g)) {
     problems.push(`${rel}: word glued to a link: ${m[0].slice(0, 60)}`);
   }
+  for (const [, path, anchor] of html.matchAll(/<a\b[^>]*?\shref="(\/[^"#?]*)?#([^"]+)"/g)) {
+    const target = path ? join(DIST, decodeURI(path), 'index.html') : file;
+    if (!existsSync(target) || !readFileSync(target, 'utf8').includes(`id="${anchor}"`)) {
+      problems.push(`${rel}: link to a missing anchor: ${path ?? ''}#${anchor}`);
+    }
+  }
   for (const m of html.matchAll(LOADS)) {
     const [, tag, attr, value] = m;
     // <link rel="canonical|alternate|sitemap"> and og tags are references, not loads.
@@ -75,4 +83,4 @@ if (problems.length) {
   for (const p of problems) console.error(`  ${p}`);
   process.exit(1);
 }
-console.log(`check-site: ${pages.length} page(s) clean (legal links, no third-party loads, no dashes).`);
+console.log(`check-site: ${pages.length} page(s) clean (legal links, no third-party loads, no dashes, no dead anchors).`);
