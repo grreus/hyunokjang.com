@@ -42,7 +42,7 @@ const faq = [
   },
   {
     q: 'Are there worksheets?',
-    a: `Yes. ${withSheets} lessons have free worksheets in English to print, with answer keys: writing practice, gap texts, dialogues and conjugation tables. They are on each lesson page, with no sign-up.`,
+    a: `Yes. ${withSheets} lessons have free worksheets in English to print, with answer keys for all but the alphabet lessons: writing practice, gap texts, dialogues and conjugation tables. They are on the lesson pages, with no sign-up.`,
   },
   {
     q: 'Do I need to know any Korean already?',
@@ -219,7 +219,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [ORG, PERSON, COURS
         eyebrow="Practice on paper"
         title="Free worksheets"
         deck={SIGNUP_LIVE
-          ? 'Writing helps you remember. Most lessons come with free worksheets in English, with answer keys: writing practice, gap texts, dialogues and conjugation tables. Print them and write along with the video. And if you like, I send you the lesson path by email.'
+          ? 'Writing helps you remember. Most lessons come with free worksheets in English, with answer keys for all but the alphabet lessons: writing practice, gap texts, dialogues and conjugation tables. Print them and write along with the video. And if you like, I send you the lesson path by email.'
           : 'Writing helps you remember. Most lessons come with free worksheets in English, with answer keys: writing practice, gap texts, dialogues and conjugation tables. Print them and write along with the video.'}
       />
       <div><Button href={lessonPath(first.slug)} variant="ghost">Lesson 1 and its worksheet</Button></div>
